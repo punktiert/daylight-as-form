@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="363" height="442"
+     viewBox="0 0 363 442">
+<rect width="100%" height="100%" fill="#FCFBF7"/>
+<g transform="translate(24,24) scale(18.0)">
+  <g transform="translate(6,0)">
+  <path d="M5.340,1.500 L5.340,11.134 L0.000,1.500 L-6.000,1.500 L-6.000,0.000 L11.500,0.000 L11.500,1.500 L5.340,1.500 Z" fill="#EFCB8A" fill-opacity="0.55" style="mix-blend-mode:multiply"/>
+  <path d="M5.340,1.500 L5.340,5.672 L0.000,1.500 L-6.000,1.500 L-6.000,0.000 L11.500,0.000 L11.500,1.500 L5.340,1.500 Z" fill="#E3993E" fill-opacity="0.55" style="mix-blend-mode:multiply"/>
+  <path d="M5.340,1.500 L5.340,2.831 L0.000,1.500 L-6.000,1.500 L-6.000,0.000 L11.500,0.000 L11.500,1.500 L5.340,1.500 Z" fill="#B85331" fill-opacity="0.55" style="mix-blend-mode:multiply"/>
+  <path d="M-6.000,21.900 L-6.000,21.500 L-6.000,1.500 L0.000,1.500 L0.000,21.500 L5.340,21.500 L5.340,1.500 L11.500,1.500 L11.500,21.500 L11.500,21.900 L-6.000,21.900 Z" fill="#4A4741" stroke="#221F1B" stroke-width="0.07777777777777778"/>
+  <rect x="-6" y="0" width="17.5" height="21.9" fill="none"
+        stroke="#221F1B" stroke-width="0.05555555555555555"/>
+  </g>
+</g>
+</svg>

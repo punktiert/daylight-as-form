@@ -201,6 +201,42 @@ main{max-width:1500px; margin:0 auto; padding:0 clamp(1.2rem,4vw,4rem) 6rem}
 #proj-numbers li{margin:.25rem 0; font-size:.88rem}
 #proj-numbers:empty{display:none}
 .proj-studio{color:var(--room-soft); font-style:italic}
+/* ---------- the study block (portrait + instrument) ---------- */
+.proj-study{grid-column:1 / -1; margin-top:1.4rem;
+  border-top:1px solid rgba(242,239,232,.22); padding-top:1.3rem}
+.proj-study:empty{display:none}
+.study-head{
+  font-family:"Bricolage Grotesque",sans-serif; font-weight:600;
+  font-size:1.05rem; letter-spacing:-.01em; margin:0 0 1rem;
+}
+.study-sub{font-weight:300; font-style:italic; color:var(--room-soft)}
+.study-grid{
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:1.6rem 2rem; align-items:start;
+}
+.study-fig{margin:0}
+.study-fig img{
+  width:100%; height:auto; display:block; background:#FCFBF7;
+  box-shadow:0 6px 40px rgba(0,0,0,.5);
+}
+.study-fig figcaption{margin-top:.7rem; font-size:.86rem; line-height:1.55}
+.study-fig figcaption p{margin:.45rem 0 0; max-width:60ch}
+.study-kicker{
+  font-family:"Fragment Mono",monospace; font-size:.68rem;
+  text-transform:uppercase; letter-spacing:.12em; color:var(--room-soft);
+  display:block;
+}
+.instr-legend{display:flex; flex-wrap:wrap; gap:.4rem .9rem; margin-top:.45rem}
+.instr-key{
+  font-family:"Fragment Mono",monospace; font-size:.7rem; color:var(--room-ink);
+  display:inline-flex; align-items:center; gap:.38rem; white-space:nowrap;
+}
+.instr-key i{width:.75em; height:.75em; display:inline-block; border-radius:1px}
+.instr-note{
+  display:block; margin-top:.4rem;
+  font-family:"Fragment Mono",monospace; font-size:.66rem; color:var(--room-soft);
+}
+
 .proj-close, .proj-nav{
   background:none; border:none; color:var(--room-ink); cursor:pointer;
   font-family:"Archivo",sans-serif; font-size:1.5rem;

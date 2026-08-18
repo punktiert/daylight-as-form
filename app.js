@@ -144,6 +144,7 @@
     document.getElementById("proj-numbers").innerHTML =
       (c.numbers || []).map((n) => "<li>" + esc(n) + "</li>").join("");
     document.getElementById("proj-studio").textContent = c.studio || "";
+    document.getElementById("proj-study").innerHTML = buildStudy(c);
     proj.scrollTop = 0;
     /* preload neighbours */
     [projIdx + 1, projIdx - 1].forEach((i) => {
@@ -170,6 +171,38 @@
     else if (e.key === "ArrowRight") step(1);
     else if (e.key === "ArrowLeft") step(-1);
   });
+
+  /* ---------- the study: two registers of the same light ---------- */
+  function buildStudy(c) {
+    if (!c.portrait && !c.instrument) return "";
+    let h = '<h3 class="study-head">The study' +
+      '<span class="study-sub"> — the same light in two registers</span></h3>' +
+      '<div class="study-grid">';
+    if (c.portrait) {
+      h += '<figure class="study-fig">' +
+        '<img src="' + c.portrait + '" alt="' + esc(c.title) +
+        ' — portrait: synthetic section photograph" loading="lazy">' +
+        '<figcaption><span class="study-kicker">portrait</span>' +
+        '<p>' + esc(c.portrait_caption || "") + '</p></figcaption></figure>';
+    }
+    if (c.instrument) {
+      const m = c.instrument_meta;
+      const legend = m && m.hours ? '<span class="instr-legend">' +
+        m.hours.map((k) =>
+          '<span class="instr-key"><i style="background:' + esc(k.color) + '"></i>' +
+          esc(k.label) + " · " + k.deg + "°" +
+          (k.m2 != null ? " · " + k.m2 + " m²" : "") + "</span>").join("") +
+        "</span>" : "";
+      h += '<figure class="study-fig">' +
+        '<img src="' + c.instrument + '" alt="' + esc(c.title) +
+        ' — instrument: computed sun patches in section" loading="lazy">' +
+        '<figcaption><span class="study-kicker">instrument</span>' +
+        legend +
+        (m && m.note ? '<span class="instr-note">' + esc(m.note) + '</span>' : "") +
+        '<p>' + esc(c.instrument_caption || "") + '</p></figcaption></figure>';
+    }
+    return h + "</div>";
+  }
 
   function sectionTitle(part) {
     const s = SECTIONS.find((x) => x.part === part);
