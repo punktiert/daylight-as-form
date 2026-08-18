@@ -1,0 +1,108 @@
+<!doctype html>
+<!--
+THESIS: The catalogue is a slide library. The page is the illuminated light
+table of an architecture school's slide collection — the discipline's own
+apparatus for teaching precedents — and refuses the category default of a
+dark masonry gallery with filter pills.
+OWN-WORLD: A luminous warm-white table (#FBFAF7 glowing center), slides in
+warm-gray card mounts with typed labels (Fragment Mono), archival
+classification dots (amber/oxide/cobalt/green for the four cultures of light),
+two die-cut glyphs for the two families, grease-pencil red for marks. Display
+face Bricolage Grotesque, body Archivo. The projector (lightbox) is the
+darkened lecture room the table serves.
+STORY: A visitor understands the studio's taxonomy in one glance — every
+precedent is a slide, classified by family and culture — sorts the table with
+the sticker system, and pulls any slide into the projector to read it as a
+lecture: plate large, caption typed, argument below.
+FIRST VIEWPORT: The table edge: title block left (Daylight as Form, one line
+of context), the classification bar as a physical row of sticker-controls
+right below, and the first drawer of slides already glowing beneath.
+FORM: Slide-library light table; interaction grammar = pick up / project /
+file back. Chosen over plate-book and blueprint-room candidates for carrying
+the enlarge-and-read gesture natively.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daylight as Form — the slide library</title>
+<meta name="description" content="117 case studies of light-shaping strategies for the dense urban block. Design V studio, UT Austin, Fall 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Fragment+Mono:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23FBFAF7'/><circle cx='50' cy='50' r='30' fill='%23E9A21B'/></svg>">
+</head>
+<body>
+
+<header class="table-edge">
+  <div class="masthead">
+    <h1>Daylight <span class="amp">as</span> Form</h1>
+    <p class="standfirst">The slide library of the Design V studio: <strong id="total-count">117</strong> ways
+    architecture has shaped light in the dense city, from the Roman atrium to the winter
+    garden. Every slide is classified twice — by its <em>formal family</em> and by its
+    <em>culture of light</em>. Sort the table; pull a slide to project it.</p>
+    <p class="colophon">Let There Be Light · ARC 523F, UT Austin School of Architecture · Fall 2026 · Daniel Koehler</p>
+  </div>
+
+  <nav class="classification" aria-label="Sort the slide table">
+    <div class="clsgroup" role="group" aria-label="Formal family">
+      <span class="clslabel">family</span>
+      <button class="fam" data-family="subtractive" aria-pressed="false">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 2 h16 v10 l-6 6 H2 Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M18 12 h-6 v6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        subtractive <i>carving</i>
+      </button>
+      <button class="fam" data-family="additive" aria-pressed="false">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="2" width="7" height="7" fill="none" stroke="currentColor" stroke-width="2"/><rect x="11" y="2" width="7" height="7" fill="none" stroke="currentColor" stroke-width="2"/><rect x="2" y="11" width="7" height="7" fill="none" stroke="currentColor" stroke-width="2"/><rect x="11" y="11" width="7" height="7" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2 2"/></svg>
+        additive <i>cellular</i>
+      </button>
+    </div>
+    <div class="clsgroup" role="group" aria-label="Culture of light">
+      <span class="clslabel">culture</span>
+      <button class="cul" data-culture="harvest" aria-pressed="false"><span class="dot dot-harvest"></span>harvest</button>
+      <button class="cul" data-culture="filter" aria-pressed="false"><span class="dot dot-filter"></span>filter</button>
+      <button class="cul" data-culture="fragment" aria-pressed="false"><span class="dot dot-fragment"></span>fragment</button>
+      <button class="cul" data-culture="buffer" aria-pressed="false"><span class="dot dot-buffer"></span>buffer</button>
+    </div>
+    <div class="clsreadout">
+      <output id="count" aria-live="polite">117 slides</output>
+      <button id="clear" hidden>file all back</button>
+    </div>
+  </nav>
+</header>
+
+<main id="table" aria-label="The slide table"></main>
+
+<footer class="table-end">
+  <p>Plates generated with Nano Banana&nbsp;2 from the studio's research dossier
+  <em>Daylight as Form</em>; every image's prompt is logged in the studio repository.
+  Facts trace to the dossier; entries marked <span class="unv">unverified</span> await a primary source.</p>
+  <p>Let There Be Light · Design V · UT Austin School of Architecture · Fall 2026</p>
+</footer>
+
+<div class="projector" id="projector" role="dialog" aria-modal="true" aria-label="Projected slide" hidden>
+  <button class="proj-close" id="proj-close" aria-label="Close projection (Esc)">✕</button>
+  <button class="proj-nav proj-prev" id="proj-prev" aria-label="Previous slide (←)">←</button>
+  <figure class="proj-stage">
+    <div class="proj-imgwrap"><img id="proj-img" src="" alt=""></div>
+    <figcaption class="proj-caption">
+      <div class="proj-head">
+        <span class="proj-no" id="proj-no"></span>
+        <h2 id="proj-title"></h2>
+        <p class="proj-meta" id="proj-meta"></p>
+        <p class="proj-tags" id="proj-tags"></p>
+      </div>
+      <div class="proj-body">
+        <p id="proj-what"></p>
+        <ul id="proj-numbers"></ul>
+        <p class="proj-studio" id="proj-studio"></p>
+      </div>
+    </figcaption>
+  </figure>
+  <button class="proj-nav proj-next" id="proj-next" aria-label="Next slide (→)">→</button>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
