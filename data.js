@@ -219,9 +219,9 @@ window.CATALOGUE = [
   "portrait": "images/culdesac-tempe_portrait.jpg",
   "portrait_caption": "Synthetic photograph — a paseo between two three-storey courtyard buildings cut open at 16:00 on a late-July afternoon, sun 36° in the west; furnishing and figures illustrative. The white stucco parapets and the upper west wall opposite burn out at the top of the frame while the whole width of the paseo floor, the doorways and the people on it stand in flat, even shade, the only bright thing at ground level a scatter of leaf-light through the canopy.",
   "instrument": "images/culdesac-tempe_instrument.svg",
-  "instrument_caption": "Three hours of one 21 July afternoon (Tempe 33.4°N, west at left, an 11 m paseo between 9.6 m buildings): the paseo floor takes **0.00 m of direct sun at 15:00, at 16:00 and at 17:00** — the claim holds through the hot afternoon. But the plate also shows who is doing the work. Delete the shade tree and the buildings alone leave **1.81 m of the floor lit at 15:00**; only from 16:00 does the 9.6 m wall shade the full 11 m on its own. Run the same section at solar noon, when this cross-section reads the sun as vertical, and the floor is lit **2.90 m with the tree against 8.90 m without it** — two-thirds of the midday paseo is shaded by canopy, not by architecture. The ordinance frees the section; the massing covers the late afternoon; the tree covers the middle of the day. Patches computed, not drawn.",
+  "instrument_caption": "Three hours of one 21 July afternoon (Tempe 33.4°N, west at left, an 11 m paseo between 9.6 m buildings): the paseo floor takes **0.00 m of direct sun at 15:00, at 16:00 and at 17:00** — the claim holds through the hot afternoon. But the plate also shows who is doing the work. Delete the shade tree and the buildings alone leave **1.81 m of the floor lit at 15:00**; only from 16:00 does the 9.6 m wall shade the full 11 m on its own. Run the same section at solar noon, when this cross-section reads the sun as vertical, and the floor is lit **2.90 m with the tree against 8.50 m without it** — of the 8.10 m of midday shade, 5.60 m is canopy and only 2.50 m is architecture. The ordinance frees the section; the massing covers the late afternoon; the tree covers the middle of the day. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Tempe 33.4°N · E–W section across an 11 m (36 ft) north–south paseo, west at left · two 3-storey courtyard buildings (9.6 m), west-facing shading fins on the east building's paseo facade, one large-canopy shade tree · three hours of one 21 July afternoon, profile angles projected onto the section plane · schematic geometry; paseo width from the published 35–45 ft range, storey height and canopy size unverified",
+   "note": "Tempe 33.4°N · E–W section across an 11 m (36 ft) north–south paseo, west at left · the site grid is cardinal: OSM footprints of the courtyard buildings run 0°/90°/180°/270° to within a degree, which is what lets a N–S paseo and a due-west facade be assumed rather than invented (which of the site's slots is the main paseo is not mapped — unverified, but the published shading strategy puts the devices on the west and south elevations, i.e. onto a north–south slot) · two 3-storey courtyard buildings (9.6 m), west-facing shading fins on the east building's paseo facade, one large-canopy shade tree · three hours of one 21 July afternoon in solar time, altitudes projected onto the section plane (48/36/24° against altitudes of 48/36/23°, the section being nearly perpendicular to the sun's azimuth at those hours) · schematic geometry; paseo width from the published 35–45 ft range, storey height and canopy size unverified",
    "hours": [
     {
      "label": "21 Jul 15:00",
@@ -310,34 +310,34 @@ window.CATALOGUE = [
    "From 2007 the city water authority RADEEF diverted raw sewage to treatment plants — the precondition for uncovering",
    "Holcim Awards Gold, Middle East & Africa (2008, US$100,000) then Global Gold (2009, US$300,000); team of 14, led by Aziza Chaouni and Takako Tajima",
    "Two scales of work: constructed wetlands and citywide canal/bank restoration, plus el-Rcif Plaza as a pedestrian-transit hub with an Indian-mustard phytoremediation garden on a former tannery site",
-   "Length of channel actually uncovered, channel width, and the bank section are not published in metres (unverified); the project proceeds plaza by plaza rather than as one continuous length. The instrument draws an 11 m channel, a 15.8 m clear opening and 9.5 m medina walls, and the channel's bearing is likewise unverified"
+   "Length of channel actually uncovered, channel width, and the bank section are not published in metres (unverified); the project proceeds plaza by plaza rather than as one continuous length. The instrument draws an 11 m channel, a 15.8 m clear opening and 9.5 m medina walls. The bearing is verified: the OSM trace of the Oued Bou Khrareb through the medina spans 775 m north–south against 157 m east–west, so the reach runs roughly N–S (axis about 15°) and the cross-section runs ESE–WNW"
   ],
-  "studio": "The counterfactual is the whole method here, and you can use it on Innsbruck without a river. Take any part of your block that is currently covered — a deck, an undercroft, a podium, a parking slab — and run the instrument twice, once with the cover and once without. The \"before\" column will read 0.00 in every season, because a slab does not have a good season; that is what makes covering a decision of a different kind from massing. Then read the \"after\" column honestly: uncovering does not guarantee sun, it only makes sun possible. In Fez the medina's own walls take the December noon back again. The cover was the absolute; the walls are merely geometry.",
+  "studio": "The counterfactual is the whole method here, and you can use it on Innsbruck without a river. Take any part of your block that is currently covered — a deck, an undercroft, a podium, a parking slab — and run the instrument twice, once with the cover and once without. The \"before\" column will read 0.00 in every season, because a slab does not have a good season; that is what makes covering a decision of a different kind from massing. Then read the \"after\" column honestly: uncovering does not guarantee sun, it only makes sun possible. In Fez the medina's own walls take back half the December water. The cover was the absolute; the walls are merely geometry — and geometry, unlike a slab, has a good season.",
   "img": "images/fez-river-daylighting.jpg",
   "portrait": "images/fez-river-daylighting_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the uncovered channel and its stepped north bank cut open at solar noon in late June, the sun 79° and falling almost straight into the opening; furnishing and figures illustrative. A wide band of the water flashes and the wet stone is lit down to the lowest tread, while the undercut beneath the surviving slab edge opposite goes completely black — the one hour of the year that makes the project's name literal.",
+  "portrait_caption": "Synthetic photograph — the uncovered channel and its stepped bank cut open at solar noon in late June, the sun 79° up and running almost straight down the north–south channel; furnishing and figures illustrative. A wide band of the water flashes and the wet stone is lit down to the lowest tread, while the undercut beneath the surviving slab edge opposite goes completely black — the hour that makes the project's name literal.",
   "instrument": "images/fez-river-daylighting_instrument.svg",
-  "instrument_caption": "Three noons (Fez 34.1°N, south at left), run twice — once as built, once with the concrete cover put back. Covered, the water surface returns **0.00 m of direct sun at every hour of every season**, which is the honest computed statement of what a slab is: not a bad orientation, an absolute. Uncovered, the same water takes **8.48 m of lit surface at June noon and 2.27 m at the equinox**, and all three of the north bank's treads are lit to 1.60 m each. In December the answer is **0.00 m again** — at a 33° noon the 9.5 m medina walls close the 15.8 m opening on their own, and only the topmost tread, 1.26 m of it, still catches sun. The slab cost every season; the medina costs one. Patches computed, not drawn.",
+  "instrument_caption": "Three noons (Fez 34.1°N), run twice — once as built, once with the concrete cover put back. The channel's bearing is measured, not guessed: the medina reach of the Oued Bou Khrareb runs 775 m north–south against 157 m east–west, so the cross-section runs ESE–WNW and the noon sun travels along the canyon, reading in section as profile angles of **87° / 80° / 68°**. Covered, the water surface returns **0.00 m of direct sun at every hour of every season**, which is the honest computed statement of what a slab is: not a bad orientation, an absolute. Uncovered, the same water takes **10.32 m of its 11 m at June noon, 8.71 m at the equinox and still 5.75 m in December**, and all three treads of the stepped bank are lit their full 1.60 m at every season. The medina walls cost the winter water half its width; the slab cost it everything, in every season, for forty years. (A north–south canyon is why: rotate this section to the east–west reading the earlier draft assumed and December collapses to zero — the bearing is doing more work here than the wall heights.) Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Fez 34.1°N · N–S section across the channel at a plaza phase, south at left · water surface taken as datum z=0, street/plaza level 3.5 m above it, medina blocks 9.5 m above the plaza · 11 m channel, 15.8 m clear between building faces, north bank stepped in three terraces to the water · solar-noon profile angles per season · schematic geometry: channel width, bank section and the channel's true bearing are unverified",
+   "note": "Fez 34.1°N · cross-section across the channel, ESE bank (the tall medina block) at left, WNW bank with the stepped terraces at right · the bearing is measured, not assumed: the OSM trace of the Oued Bou Khrareb through the medina spans 775 m north–south against 157 m east–west, i.e. the reach runs roughly N–S on an axis of about 15°, so the cross-section runs ESE–WNW and the noon sun travels nearly ALONG the channel rather than across it · projected onto that section plane the solar-noon altitudes of 79°, 56° and 33° read as profile angles of 87°, 80° and 68° — near-vertical, which is the honest consequence of a north–south canyon and the reason the earlier east–west reading understated every season · at this geometry the projected angle is sensitive to the reach's local bearing: a 10° swing in the channel's course moves the December profile angle by roughly 10° · water surface taken as datum z=0, street/plaza level 3.5 m above it, medina blocks 9.5 m above the plaza · 11 m channel, 15.8 m clear between building faces, one bank stepped in three terraces to the water · schematic geometry: channel width and bank section are unverified",
    "hours": [
     {
      "label": "Jun 21 noon",
-     "deg": 79,
+     "deg": 87,
      "color": "#EFCB8A",
-     "m2": 206.6
+     "m2": 218.6
     },
     {
      "label": "equinox noon",
-     "deg": 56,
+     "deg": 80,
      "color": "#E3993E",
-     "m2": 166.0
+     "m2": 208.1
     },
     {
      "label": "Dec 21 noon",
-     "deg": 33,
+     "deg": 68,
      "color": "#B85331",
-     "m2": 109.6
+     "m2": 188.9
     }
    ]
   }
@@ -368,9 +368,9 @@ window.CATALOGUE = [
   "portrait": "images/freiburg-rieselfeld_portrait.jpg",
   "portrait_caption": "Synthetic photograph — an 18 m Rieselfeld street cut open through two facing four-storey rows and into a top-floor and a ground-floor south-facing room, at solar noon in late December, sun 19° in the south; furnishing and figures illustrative. The top floor is full of low winter light reaching more than three metres across its floor, while the street and both lower storeys lie entirely in the facing row's shadow.",
   "instrument": "images/freiburg-rieselfeld_instrument.svg",
-  "instrument_caption": "Freiburg 48.0°N, two 12.5 m rows across an 18 m street, rooms cut open at the ground and fourth floors. At December noon (19°) the rule delivers for the top of the section and nothing else: the fourth-floor room takes **7.80 m²**, the beam running **3.53 m** across its floor and up to 11.50 m on the back wall, while the ground-floor room and the entire 18 m street return **0.00 m²** — the shadow line stands at 6.30 m on the facade, above the second floor's heads. At the equinox (42°) both rooms take an identical **2.81 m²** and 4.15 m of street is lit; at June noon (65°) both drop to 0.81 m², because the steeper the sun the shorter the throw from the window head — 1.21 m of floor against the equinox's 2.89 m — while 12.18 m of street is lit. Clearing the shadow off a ground-floor sill at 19° would take about 35 m between rows — twice the street the rule actually builds. Patches computed, not drawn.",
+  "instrument_caption": "Freiburg 48.0°N, two 12.5 m rows across an 18 m street, rooms cut open at the ground and fourth floors — drawn due south, as the rule states itself. (The built district is rotated: footprint bearings give a dominant 125°/305° row axis, so real habitable facades look about 215°, and the same noons projected onto that section read 69/48/22° instead of 65/42/19°. The canonical diagram is therefore the conservative case, and the numbers below are the rule's own worst reading of itself.) At December noon (19°) the rule delivers for the top of the section and nothing else: the fourth-floor room takes **7.80 m²**, the beam running **3.53 m** across its floor and up to 11.50 m on the back wall, while the ground-floor room and the entire 18 m street return **0.00 m²** — the shadow line stands at 6.30 m on the facade, above the second floor's heads. At the equinox (42°) both rooms take an identical **2.81 m²** and 4.15 m of street is lit; at June noon (65°) both drop to 0.81 m², because the steeper the sun the shorter the throw from the window head — 1.21 m of floor against the equinox's 2.89 m — while 12.18 m of street is lit. Clearing the shadow off a ground-floor sill at 19° would take about 35 m between rows — twice the street the rule actually builds. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Freiburg 48.0°N · canonical street cross-section of the solar district, south at left · two four-storey rows (4 × 3.0 m + parapet = 12.5 m) across an 18 m street, south/south-west-facing habitable facades glazed for passive gain (sill 0.6 m, head 2.6 m) · the north row cut open at the ground floor and the fourth floor, rooms 5.2 m deep · solar-noon profile angles per season · schematic geometry; row spacing and storey height not published in the available sources (unverified)",
+   "note": "Freiburg 48.0°N · canonical street cross-section of the solar district, south at left · two four-storey rows (4 × 3.0 m + parapet = 12.5 m) across an 18 m street, south/south-west-facing habitable facades glazed for passive gain (sill 0.6 m, head 2.6 m) · the north row cut open at the ground floor and the fourth floor, rooms 5.2 m deep · solar-noon profile angles per season · part III: this is the rule's canonical situation, drawn due south. On the ground the built rows are rotated — OSM footprint bearings across Rieselfeld give a dominant ≈125°/305° axis with a secondary ≈105° family, so real habitable facades look ≈215° (SW) and ≈195° (SSW); projected onto a section perpendicular to a 215° facade the same three noons read 69/48/22° instead of 65/42/19°, so the due-south diagram drawn here is the conservative reading of the rule, not the flattering one · schematic geometry; row spacing and storey height not published in the available sources (unverified)",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -1003,9 +1003,9 @@ window.CATALOGUE = [
   "portrait": "images/neom-line_portrait.jpg",
   "portrait_caption": "Synthetic photograph — the canyon cut across at solar noon in December, the sun 38° at 28.1°N and as high as it will get that day; furnishing and figures illustrative. The top hundred metres of the far wall glare white and the mirror returns nothing but sky and the wall opposite, while the floor, its planting and the lower thirty storeys of both walls stand in unbroken shadow — the hour chosen because it is the best one winter offers.",
   "instrument": "images/neom-line_instrument.svg",
-  "instrument_caption": "Three noons (Tabuk 28.1°N, canyon assumed east–west). At June noon, 85°, the floor takes **156.3 m of its 200 m**. At the equinox, 62°, it takes **0.0 m**; at December noon, 38°, **0.0 m** — and since noon is the day's highest sun, those are zeros for every hour of those days, not just for noon. Rotate the section 45° to the fact sheet's NW–SE bearing, which is the more generous reading, and the equinox recovers **8.3 m of 200 (4.1%)** while December stays at zero. Measured as area rather than width, the lowest 50 m of the canyon — the storeys where a street would be — receives **7,922 m² of direct sun per metre of length at June noon and 0.0 m² at both the equinox and in December**. The mirrors are not in this computation, and that is the point: what they return is the wall opposite. Patches computed, not drawn.",
+  "instrument_caption": "Three noons (Tabuk 28.1°N, canyon assumed east–west). At June noon, 85°, the floor takes **156.3 m of its 200 m**. At the equinox, 62°, it takes **0.0 m**; at December noon, 38°, **0.0 m** — and since noon is the day's highest sun, those are zeros for every hour of those days, not just for noon. Rotate the section 45° to the reported NW–SE bearing and the equinox recovers **11.2 m of 200 (5.6%)** — the noon profile angle rises from 62° to 69° — while December, at a 48° projected angle against a 500 m wall, stays at zero. Measured as area rather than width, the lowest 50 m of the canyon — the storeys where a street would be — receives **7,922 m² of direct sun per metre of length at June noon and 0.0 m² at both the equinox and in December**. The mirrors are not in this computation, and that is the point: what they return is the wall opposite. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Tabuk 28.1°N · cross-section of the canyon as announced: two 500 m mirrored walls 200 m apart · the section assumes the line runs east–west, the orientation the project's own 'high summer arc, low winter arc' argument presupposes; the built bearing is unverified · solar-noon profile angles per season — noon is the day's maximum, so a zero here is a zero for every hour of that day · direct beam only: the mirrored surfaces reflect, but reflection is not this instrument's claim",
+   "note": "Tabuk 28.1°N · cross-section of the canyon as announced: two 500 m mirrored walls 200 m apart · the published alignment is described as running roughly east–west, with reaches trending NW–SE; the section is drawn on the east–west reading, which is the BEST case for the project's own 'high summer arc, low winter arc' argument, and the caption re-runs it rotated 45° to the NW–SE reading (equinox 62° → 69° projected, floor 0.0 → 11.2 m; December still zero) so the critique does not rest on the more favourable bearing · solar-noon profile angles per season — noon is the day's maximum, so a zero here is a zero for every hour of that day · direct beam only: the mirrored surfaces reflect, but reflection is not this instrument's claim",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -2202,7 +2202,7 @@ window.CATALOGUE = [
   "portrait": "images/iba-siza-bonjour-tristesse_portrait.jpg",
   "portrait_caption": "Synthetic photograph — Block 121 cut open from the rear court into the ground-floor day-care at noon in late September, sun 38° from the south; furnishing and figures illustrative. One low blade clears the neighbouring rear wing, lays a 1.6 m strip on the court gravel and reaches about three metres across the day-care floor; six storeys of grey punched windows stand in full sun above, and the corridor behind the room has nothing but the court's reflected grey.",
   "instrument": "images/iba-siza-bonjour-tristesse_instrument.svg",
-  "instrument_caption": "Three noons (Berlin 52.5°N, south at left): the rear court's ground floor is a two-season room. At June noon 13.0 m of the court's 21.7 m floor is lit, at the equinox only 1.6 m — yet the day-care behind the court window does *better* at the equinox, 3.37 m² of direct sun against 1.07 m² in June, because the lower sun drives roughly three metres deeper into the room. In December both go to 0.00 m²: the shadow line stands at 10.6 m on the court facade, above the third floor. Patches computed, not drawn.",
+  "instrument_caption": "Three noons (Berlin 52.5°N, south at left): the rear court's ground floor is a two-season room. At June noon 13.0 m of the court's 21.7 m floor is lit, at the equinox only 1.6 m — yet the day-care behind the court window does *better* at the equinox, 3.37 m² of direct sun against 1.07 m² in June, because the lower sun drives roughly three metres deeper into the room. In December both go to 0.00 m²: the shadow line stands at 10.6 m on the court facade, above the third floor. One measured caveat: the mapped footprint puts the court facade at ≈212° (SSW), not due south, so the drawn noons understate the sun by 2–4° and the court's real best hour is mid-afternoon — the plate is the conservative reading. Patches computed, not drawn.",
   "instrument_meta": {
    "note": "Berlin 52.5°N · N–S section, south at left · 5-storey neighbouring rear wing (16 m) at left, 22 m rear court, Siza's 7-storey block-edge (21 m, 14 m deep) at right with the ground-floor day-care window (sill 0.9 m, head 2.7 m) on the court · solar-noon profile angles per season · schematic geometry, court width and room depths unverified",
    "hours": [
@@ -2343,29 +2343,29 @@ window.CATALOGUE = [
   "studio": "This is the ziggurat used twice over — once for the dwellings, once for the street below them. If your Innsbruck block leans its section away from the courtyard rather than standing vertical, the court's sky-view factor rises with every floor and each set-back becomes an outdoor room that is not in its neighbour's shadow. The discipline to import is that the concourse below is not asked to live off the same sky: give the ground its own top light and the section stops being a zero-sum argument between street and dwelling.",
   "img": "images/brunswick-centre.jpg",
   "portrait": "images/brunswick-centre_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — one A-frame terrace and the concourse cut open on a clear late-June evening around 19:00, sun low in the northwest; furnishing and figures illustrative. Only the topmost tiers still hold sun in their winter gardens; the lower tiers and the whole concourse floor have already gone blue.",
+  "portrait_caption": "Synthetic photograph — one A-frame terrace and the concourse cut open on a clear late-June evening around 20:00, sun 10° up in the northwest; furnishing and figures illustrative. Only the topmost tiers still hold sun in their winter gardens; the lower tiers and the whole concourse floor have already gone blue.",
   "instrument": "images/brunswick-centre_instrument.svg",
-  "instrument_caption": "Computed with the opposite terrace deleted, every one of the six winter gardens is 100% lit at all three June afternoon hours — the A-frame never shades itself, which is the whole claim of the stepped section. Put the facing terrace back and the shading is entirely mutual, not internal: at 15:00 (51°) all six tiers are lit and 14.0 m of the 20 m concourse floor with them; by 17:00 (32°) the concourse floor is gone but every winter garden survives; by 19:00 (15°) only the top three tiers are lit, the fourth at 39%, the lowest two at zero. Patches computed, not drawn.",
+  "instrument_caption": "The block's measured bearing sets the hours: its two terraces run at 159.5° (OpenStreetMap footprints of Foundling Court and O'Donnell Court), so the winter gardens face 249.5° (WSW) and 69.5° (ENE), and the plate draws three hours of one June afternoon on the WSW face — 16:00, 18:00 and 20:00 BST, whose computed profile angles in the section plane are 46°, 30° and 14°. Computed with the opposite terrace deleted, every one of the six winter gardens is 100% lit at all three — the A-frame never shades itself, which is the whole claim of the stepped section. Put the facing terrace back and the shading is entirely mutual, not internal: at 16:00 all six tiers are lit and 10.5 m of the 20 m concourse floor with them; by 18:00 the concourse floor is gone but every winter garden survives; by 20:00 only the top three tiers are lit, the fourth at 26%, the lowest two at zero. The terrace opposite runs on the mirror timetable — its east-north-east gardens lose the sun at about 12:20 BST and take none of these three hours. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "London 51.5°N · E–W section across the north–south concourse, west at left · two terraces of 7 tiers stepping back from the concourse, glazed winter gardens on every stepped face, 20 m concourse open to the sky · three hours of one June afternoon (profile angles projected onto the E–W section plane) · 8-storey height published, step dimensions schematic (unverified)",
+   "note": "London 51.52°N · section across the concourse, west at left · the two terraces are measured from their OpenStreetMap footprints (Foundling Court way 4254054, O'Donnell Court way 4254051) at a long-axis bearing of 159.5°, so the concourse runs NNW–SSE and the winter gardens face 69.5° (ENE) and 249.5° (WSW); the section is cut perpendicular to those faces · three hours of one June afternoon on the WSW face, profile angles computed from solar altitude/azimuth (16:00 BST alt 46.0° az 247.5° → 46°; 18:00 alt 27.7° az 273.5° → 30°; 20:00 alt 9.8° az 295.6° → 14°) · the ENE terrace opposite takes the mirrored morning hours and is dark all afternoon · two terraces of 7 tiers stepping back from the concourse, glazed winter gardens on every stepped face, 20 m concourse open to the sky · 8-storey height published, step dimensions schematic (unverified)",
    "hours": [
     {
-     "label": "Jun 21 ~15:00",
-     "deg": 51,
+     "label": "Jun 21 ~16:00",
+     "deg": 46,
      "color": "#EFCB8A",
-     "m2": 817.9
+     "m2": 778.4
     },
     {
-     "label": "Jun 21 ~17:00",
-     "deg": 32,
+     "label": "Jun 21 ~18:00",
+     "deg": 30,
      "color": "#E3993E",
-     "m2": 623.0
+     "m2": 598.6
     },
     {
-     "label": "Jun 21 ~19:00",
-     "deg": 15,
+     "label": "Jun 21 ~20:00",
+     "deg": 14,
      "color": "#B85331",
-     "m2": 408.8
+     "m2": 395.3
     }
    ]
   }
@@ -2490,7 +2490,7 @@ window.CATALOGUE = [
   "portrait": "images/centraal-beheer_portrait.jpg",
   "portrait_caption": "Synthetic photograph — one glazed interstice between two cube-clusters cut open at a bright March midday; furnishing and figures illustrative. The shaft is legible as a column of light dropping past three stacked platforms; the beam is caught and stopped on the middle gallery, and the internal street below reads as an evenly grey, sheltered outdoor room.",
   "instrument": "images/centraal-beheer_instrument.svg",
-  "instrument_caption": "Computed at 52.2°N for a 6 m wide, 9 m deep interstice, direct sun reaches the internal street only at the 61° June noon, and then as a single strip 0.82 m wide (x 5.2–6.0) hard against the far wall. At the 38° equinox noon the street records 0.00 m and the beam dies on the middle gallery instead, which takes 4.58 m of sun — its best hour of the three. At the 14° December noon the whole well is effectively shut: 0.01 m on the middle gallery, nothing below it. The street is not a sunlit space and was never going to be; the platforms are. Patches computed, not drawn.",
+  "instrument_caption": "Computed at 52.2°N for a 6 m wide, 9 m deep interstice, direct sun reaches the internal street only at the 61° June noon, and then as a single strip 2.48 m wide (x 5.2–7.7) that slides in under the lip of the far gallery. At the 38° equinox noon the street records 0.00 m and the beam dies on the middle gallery instead, which takes 4.59 m of sun — its best hour of the three. At the 14° December noon the whole well is shut: 0.00 m on the middle gallery, nothing below it. The street is not a sunlit space and was never going to be; the platforms are. Patches computed, not drawn.",
   "instrument_meta": {
    "note": "Apeldoorn 52.2°N · section across one glazed interstice between two 9 m cube-clusters, sun side at left · well 6 m wide, 9 m deep to the internal street; platforms at z 3 / 6 / 9 step alternately into the void (left gallery at z 3, right gallery at z 6) · the gap is roofed in glass at z 9.35 and treated here as transparent · noon profile angles per season · schematic geometry",
    "hours": [
@@ -2539,7 +2539,7 @@ window.CATALOGUE = [
   "portrait": "images/jeanne-hachette_portrait.jpg",
   "portrait_caption": "Synthetic photograph — one representative south-facing terraced flank of Centre Jeanne Hachette cut open at June noon; furnishing and figures illustrative. The planted terraces run up the section as a cascade of lit slabs, each one a bright horizontal band above its parapet of shrubs, while the rooms set back behind them hold only a metre of sun at the glass line and fall away into cool grey concrete.",
   "instrument": "images/jeanne-hachette_instrument.svg",
-  "instrument_caption": "Computed on one representative flank at 48.8°N, the three noon hours swap the sun between the terrace and the room: at 65° the terrace floor carries 2.77 m of its 3.25 m clear width and the room behind takes only 1.19 m; at 41° the terrace is down to 2.05 m and the room up to 2.93 m; at 18° the 1.10 m planted parapet extinguishes its own terrace almost completely (0.05 m lit) while the low sun passes over it and runs 7.85 m into the living room. Total lit section rises 298.1 → 307.7 → 337.7 m² as the sun drops — the ziggurat gets brighter, not darker, in winter, but only inside. Patches computed, not drawn.",
+  "instrument_caption": "Computed on one representative flank at 48.8°N, the three noon hours swap the sun between the terrace and the room: at 65° the terrace floor carries 2.74 m of its 3.25 m clear width and the room behind takes only 1.19 m; at 41° the terrace is down to 1.99 m and the room up to 2.93 m; at 18° the 1.10 m planted parapet throws a 3.39 m shadow and extinguishes its own 3.25 m terrace completely (0.00 m lit) while the low sun passes over it and runs 7.85 m into the living room. Total lit section rises 298.1 → 307.7 → 337.7 m² as the sun drops — the ziggurat gets brighter, not darker, in winter, but only inside. Patches computed, not drawn.",
   "instrument_meta": {
    "note": "Ivry-sur-Seine 48.81°N · the star plan has NO single orientation: this is ONE representative terraced flank, the south-facing stack, taken as a section perpendicular to it, south at left · six levels at 2.80 m, each set back 3.50 m, planting parapet 1.10 m at every terrace edge · noon profile angles per season · schematic geometry",
    "hours": [
@@ -2622,40 +2622,41 @@ window.CATALOGUE = [
   "family": "additive",
   "culture": "filter",
   "style": "model",
-  "what": "A 200 m slab is lifted clear of the ground on a continuous open colonnade and every dwelling above is reached from one external gallery running the building's whole length — vertical cores are replaced by a daylit street in the air. The facade is a strict repetition of identical windows and identical structural bays, so the light that reaches the dwellings is metered by two things only: the depth of the gallery in front of the window, and the season. That makes the gallery a permanent brise-soleil that nobody designed as one. Rossi's uniformity is usually read as a monument to type; in section it is also a fixed shading device with a very sharp seasonal switch.",
+  "what": "A 200 m slab is lifted clear of the ground on a continuous open colonnade and every dwelling above is reached from one external gallery running the building's whole length — vertical cores are replaced by a daylit street in the air. The facade is a strict repetition of identical windows and identical structural bays, so the light that reaches the dwellings is metered by two things only: the depth of the gallery in front of the window, and the hour. That makes the gallery a permanent brise-soleil that nobody designed as one. Rossi's uniformity is usually read as a monument to type; in section it is also a fixed shading device with a very sharp switch — and because the slab in fact stands almost north–south, that switch is daily rather than seasonal.",
   "numbers": [
    "Rossi's Building D is approximately 200 m long, on a continuous open ground-floor colonnade, with 2–3 storeys of gallery-access flats above",
    "One external access gallery serves the full building length; no individual stair cores to the flats",
    "Aymonino's adjoining blocks: A1/A2 8-storey slabs, B a 6-storey slab, C a 2-storey connector; 440 apartments across the whole complex",
    "Construction 1969–74 (some sources give 1972 for Building D); official name Monte Amiata Housing",
-   "Arcade height, gallery width, window-bay dimensions and the block's true orientation are not published (unverified) — the section here is schematic at a nominal south aspect"
+   "Arcade height, gallery width and window-bay dimensions are not published (unverified) — the section here is schematic",
+   "The block's orientation is not stated in the sources either, but its OpenStreetMap footprint (ways 356785222 + 356785227, at Wikipedia's 45.4996°N 9.1006°E) gives a long axis 12.4° east of north: the two long facades face about 102° (ESE) and 282° (WNW), so neither is a south facade and neither takes a noon sun"
   ],
-  "studio": "Access galleries are usually argued about as circulation and cost; this case says they are first of all a light decision. A 2.4 m gallery under the slab above hands the flat behind it winter sun and nothing else — which is exactly backwards for a room that overheats in July, and exactly right for a north-alpine winter. On the Innsbruck block, if you use a deck-access section, draw the profile-angle triangle from the deck edge to the window head before you fix the deck width; and remember the second half of the TRANSFER — the ground floor you gave to the colonnade is the brightest, most public room in the building.",
+  "studio": "Access galleries are usually argued about as circulation and cost; this case says they are first of all a light decision — and that the decision is only half made when you fix the deck width, because the other half is which way the deck points. A 2.4 m gallery under the slab above shuts the flat behind it completely while the sun stands high in the section and opens it completely in the last two hours before sunset; on Rossi's west-north-west face that means the gift arrives on June evenings and is nearly absent in December, which is exactly backwards for a room that overheats in July. On the Innsbruck block, if you use a deck-access section, draw the profile-angle triangle from the deck edge to the window head before you fix the deck width — but draw it for the hours the facade actually faces, not for noon; and remember the second half of the TRANSFER — the ground floor you gave to the colonnade is the brightest, most public room in the building.",
   "img": "images/gallaratese.jpg",
   "portrait": "images/gallaratese_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — Building D cut open at the access gallery and seen along its length at December noon, the winter sun 21° above the horizon; furnishing and figures illustrative. The low sun rakes in under the gallery slab and reaches the flats for the only time in the year, while the deck itself falls into shade and the identical piers throw a rhythm of long bars down the 200 m run.",
+  "portrait_caption": "Synthetic photograph — Building D cut open at the access gallery and seen along its length on a clear late-June evening around 20:00, the sun 11° up in the west-north-west; furnishing and figures illustrative. The last low light drives straight in under the gallery slab, fills the windows and lays a long patch across the living-room floors, while the deck itself has already gone into shade and the open colonnade at grade runs bright end to end.",
   "instrument": "images/gallaratese_instrument.svg",
-  "instrument_caption": "The gallery is a fixed brise-soleil with a hard seasonal edge: at June noon (68°) and equinox noon (45°) the computed direct sun on the flat's window is 0.00 m and on the flat's floor 0.00 m — everything is intercepted by the deck above and lands on the gallery instead (0.39 and 1.01 m of lit deck). Only the 21° December sun gets under: 0.92 m of lit window height and a 2.25 m sun patch on the living-room floor. Meanwhile the open colonnade at grade runs from 1.81 m of lit floor in June to 9.40 m in December. Patches computed, not drawn.",
+  "instrument_caption": "The gallery is a fixed brise-soleil, but its switch is daily, not seasonal: the block's measured bearing — 12.4° east of north, from its OpenStreetMap footprint — puts the gallery on a west-north-west facade that never takes a noon sun at all. Across one June afternoon the computed direct sun on the flat's window runs 0.00 m at 16:00 (57° profile), then 0.31 m of the 1.30 m opening at 18:00 (32°), then 1.27 m — 98% of it — at 20:00 (11°), by which point a 2.58 m patch lies on the living-room floor. The deck in front moves the other way, 0.80 / 0.50 / 0.00 m, and the open colonnade at grade goes 2.86 / 7.04 / 9.40 m of its 9.4 m. Re-run for a December afternoon the same section gives 0.00 m of window at 14:00 (59°), 0.87 m of floor at 15:00 (28°) and 1.65 m at 16:00 (9°) — and the facade is in shade until about 13:20 and dark again by 16:45. The device is at its most generous exactly when the flats least need it. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Milan 45.5°N · transverse section through the 200 m slab, gallery side at left (nominal south — the block's true orientation is unpublished) · open colonnade at grade, two gallery-access levels above, one repeated punched bay per level · the colonnade piers run in the longitudinal direction and are out of the cut plane · noon profile angles per season · schematic geometry",
+   "note": "Milan 45.50°N · transverse section through the 200 m slab, gallery side at left · the block's long axis is NOT east–west: measured from its OpenStreetMap footprint (ways 356785222 / 356785227, Wikipedia 45.4996°N 9.1006°E) it runs 12.4° east of north, so the two long facades face 102° (ESE) and 282° (WNW) and neither ever sees a noon sun square on · the story is therefore a DAILY one, not a seasonal one: three hours of one June afternoon on the WNW face, profile angles computed from solar altitude/azimuth (16:00 CEST alt 51.8° az 247.9° → 57°; 18:00 alt 31.2° az 272.7° → 32°; 20:00 alt 10.8° az 292.5° → 11°) · open colonnade at grade, two gallery-access levels above, one repeated punched bay per level · the colonnade piers run in the longitudinal direction and are out of the cut plane · which of the two long faces carries the ballatoio is not stated in the sources reviewed; the ESE face sees the mirrored morning hours · schematic geometry",
    "hours": [
     {
-     "label": "Jun 21 noon",
-     "deg": 68,
+     "label": "Jun 21 ~16:00",
+     "deg": 57,
      "color": "#EFCB8A",
-     "m2": 19.1
+     "m2": 23.1
     },
     {
-     "label": "equinox noon",
-     "deg": 45,
+     "label": "Jun 21 ~18:00",
+     "deg": 32,
      "color": "#E3993E",
-     "m2": 28.8
+     "m2": 37.0
     },
     {
-     "label": "Dec 21 noon",
-     "deg": 21,
+     "label": "Jun 21 ~20:00",
+     "deg": 11,
      "color": "#B85331",
-     "m2": 52.2
+     "m2": 71.3
     }
    ]
   }
@@ -2727,34 +2728,35 @@ window.CATALOGUE = [
    "For most of the build-out the site lay in a category 1 exclusive residential district — Japan's most restrictive residential zoning, capping height and site coverage — credited as the origin of the low-rise, small-footprint massing (exact height cap not independently confirmed — unverified)",
    "A sequence of low buildings, mostly 2–4 storeys, stepping with the slope and linked by intimate courtyards and passages rather than one continuous street facade (individual phase storey counts unverified)",
    "Maki received the 1993 Pritzker Prize, with Hillside Terrace cited by the jury as the fullest demonstration of his \"group form\" theory",
-   "Individual courtyard widths, plot depths and per-phase storey heights are not published in the sources checked (unverified)"
+   "Individual courtyard widths, plot depths and per-phase storey heights are not published in the sources checked (unverified)",
+   "Kyu-Yamate-dori at Sarugakucho runs 137.4° — north-west to south-east, not north–south — measured from its OpenStreetMap centreline (ways 258432967 and 777917115), with the Hillside Terrace footprints standing square to it"
   ],
   "studio": "Dispersal is a TRANSFER, not a sacrifice: the same permitted volume, cut into pieces so the ground between the pieces becomes a room. What the computation adds is a warning — the gaps only work if they are wide relative to the volumes that face them, and the moment any one volume doubles in height, its gap goes dark. On the Innsbruck block this is the argument against consolidating your GFA into one tall bar \"to free up open space\": test each gap's H/W at equinox noon before you decide where the height goes, and put the tall piece at the north end of the site where its shadow falls on itself.",
   "img": "images/hillside-terrace.jpg",
   "portrait": "images/hillside-terrace_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — a strip along Kyu-Yamate-dori cut through two low phase-volumes and the courtyard gap between them at equinox noon in late March, the Tokyo sun at 54° due south; furnishing and figures illustrative. Half the gap's paving lies in flat bright sun and half in the shadow the volume to its south throws across it, the line running dead straight over the concrete while the shopfronts behind stay dim.",
+  "portrait_caption": "Synthetic photograph — a strip along Kyu-Yamate-dori cut through two low phase-volumes and the courtyard gap between them at equinox noon in late March, the Tokyo sun at 54° due south; furnishing and figures illustrative. Nearly two-thirds of the gap's paving lies in flat bright sun and the rest in the shadow the volume up-street throws across it, the line running dead straight over the concrete while the shopfronts behind stay dim.",
   "instrument": "images/hillside-terrace_instrument.svg",
-  "instrument_caption": "Three noons at 35.65°N along a schematic strip of three volumes — 10 m, 7 m and 13 m tall with their top floors set back 2 m — separated by two 10 m gaps. In June the gaps are 85% and 92% sunlit (17.7 m of 20 m); at equinox 48% and 70% (11.7 m); in December 0% and 4%, so the courtyards are a three-season room, not a four-season one. The test that matters is the counterfactual: rebuild the first volume as a code-maximising 20 m block on exactly the same 10 m footprint and its gap falls from 4.8 m to 0.00 m at equinox and from 8.5 m to 5.8 m in June. Dispersing the bulk is what keeps the interstice lit. Every dimension here is schematic — the built phase heights and gap widths are unpublished. Patches computed, not drawn.",
+  "instrument_caption": "Three noons at 35.65°N along a schematic strip of three volumes — 10 m, 7 m and 13 m tall with their top floors set back 2 m — separated by two 10 m gaps. The street runs 137.4°, measured from its OpenStreetMap centreline, so the noon sun meets this along-street section at 42.6° and the profile angles are the projected 81° / 62° / 39°, not the raw noon altitudes. In June the gaps are 89% and 94% sunlit (18.3 m of 20 m); at equinox 63% and 79% (14.3 m); in December 0% and 35% (3.5 m), so the courtyards are a three-season room, not a four-season one. The test that matters is the counterfactual: rebuild the first volume as a code-maximising 20 m block on exactly the same 10 m footprint and its gap falls from 6.33 m to 0.00 m at equinox and from 8.91 m to 6.85 m in June. Dispersing the bulk is what keeps the interstice lit. Every dimension here is schematic — the built phase heights and gap widths are unpublished, and because the street is a diagonal the same noon shadow also slides across it, which this strip does not show. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Daikanyama, Tokyo 35.65°N · strip section ALONG Kyu-Yamate-dori (the street runs roughly north–south), south at left, north at right · three low phase-volumes of 10 m frontage — 10 m, 7 m and 13 m tall, each with its top floor set back 2 m from its north face — separated by two 10 m courtyard gaps · the site's gentle slope is omitted and every dimension is schematic (individual phase heights and courtyard widths are unpublished — unverified) · noon profile angles per season",
+   "note": "Daikanyama, Tokyo 35.65°N · strip section ALONG Kyu-Yamate-dori · the street does NOT run north–south: measured from its OpenStreetMap centreline at Sarugakucho (ways 258432967 and 777917115) it runs 137.4°, i.e. north-west to south-east, and the Hillside Terrace footprints stand square to it · the noon sun (azimuth ≈180°) therefore meets this section plane at 42.6°, so the angles below are the noon altitudes PROJECTED into the along-street plane, not the altitudes themselves (Jun 21 alt 77.8° → 81°; equinox 54.5° → 62°; Dec 21 30.9° → 39°) · up-street (south-east) at left, down-street (north-west) at right · a noon shadow also slides ACROSS the street by the same trigonometry, so this strip reads the along-street reach only · three low phase-volumes of 10 m frontage — 10 m, 7 m and 13 m tall, each with its top floor set back 2 m from its down-street face — separated by two 10 m courtyard gaps · the site's gentle slope is omitted and every dimension is schematic (individual phase heights and courtyard widths are unpublished — unverified)",
    "hours": [
     {
      "label": "Jun 21 noon",
-     "deg": 78,
+     "deg": 81,
      "color": "#EFCB8A",
-     "m2": 486.7
+     "m2": 490.7
     },
     {
      "label": "equinox noon",
-     "deg": 54,
+     "deg": 62,
      "color": "#E3993E",
-     "m2": 453.1
+     "m2": 465.4
     },
     {
      "label": "Dec 21 noon",
-     "deg": 31,
+     "deg": 39,
      "color": "#B85331",
-     "m2": 386.2
+     "m2": 412.7
     }
    ]
   }
@@ -2883,7 +2885,7 @@ window.CATALOGUE = [
   "portrait": "images/immeuble-villas_portrait.jpg",
   "portrait_caption": "Synthetic photograph — one double-height villa cell and its terrace-garden cut open at late-March midday, an equinox sun 41° above the southern horizon; furnishing and figures illustrative. Sun fills most of the five-metre terrace and catches the small trees at its edge, then just crosses the glass line as a narrow band on the living-room floor while the deep room and its mezzanine stay in cool shadow.",
   "instrument": "images/immeuble-villas_instrument.svg",
-  "instrument_caption": "The double-height terrace works as a seasonal valve, and the three noons show the switch: in June the sun stops on the terrace (1.60 m of lit terrace floor, 0.00 m inside the room); at equinox it just crosses the threshold (3.65 m terrace, 0.51 m room); in December the 18° sun passes almost the whole terrace and lays 7.00 m of sun across the living-room floor, stopped only by the mezzanine's edge. The unit gets its winter sun precisely because the aperture is two storeys tall. Patches computed, not drawn.",
+  "instrument_caption": "The double-height terrace works as a seasonal valve, and the three noons show the switch: in June the sun stops on the terrace (1.60 m of lit terrace floor, 0.00 m inside the room); at equinox it just crosses the threshold (3.65 m terrace, 0.51 m room); in December the 18° sun passes almost the whole terrace and lays 7.00 m of sun across the living-room floor — the full depth of the room, running on under the mezzanine to the back wall, which is the only thing that stops it. The unit gets its winter sun precisely because the aperture is two storeys tall. Patches computed, not drawn.",
   "instrument_meta": {
    "note": "Project, nominal Paris latitude 48.9°N (unbuilt, sans lieu — no real site or orientation) · section through two stacked villa cells, terrace side at left · each cell is double-height: a 5 m open-air terrace-garden void in front, the villa's living room behind with a mezzanine over its rear half · roof solarium above · noon profile angles per season · schematic geometry",
    "hours": [
@@ -3073,11 +3075,11 @@ window.CATALOGUE = [
   "studio": "Dual aspect is a plan claim that has to be paid for in section, and the exchange rate is envelope. If your Innsbruck block wants every unit reaching two sides, the honest version is to fragment the bar and keep the slots — then measure what the slot actually delivers before you call it an aspect. Keeling House is the reference for admitting the trade openly: more wall, more heat loss, more corner, in exchange for cross-light and cross-ventilation in every home.",
   "img": "images/keeling-house.jpg",
   "portrait": "images/keeling-house_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — one maisonette wing, its slot and the service tower cut open on a June evening around 18:00, sun low in the northwest at 26°; furnishing and figures illustrative. Low western light takes the outer face over its full height while the same home's opposite window, four metres from the blank flank of the core, holds only grey sky.",
+  "portrait_caption": "Synthetic photograph — one maisonette wing, its slot and the service tower cut open on a June evening around 18:00 BST, the sun 27.7° up and almost due west (azimuth 274°), a 28° profile angle in this east–west section; furnishing and figures illustrative. Low western light takes the outer face over its full height while the same home's opposite window, four metres from the blank flank of the core, holds only grey sky.",
   "instrument": "images/keeling-house_instrument.svg",
-  "instrument_caption": "The outer faces do the sun: the east wing's outer face is 100% lit at 09:00 (41° from the east) and the west wing's outer face 100% lit at 18:00 (26° from the west), each 0.2–0.4% at the opposite hour. The inner faces onto the 4 m slots never exceed 0.7% at either — the second aspect is a sky aspect, not a sun aspect — except in the narrow midday window when the sun stands due south, projects vertically onto this east–west section and drops straight down the slot, lighting 58.8 m² of it and 34.2% of each inner face down to the first access bridge. Patches computed, not drawn.",
+  "instrument_caption": "Three hours of one June day in clock time (BST), with the sun projected onto the east–west section — the cut the building's own footprint asks for, its edges bearing 2.4° and 92.2°. The outer faces do the sun: the east wing's outer face is 100% lit at 09:00, when the sun is 36.3° up at azimuth 98° and projects to a 37° profile from the east, and the west wing's outer face 100% lit at 18:00, sun 27.7° up at azimuth 274° for a 28° profile from the west — each 0.02% at the opposite hour, which is to say nothing. The inner faces onto the 4 m slots compute 0.00–0.02% at both of those hours: the second aspect is a sky aspect, not a sun aspect. The exception is the narrow midday window, when the sun stands due south, projects vertically onto this section (90°) and drops straight down the slot, lighting 58.8 m² of each slot and 34.2% of each inner face — the top fourteen metres, down to the uppermost access bridge and no further. Total lit section area 663.6 m² at midday against 380.1 and 374.0 m² at the two flanking hours. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "London 51.5°N · E–W section through two opposite maisonette wings and the central service tower, west at left · wings 43 m over 16 storeys, service tower 46 m, 4 m slots crossed by access bridges · three hours of one June day (morning from the east, noon overhead, evening from the west — the section plane is E–W, so the noon sun projects vertically) · height published, wing depth schematic (unverified)",
+   "note": "London 51.53°N · E–W section through two opposite maisonette wings and the central service tower, west at left · the E–W cut is the right one: the OpenStreetMap footprint (way 51567584, Grade II*, 16 levels) has its edges at bearings 2.4° and 92.2°, so the pinwheel's four wings stand square to the cardinal directions · wings 43 m over 16 storeys, service tower 46 m, 4 m slots crossed by access bridges · three hours of one June day, clock time BST, with profile angles projected onto the E–W plane as profile = atan(tan(alt)/|sin(az)|): 09:00 BST the sun is 36.3° up at azimuth 97.6° for a 37° profile from the east; 13:00 BST it is 61.9° up and one degree off due south, so the projection is vertical (90°); 18:00 BST it is 27.7° up at azimuth 273.6° for a 28° profile from the west · height published, wing depth schematic (unverified)",
    "hours": [
     {
      "label": "Jun 21 ~13:00",
@@ -3087,15 +3089,15 @@ window.CATALOGUE = [
     },
     {
      "label": "Jun 21 ~09:00",
-     "deg": 41,
+     "deg": 37,
      "color": "#E3993E",
-     "m2": 382.9
+     "m2": 380.1
     },
     {
      "label": "Jun 21 ~18:00",
-     "deg": 26,
+     "deg": 28,
      "color": "#B85331",
-     "m2": 372.6
+     "m2": 374.0
     }
    ]
   }
@@ -3218,7 +3220,7 @@ window.CATALOGUE = [
   "portrait": "images/le-liegat_portrait.jpg",
   "portrait_caption": "Synthetic photograph — a recessed planted terrace on the south-facing arc of Le Liégat cut open at May midday, late morning sun high in the south; furnishing and figures illustrative. The sun clears the planter and lands as a narrow bright strip a metre and a half inside the terrace floor; the living room behind stays entirely out of the beam, lit only by the glare bouncing off the concrete soffit and the leaves.",
   "instrument": "images/le-liegat_instrument.svg",
-  "instrument_caption": "Computed at 48.8°N on one representative radial section, the recessed terrace never gets much floor sun and the room gets none until winter: the 3.10 m clear terrace carries 0.40 m at the 65° June noon, 1.57 m at the 41° equinox, and 0.51 m at the 18° December noon — the planted parapet, not the soffit, is what kills the winter terrace. The living room stays at 0.00 m through June and the equinox and only in December takes a 4.35 m band of direct sun across its floor, which is why the total lit section jumps from 82.7/83.0 m² to 104.0 m². Patches computed, not drawn.",
+  "instrument_caption": "Computed at 48.8°N on one representative radial section, the recessed terrace never gets much floor sun and the room gets none until winter: the 3.10 m clear terrace carries 0.37 m at the 65° June noon, 1.50 m at the 41° equinox, and 0.33 m at the 18° December noon — the planted parapet, not the soffit, is what kills the winter terrace. The living room stays at 0.00 m through June and the equinox and only in December takes a 4.35 m band of direct sun across its floor, which is why the total lit section jumps from 82.7/83.0 m² to 104.0 m². Patches computed, not drawn.",
   "instrument_meta": {
    "note": "Ivry-sur-Seine 48.81°N · the terraces curve around the building, so orientation changes unit by unit: this is ONE representative radial section on the south-facing arc, south at left · five levels at 2.80 m, terrace 3.50 m deep recessed under the slab above (12.5 m² per the published duplex), 0.90 m planted parapet · noon profile angles per season · schematic geometry",
    "hours": [
@@ -3354,34 +3356,34 @@ window.CATALOGUE = [
    "Two unit types: K (two-storey duplex, corridor on the lower level) and F (three-storey, corridor on the middle level, rooms below and above)",
    "F-unit split levels: 3.6 m living level against a 2.3 m sleeping band — a 1.65 : 1 ratio of window-head heights in the instrument",
    "Restoration completed 2020 returned the building close to its 1930 state",
-   "Slab long axis east–west with the corridor on one long face; the documented cardinal orientation is unverified"
+   "Slab long axis bears 17° from north (≈85 × 9.5 m, measured from the OpenStreetMap footprint of the residential block), so the long facades face ESE (107°) and WNW (287°) — there is no south facade"
   ],
   "studio": "The cleanest demonstration in the catalogue that ceiling height *is* daylight depth: the beam reaches exactly as far as the window head lets it, in a fixed ratio, at every hour of every season. If your Innsbruck housing block wants a deep unit, buy the depth with height on the level that needs it and take the height back on the level that does not. And keep the account honest — the corridor floor in this section receives zero direct sun, which is precisely why it only occurs on one floor in three.",
   "img": "images/narkomfin.jpg",
   "portrait": "images/narkomfin_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — one F-unit of the Narkomfin slab cut open at a clear April noon, low northern-latitude sun on the long facade; furnishing and figures illustrative. The 3.6 m living level takes the sun several metres across its floor while the 2.3 m sleeping band above holds only a short bright wedge at the sill, and the corridor behind the partition — the same building, the same hour — reads as a grey slot with no beam in it at all.",
+  "portrait_caption": "Synthetic photograph — one F-unit of the Narkomfin slab cut open at a clear April mid-morning, the sun standing low in the east-southeast, square onto the long facade; furnishing and figures illustrative. The 3.6 m living level takes the sun several metres across its floor while the 2.3 m sleeping band above holds only a short bright wedge at the sill, and the corridor behind the partition — the same building, the same hour — reads as a grey slot with no beam in it at all.",
   "instrument": "images/narkomfin_instrument.svg",
-  "instrument_caption": "Computed at 55.8°N, the F-unit's exchange rate holds exactly: the beam on the 3.6 m level reaches 1.31 m at the 58° June noon, 3.59 m at the 34° equinox and clear across the full 11 m depth at the 11° December noon, while the 2.3 m band above reaches 0.50 / 1.67 / 4.96 m — 1.65 times shallower at every hour, the same ratio as the two window heads (3.30 : 2.00 m). The single-loaded corridor takes 0.00 m² in all three hours. Total lit section 32.2 → 36.0 → 56.6 m²: at this latitude the December sun, at 11°, is the one that fills the building. Patches computed, not drawn.",
+  "instrument_caption": "The slab has no south face: its long axis bears 17° from north, so the facades look ESE and WNW and the plate is drawn as three 10:00 hours on the ESE side, with the noon-style altitudes projected onto the section plane (Jun 50.9°→54°, equinox 29.2°→35°, Dec 6.8°→10°). Computed at 55.8°N, the F-unit's exchange rate then holds exactly: the beam on the 3.6 m level reaches 2.40 m at the 54° June hour, 4.71 m at the 35° equinox hour and clear across the full 11 m depth at the 10° December hour, while the 2.3 m band above reaches 1.45 / 2.85 m and is stopped at the 8.60 m partition in December — 1.65 times shallower wherever both are unobstructed, exactly the ratio of the two window heads (3.30 : 2.00 m). The single-loaded corridor takes 0.00 m² in all three hours. Total lit section 32.3 → 35.7 → 58.1 m²: at this latitude and on this facade it is the low winter morning, not the summer one, that fills the building. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Moscow 55.76°N · cross-section through one F-unit of the residential slab, sun facade at left (slab long axis E–W; the documented cardinal orientation is unverified) · lower level 3.60 m clear with a ribbon window at 0.70–3.30 m; upper level 2.30 m clear with a ribbon window 0.70–2.00 m above its floor; the single-loaded corridor walled off behind 8.60 m · noon profile angles per season · schematic geometry",
+   "note": "Moscow 55.76°N · cross-section through one F-unit of the residential slab, sun facade at left · ORIENTATION VERIFIED from the OSM footprint (way 37645151, ≈85 × 9.5 m): the slab's long axis bears 17° from north, so the long facades face ESE (107°) and WNW (287°) — there is no south facade and no noon story here. These are three hours of ONE MORNING at 10:00 solar time on the ESE facade, with the sun's altitude PROJECTED onto the section plane, so the profile angles run higher than the altitudes themselves (Jun 50.9°→54°, equinox 29.2°→35°, Dec 6.8°→10°) · lower level 3.60 m clear with a ribbon window at 0.70–3.30 m; upper level 2.30 m clear with a ribbon window 0.70–2.00 m above its floor; the single-loaded corridor walled off behind 8.60 m · schematic geometry",
    "hours": [
     {
-     "label": "Jun 21 noon",
-     "deg": 58,
+     "label": "Jun 21 10:00",
+     "deg": 54,
      "color": "#EFCB8A",
-     "m2": 32.2
+     "m2": 32.3
     },
     {
-     "label": "equinox noon",
-     "deg": 34,
+     "label": "equinox 10:00",
+     "deg": 35,
      "color": "#E3993E",
-     "m2": 36.0
+     "m2": 35.7
     },
     {
-     "label": "Dec 21 noon",
-     "deg": 11,
+     "label": "Dec 21 10:00",
+     "deg": 10,
      "color": "#B85331",
-     "m2": 56.6
+     "m2": 58.1
     }
    ]
   }
@@ -3498,34 +3500,35 @@ window.CATALOGUE = [
    "Grade II* listed; phase 1 by Hawkins\\Brown with Studio Egret West, Urban Splash, Sheffield City Council, Great Places, English Heritage and the HCA (p.296)",
    "The original concrete frame retained and repaired; new thermally efficient skin with coloured infill panels and full-height glazing to each unit (p.296)",
    "7,600 m² of communal/non-residential floorspace across the masterplan (offices 2,935 m², nursery 430 m², gallery 295 m²) (p.296)",
-   "Storey heights and deck depth not published numerically; taken as 2.6 m and 3.4 m here (unverified)"
+   "Storey heights and deck depth not published numerically; taken as 2.6 m and 3.4 m here (unverified)",
+   "The ranges snake: bearings measured off the OSM footprint give four range axes — 70°/250°, 138°/318°, 160°/340° and 25°/205° — so deck facades look SSE/NNW, NE/SW, ENE/WSW and ESE/WNW, and none of them faces due south"
   ],
   "studio": "Deck access is usually argued as a circulation and community question; Park Hill says it is also a shading question, and the two answers point the same way. If your Innsbruck block runs decks, spacing them every third floor is what converts them from a cost paid by every dwelling into a cost paid by one storey in three — and the storey that pays gets, in exchange, the deepest winter sun in the building. Before you set the deck depth, compute the facade bay: the deck's shadow length is its depth times the tangent of the summer profile angle, and at Innsbruck's latitude that number decides whether you have a brise-soleil or a lid.",
   "img": "images/park-hill.jpg",
   "portrait": "images/park-hill_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the block cut open at a street in the sky at a clear December midday, the low southern sun about 13° above the horizon; furnishing and figures illustrative. Winter light slips beneath the 3.4 m deck and runs deep across the floor of the flat below and up its back wall, while the recessed doorways behind the deck parapet stay dark.",
+  "portrait_caption": "Synthetic photograph — the block cut open at a street in the sky at a clear December midday, the sun due south and about 13° above the horizon, striking a deck facade that itself looks 20° east of south; furnishing and figures illustrative. Winter light slips beneath the 3.4 m deck and runs deep across the floor of the flat below and up its back wall, while the recessed doorways behind the deck parapet stay dark.",
   "instrument": "images/park-hill_instrument.svg",
-  "instrument_caption": "The deck behaves exactly as a brise-soleil should, and the numbers are seasonal opposites: the storey directly beneath a deck computes 0.00 m² of direct sun at June noon and 0.00 m² at the equinox, then 4.97 m² in December, when the 13° sun slips under the slab and penetrates 6.56 m into the flat. Read across a whole deck-to-deck bay of facade, the deck and its 1.1 m parapet leave 82.1% of the wall lit at December noon, 64.0% at the equinox and only 21.7% at June noon — a facade that is nearly extinguished in midsummer and nearly open in midwinter. Patches computed, not drawn.",
+  "instrument_caption": "The ranges do not run east–west — the footprint gives four range axes (70°/250°, 138°/318°, 160°/340°, 25°/205°), so no deck facade here faces due south, and the plate takes the best-oriented range, its deck facade at about 160°, with solar-noon altitudes projected onto that section: 62° / 38° / 14°. On that facade the deck behaves as a brise-soleil and the numbers are seasonal opposites: the storey directly beneath a deck computes 0.00 m² of direct sun at June noon and 0.00 m² at the equinox, then 4.23 m² in December, when the 14° sun slips under the slab and penetrates 5.82 m into the flat. Read across a whole deck-to-deck bay of facade, the deck and its 1.1 m parapet leave 82.1% of the wall lit at December noon, 62.2% at the equinox and only 13.4% at June noon. On the ranges whose decks face NE/SW or ESE/WNW the same slab is a much weaker instrument — this is the best case, not the average one. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Sheffield 53.4°N · section perpendicular to one deck facade, sun side (taken as south) at left · nine storeys of the 1961 concrete frame at 2.6 m floor-to-floor, the scissor duplexes leaving an access deck at every third floor only · deck 3.4 m deep with a 1.1 m parapet; full-height glazing (2011 refurbishment) modelled as an open facade plane · noon profile angles per season · deck depth from the milk-float description, storey heights schematic (unverified)",
+   "note": "Sheffield 53.4°N · section perpendicular to one deck facade, sun side at left · the ranges do NOT run east–west: bearings measured off the OSM footprint (way 23032889) give four range axes — 70°/250°, 138°/318°, 160°/340°, 25°/205° — so no deck facade at Park Hill faces due south. This section takes the best-oriented range, deck facade ≈160° (SSE, 20° east of south); the solar-noon altitudes are projected onto that section plane, hence 62/38/14° rather than the bare 60/37/13° of a due-south cut. Which face of each range carries the deck is not resolvable from the footprint (unverified); on the 138° and 25° ranges the same deck faces NE/SW and ESE/WNW, where a horizontal deck is a far poorer sunshade · nine storeys of the 1961 concrete frame at 2.6 m floor-to-floor, the scissor duplexes leaving an access deck at every third floor only · deck 3.4 m deep with a 1.1 m parapet; full-height glazing (2011 refurbishment) modelled as an open facade plane · deck depth from the milk-float description, storey heights schematic (unverified)",
    "hours": [
     {
      "label": "Jun 21 noon",
-     "deg": 60,
+     "deg": 62,
      "color": "#EFCB8A",
-     "m2": 133.7
+     "m2": 130.6
     },
     {
      "label": "equinox noon",
-     "deg": 37,
+     "deg": 38,
      "color": "#E3993E",
-     "m2": 165.7
+     "m2": 164.1
     },
     {
      "label": "Dec 21 noon",
-     "deg": 13,
+     "deg": 14,
      "color": "#B85331",
-     "m2": 230.9
+     "m2": 223.9
     }
    ]
   }
@@ -3602,7 +3605,7 @@ window.CATALOGUE = [
   "portrait": "images/quinta-da-malagueira_portrait.jpg",
   "portrait_caption": "Synthetic photograph — one Malagueira patio house cut open at July midday, sun near its Alentejo maximum; furnishing and figures illustrative. The patio floor is a hard white sheet of light stopping just short of the wall's own shadow, the ground-floor room behind takes barely a hand's width of sun at the threshold, and the narrow street on the far side of the wall is in full shade.",
   "instrument": "images/quinta-da-malagueira_instrument.svg",
-  "instrument_caption": "Computed at 38.6°N, the wall reverses its role across the year: the 4.65 m patio floor carries 3.86 m of direct sun at the 75° June noon, 2.27 m at the 51° equinox, and 0.00 m at the 28° December noon, when the 3.00 m wall's shadow (5.6 m long) covers the whole court. The ground-floor room runs the other way — 0.09 m, then 0.99 m, then 2.77 m of floor in direct sun — because in December the wall's shadow line lands on the facade at 0.53 m, just below the 0.60 m sill, and the beam passes straight over into the house. Total lit section stays near-constant (70.5 / 67.1 / 66.4 m²): the wall does not gain or lose light, it decides who gets it. Patches computed, not drawn.",
+  "instrument_caption": "Computed at 38.6°N, the wall reverses its role across the year: the 4.65 m patio floor carries 3.85 m of direct sun at the 75° June noon, 2.22 m at the 51° equinox, and 0.00 m at the 28° December noon, when the 3.00 m wall's shadow (5.6 m long) covers the whole court. The ground-floor room runs the other way — 0.08 m, then 0.95 m, then 2.66 m of floor in direct sun — because in December the wall's shadow line lands on the facade at 0.53 m, just below the 0.60 m sill, and the beam passes straight over into the house. Total lit section stays near-constant (70.5 / 67.1 / 66.4 m²): the wall does not gain or lose light, it decides who gets it. Patches computed, not drawn.",
   "instrument_meta": {
    "note": "Évora 38.57°N · section through one 8 × 12 m plot, patio on the street (SOUTH) side, south at left — the mirrored house type puts the patio at the back · 3.00 m patio wall, 4.65 m patio, two-storey house 7 m deep, ground-floor window head at 2.20 m · noon profile angles per season · schematic geometry",
    "hours": [
@@ -3796,7 +3799,7 @@ window.CATALOGUE = [
   "portrait": "images/sesc-pompeia_portrait.jpg",
   "portrait_caption": "Synthetic photograph — one gym room in a SESC Pompéia sports tower cut open at a June (southern winter) late afternoon, low northern sun grazing through a punched opening; furnishing and figures illustrative. A single hard-edged patch of light lands several metres out on the raw concrete floor, its shape the exact shape of the hole; everything beyond it — the far wall, the ceiling, the rest of the room — falls into a deep, even grey.",
   "instrument": "images/sesc-pompeia_instrument.svg",
-  "instrument_caption": "Computed at 23.53°S with the sun in the north, the punched hole proves to be a winter device: at the ≈90° December noon, with the sun effectively at the zenith, the room receives 0.00 m² of direct sun — the 0.40 m reveal closes completely. At the 66° equinox noon a single 0.43 m strip lands 0.91–1.34 m inside the wall (0.66 m² of lit section); only at the 43° June noon does the light travel, reaching 4.50 m into a 14 m room and 4.58 m² of section. That is roughly a third of the room's depth at the best hour of the year, in a wall the building otherwise treats as solid. Patches computed, not drawn.",
+  "instrument_caption": "Computed at 23.53°S with the sun in the north, the punched hole proves to be a winter device: at the ≈90° December noon, with the sun effectively at the zenith, the room receives 0.00 m² of direct sun — the 0.40 m reveal closes completely. At the 66° equinox noon a single 0.40 m strip lands 0.93–1.34 m inside the wall (0.66 m² of lit section); only at the 43° June noon does the light travel, reaching 4.50 m into a 14 m room and 4.58 m² of section. That is roughly a third of the room's depth at the best hour of the year, in a wall the building otherwise treats as solid. Patches computed, not drawn.",
   "instrument_meta": {
    "note": "São Paulo 23.53°S — SOUTHERN HEMISPHERE, the noon sun stands in the NORTH, so north is at LEFT and December is the high hour, June the low one · one representative deep room in a sports tower, 14 m from the punched wall to the back, 4.60 m clear · two irregular openings punched through 0.40 m of concrete: a large one at 1.20–3.00 m and a smaller one at 3.40–4.20 m · the sliding timber lattices are omitted (they subtract, never add) · noon profile angles per season · schematic geometry",
    "hours": [
@@ -3883,7 +3886,7 @@ window.CATALOGUE = [
   "style": "model",
   "what": "Eighty narrow, deep terrace houses are laid in staggered rows down a south-facing hillside above the Aare. Each row sits on its own platform, one storey higher than the row in front of it, with a private court on its south side. The daylight instrument is the slope itself: no light well, no skylight, no rooflight anywhere in the scheme — orientation and stagger do all the work. The typology is borrowed from the long, narrow courtyard-house plots of medieval Bern, and the density that comes with it (houses 3.8–4.81 m wide) is only tolerable because the ground keeps handing each row a fresh horizon.",
   "numbers": [
-   "Herrenschwandenweg, Herrenschwanden, north-west of Bern; built 1959–1961",
+   "Herrenschwandenweg, Herrenschwanden, north-west of Bern; built 1959–1961; the rows run at 84° in the OpenStreetMap footprint, so the house fronts face 174° — six degrees east of due south",
    "79–82 terrace houses (sources vary: 79 vs. 81/82) in stepped rows on a south-facing hillside",
    "Houses 3.8 m to 4.81 m wide, three storeys, roughly 120–170 m² floor area each",
    "The intermediate, street-accessed level holds living/dining/kitchen; bedrooms and bathrooms above and below",
@@ -3894,7 +3897,7 @@ window.CATALOGUE = [
   "portrait": "images/siedlung-halen_portrait.jpg",
   "portrait_caption": "Synthetic photograph — two stepped rows of Siedlung Halen cut open at a clear December midday, low sun over the Bernese hills; furnishing and figures illustrative. The court of the upper row lies entirely in the shadow thrown by the roof of the house below it, while the same low sun still strikes that house's south glazing from just above the paving line, so the living rooms are bright and the ground between them is not.",
   "instrument": "images/siedlung-halen_instrument.svg",
-  "instrument_caption": "Computed at 47.0°N, the estate's founding claim holds down to the equinox and then fails: an uphill row's 5 m court carries 3.87 m of direct sun at the 66° June noon, 2.28 m at the 43° equinox, and 0.00 m at the 20° December noon, when the 2.60 m of house standing above the platform throws a 7.1 m shadow straight across it. What survives winter is the section, not the ground — the south facade behind the court stays lit from 0.78 m above the paving upward, so the living level keeps its December sun while the court loses it. Total lit section is almost flat across the year (425.2 / 421.0 / 411.3 m²); the stepping moves the light, it does not make it. Patches computed, not drawn.",
+  "instrument_caption": "Computed at 47.0°N, the estate's founding claim holds down to the equinox and then fails: an uphill row's 5 m court carries 3.84 m of direct sun at the 66° June noon, 2.21 m at the 43° equinox, and 0.00 m at the 20° December noon, when the 2.60 m of house standing above the platform throws a 7.1 m shadow straight across it. What survives winter is the section, not the ground — the south facade behind the court stays lit from 0.78 m above the paving upward, so the living level keeps its December sun while the court loses it. Total lit section is almost flat across the year (425.2 / 421.0 / 411.3 m²); the stepping moves the light, it does not make it. Patches computed, not drawn.",
   "instrument_meta": {
    "note": "Bern 47.00°N · section straight down the south-facing slope, SOUTH (downhill) at left · three rows at a 17 m pitch, ground stepping 3.00 m per row, each house 12 m deep and 5.60 m high above its own platform, private court 5 m deep in front of it · so the house downhill stands 2.60 m above the court of the row behind it · noon profile angles per season · schematic geometry",
    "hours": [
@@ -4225,7 +4228,7 @@ window.CATALOGUE = [
   "portrait": "images/walden-7_portrait.jpg",
   "portrait_caption": "Synthetic photograph — one of the seven interior courts of Walden 7 cut open at high midsummer midday, the sun as near the zenith as Catalonia gets; furnishing and figures illustrative. Sun rakes down the upper storeys and stops several floors above the ground; below that the court is carried entirely by the saturated blue and terracotta of its own walls, bouncing a warm ambient glow into the bridges and the balcony openings.",
   "instrument": "images/walden-7_instrument.svg",
-  "instrument_caption": "Computed on the schematic 11 m × 46 m court at 41.4°N, direct noon sun reaches the court floor at no season: 0.000 m² in all three hours. It stops 12.55 m above the floor — around the fourth storey — at the 72° June noon, 33.75 m up (about the twelfth storey) at the 49° equinox, and 41.27 m up (about the fourteenth) at the 25° December noon, so the lit section of the court collapses from 186.2 m² to 69.6 m² to 28.2 m² across the year. The painted walls are not decoration; they are the lower fourteen storeys' light source. Patches computed, not drawn.",
+  "instrument_caption": "Computed on the schematic 11 m × 46 m court at 41.4°N, direct noon sun reaches the court floor at no season: 0.000 m² in all three hours. It stops 12.55 m above the floor — around the fourth storey — at the 72° June noon, 33.75 m up (about the twelfth storey) at the 49° equinox, and 41.27 m up (about the fourteenth) at the 25° December noon, so the plate's lit section collapses from 189.1 m² to 72.5 m² to 31.1 m² across the year — of which the court shaft itself holds 186.2, 69.6 and 28.2 m², the remainder being open sky above the roofs. The painted walls are not decoration; they are the lower fourteen storeys' light source. Patches computed, not drawn.",
   "instrument_meta": {
    "note": "Sant Just Desvern 41.38°N · section across one of the seven interior courts, south at left · SCHEMATIC GEOMETRY — the courts' plan dimensions are UNPUBLISHED (unverified): this draws the court at 11 m clear between two 16-storey slabs of 2.90 m storeys (≈46 m), the order of magnitude given in the sources · noon profile angles per season · read the depths, not the plan",
    "hours": [
@@ -4268,34 +4271,35 @@ window.CATALOGUE = [
    "Street facades painted yellow \"to visually widen the narrow streets\"; each courtyard cluster carries its own colour identity (vielfaltdermoderne.de)",
    "Vertical access by central open stairwells shared by all units on a landing, not double-loaded corridors (Chey p.175)",
    "Inscribed 2008 as one of six Berlin Modernism Housing Estates on the UNESCO World Heritage List",
-   "Court widths, block-to-block distances and unit depth are not given in the sources (unverified); the instrument draws a 30 m court between 14 m blocks, a 5.2 m deep court room and a 1.4 m balcony"
+   "Court widths, block-to-block distances and unit depth are not given in the sources (unverified); the instrument draws a 30 m court between 14 m blocks, a 5.2 m deep court room and a 1.4 m balcony",
+   "Orientation follows the pre-existing street grid, not the sun (Chey p.155): footprint bearings measured off OSM give block axes of ≈120°/300° and ≈27°/207°, so court-facing facades look SSW/NNE or ESE/WNW — never due south"
   ],
   "studio": "Two independent switches govern the court-facing room here, and the instrument separates them cleanly: the balcony controls the summer and the court width controls the winter. That is a useful way to design an Innsbruck court block, because the two can be tuned against each other — a shallower balcony buys back June, a wider court buys back December, and neither substitutes for the other. It also settles an argument students have every year about ground floors: at a 30 m court and 14 m of surrounding height, the third floor keeps the December beam right across its depth while the ground floor loses it entirely. If your lowest floor is housing, price that difference before you decide what goes there.",
   "img": "images/carl-legien.jpg",
   "portrait": "images/carl-legien_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — a third-floor living room and its balcony on one of the garden courts, cut open at solar noon in late December, sun 14° above the southern horizon; furnishing and figures illustrative. The low beam passes under the balcony above, clears the facing arm of the block, and crosses the whole depth of the room to climb the rear wall, while the court below stays in shadow all day.",
+  "portrait_caption": "Synthetic photograph — a third-floor living room and its balcony on one of the garden courts, cut open at solar noon in late December, sun due south and 14° up, meeting a court face that looks south-south-west; furnishing and figures illustrative. The low beam passes under the balcony above, clears the facing arm of the block, and crosses the whole depth of the room to climb the rear wall, while the court below stays in shadow all day.",
   "instrument": "images/carl-legien_instrument.svg",
-  "instrument_caption": "Berlin 52.5°N, a 30 m court between 14 m blocks, two court rooms cut open. In December (14°) the third-floor room takes **7.10 m²** — the beam enters the full window and runs the entire 5.2 m depth, landing 1.69 m of lit floor against the back wall and climbing it to 10.73 m, i.e. 2.33 m above its own floor — while the ground-floor room and the whole court return **0.00 m²**. At the equinox (37°) both rooms take an identical **0.99 m²** and 11.45 m of the court is lit. At June noon (61°) the court is at its best, **22.25 m** of 30 m lit, and both rooms drop to **0.00 m²**: a 1.4 m balcony at that angle casts 2.53 m of shadow down a facade whose window head sits 0.4 m below it. The balcony is the summer switch, the court width the winter one, and the equinox is the only hour the two rooms share. Patches computed, not drawn.",
+  "instrument_caption": "Berlin 52.5°N, a 30 m court between 14 m blocks — and the courts are not solar-oriented: Taut had to keep the existing street grid, whose measured block axes (≈120°/300° and ≈27°/207°) turn the court faces to SSW and NNE. Projected onto that section the noon sun reads 64° / 42° / 16°, not the 61 / 37 / 14 of a due-south cut. In December (16°) the third-floor room takes **6.74 m²** — the beam enters the full window and runs the entire 5.2 m depth, laying **2.08 m** of lit floor against the back wall and climbing it to 10.71 m, i.e. 2.31 m above its own floor — while the ground-floor room and the whole court return **0.00 m²**. At the equinox (42°) both rooms take an identical **0.45 m²** and 14.46 m of the court is lit. At June noon (64°) the court is at its best, **23.14 m** of 30 m lit, and both rooms drop to **0.00 m²**: a 1.4 m balcony at that angle throws 2.87 m of shadow down a facade whose window head sits 0.4 m below it. The balcony is the summer switch, the court width the winter one, and the equinox is the only hour the two rooms share. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Berlin 52.5°N · section across one garden court of a U-shaped block, south (court) at left · five storeys at 2.8 m floor-to-floor (14.0 m), facing block at the far side of a 30 m court · the right-hand block cut open twice on the court side: the ground-floor living room and the third-floor living room, each 5.2 m deep with a court window sill 0.9 m / head 2.4 m and a 1.4 m balcony on the floor above · solar-noon profile angles per season · schematic geometry; court width, unit depth and storey height not published in the sources (unverified)",
+   "note": "Berlin 52.5°N · section across one garden court of a U-shaped block, court at left · Taut had to keep Berlin's existing inner-city street grid, so the courts are NOT solar-oriented (Chey p.155): footprint bearings measured off OSM give two block-axis families, ≈120°/300° and ≈27°/207°, and this section takes a court between two wings on the 120° axis, whose court-facing facades therefore look ≈210° (SSW) and ≈30° (NNE), never due south. Solar-noon altitudes projected onto that section plane give 64/42/16° rather than the bare 61/37/14° of a due-south cut · five storeys at 2.8 m floor-to-floor (14.0 m), facing block at the far side of a 30 m court · the right-hand block cut open twice on the court side: the ground-floor living room and the third-floor living room, each 5.2 m deep with a court window sill 0.9 m / head 2.4 m and a 1.4 m balcony on the floor above · schematic geometry; court width, unit depth and storey height not published in the sources (unverified)",
    "hours": [
     {
      "label": "Jun 21 noon",
-     "deg": 61,
+     "deg": 64,
      "color": "#EFCB8A",
-     "m2": 449.0
+     "m2": 454.7
     },
     {
      "label": "equinox noon",
-     "deg": 37,
+     "deg": 42,
      "color": "#E3993E",
-     "m2": 379.8
+     "m2": 399.1
     },
     {
      "label": "Dec 21 noon",
-     "deg": 14,
+     "deg": 16,
      "color": "#B85331",
-     "m2": 209.8
+     "m2": 226.0
     }
    ]
   }
@@ -4317,34 +4321,34 @@ window.CATALOGUE = [
    "Approximately 11,000 m² of floor area",
    "Two large skylights plus a series of smaller ones over the sunken central pit",
    "Cast-in-place concrete with corrugated formwork, bush-hammered — \"corduroy concrete\" — inside and out",
-   "Top-floor studios face south; faculty complaints of harsh glare are documented from soon after the 1963 opening (precise wording of the complaints unverified)"
+   "The glare-complaint studio facade faces 208.5° — south-south-west, 28.5° west of due south — measured from the OpenStreetMap footprint (the York Street front faces 298.5°, WNW); faculty complaints of harsh glare are documented from soon after the 1963 opening (precise wording of the complaints unverified)"
   ],
   "studio": "A DEBIT that was paid twice: floor area was given up for the well, and comfort was given up at the perimeter. The transferable lesson for the Innsbruck block is that a generous core does not excuse the edge — if a south face carries workspace, the shading device is part of the section, drawn at the same time as the slab, or it will never be built. Draw the December beam before you draw the elevation.",
   "img": "images/yale-art-architecture.jpg",
   "portrait": "images/yale-art-architecture_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — a top-floor studio tray cut open at December noon, the low southern sun entering the full height of the unshaded glass; furnishing and figures illustrative. The beam runs the length of the drafting tables and up the corduroy concrete beyond; a student works with a hand raised against the light, and the deep alcoves behind the pier stay in the building's characteristic gloom.",
+  "portrait_caption": "Synthetic photograph — a top-floor studio tray cut open at December noon, the low south-south-west sun entering the full height of the unshaded glass; furnishing and figures illustrative. The beam runs the length of the drafting tables and up the corduroy concrete beyond; a student works with a hand raised against the light, and the deep alcoves behind the pier stay in the building's characteristic gloom.",
   "instrument": "images/yale-art-architecture_instrument.svg",
-  "instrument_caption": "Computed at 41.3°N with nothing above the glass but a 0.8 m slab edge, the direct beam crosses 0.61 m of studio floor at the 72° June noon, 2.98 m at the equinox and 6.35 m at the 25° December noon, reaching 8.2 m in from the glazing line and laying another 1.51 m of sun across the half-level drafting tray. The deep-studio zone from 6 to 12 m records 0.00 m² in June and 0.48 m² in December: the failure is not a summer overheating problem but a low-sun glare problem, and the section contains no element that could have prevented it. Patches computed, not drawn.",
+  "instrument_caption": "The studio wall does not face due south: the footprint puts it at 208.5°, so the three noon hours are altitudes projected onto the oblique section plane and run a few degrees steeper than the altitude itself (Jun 72.1°→74°, equinox 48.7°→52°, Dec 25.3°→28°). Even so, with nothing above the glass but a 0.8 m slab edge, the direct beam crosses 0.45 m of studio floor at the 74° June noon, 2.60 m at the equinox and 5.89 m at the 28° December noon, reaching 7.5 m in from the glazing line and laying another 0.92 m of sun across the half-level drafting tray. The deep-studio zone from 6 to 12 m records 0.00 m² in June and 0.59 m² in December: the failure is not a summer overheating problem but a low-sun glare problem, and the section contains no element that could have prevented it. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "New Haven 41.3°N · cross-section through the upper studio floor, SOUTH AT LEFT · full-height glazing z 0.85–5.2 with only a 0.8 m slab edge above it; one half-level drafting tray at z 2.6–2.9 set 2.6 m back; corduroy-concrete pier at x 8.4–9.0 · noon profile angles per season · counter-example: nothing in this section shades the south glass · schematic geometry",
+   "note": "New Haven 41.3°N · cross-section through the upper studio floor, SOUTH-SOUTH-WEST AT LEFT · ORIENTATION VERIFIED from the OSM footprint (way 224889715, architect=Paul Rudolph): the building sits on the New Haven grid with wall runs at 118.5° and 28.7°, so the glare-complaint studio facade faces 208.5° — south-south-west, 28.5° west of due south, not due south. The hours are therefore solar-noon altitudes PROJECTED onto this oblique section plane, which runs them a little higher than the altitudes themselves (Jun 72.1°→74°, equinox 48.7°→52°, Dec 25.3°→28°) · full-height glazing z 0.85–5.2 with only a 0.8 m slab edge above it; one half-level drafting tray at z 2.6–2.9 set 2.6 m back; corduroy-concrete pier at x 8.4–9.0 · counter-example: nothing in this section shades the glass · schematic geometry",
    "hours": [
     {
      "label": "Jun 21 noon",
-     "deg": 72,
+     "deg": 74,
      "color": "#EFCB8A",
-     "m2": 19.7
+     "m2": 19.3
     },
     {
      "label": "equinox noon",
-     "deg": 49,
+     "deg": 52,
      "color": "#E3993E",
-     "m2": 26.5
+     "m2": 25.4
     },
     {
      "label": "Dec 21 noon",
-     "deg": 25,
+     "deg": 28,
      "color": "#B85331",
-     "m2": 37.0
+     "m2": 35.5
     }
    ]
   }
@@ -4367,34 +4371,35 @@ window.CATALOGUE = [
    "Footprint 2,125 m²; gross floor area 31,920 m²; 300 parking spaces plus retail and a rooftop event level and penthouse (herzogdemeuron.com)",
    "Wedge-shaped tapering cast concrete columns; enclosure at the slab edge only (Dezeen; ArchEyes)",
    "Corner of Lincoln Road (east–west) and Alton Road (north–south), 25.791°N 80.141°W (Wikipedia)",
-   "Slab thickness, deck depth and column grid are not published in the sources checked (unverified) — 34 m deck depth is derived from the footprint and the section below is schematic"
+   "The OpenStreetMap footprint of the garage (way 297682282, tagged Herzog & de Meuron, 2010) measures 52.5 m east–west by 46.4 m north–south, on the Miami Beach grid to within a degree; the 1970 SunTrust building, renovated as part of the same project, abuts the east flank",
+   "Slab thickness and column grid are not published in the sources checked (unverified) — the section below is schematic, cut across the 52.5 m dimension"
   ],
   "studio": "This is the cheapest sectional instrument in the catalogue: change the floor-to-floor and you change how far the light goes, in exact proportion, with no glass, blind or fin involved. On the Höttinger Au block the same arithmetic sets your worst-lit room — at 47.26°N the December noon profile is 19°, so its cotangent is 2.9 and a 2.6 m ceiling buys you 7.5 m of penetration and no more. If a student-housing plate is deeper than that, the fix is a taller room at the window or a shorter plate, not a bigger window.",
   "img": "images/1111-lincoln-road.jpg",
   "portrait": "images/1111-lincoln-road_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the open deck stack at 1111 Lincoln Road cut across at about 17:30 on a June afternoon, the low western sun raking the full depth of the 10.5 m event level; furnishing and figures illustrative. Bare board-marked concrete glows amber the whole way to the back of the tall deck while the 2.5 m level below it goes dark a few metres in, parked cars reduced to silhouettes against the bright open edge.",
+  "portrait_caption": "Synthetic photograph — the open deck stack at 1111 Lincoln Road cut across at about 17:30 on a June afternoon, the low western sun raking deep into the 10.5 m event level; furnishing and figures illustrative. Bare board-marked concrete glows amber more than thirty metres back into the tall deck while the 2.5 m level below it goes dark five metres in, parked cars reduced to silhouettes against the bright open edge.",
   "instrument": "images/1111-lincoln-road_instrument.svg",
-  "instrument_caption": "The plate turns \"penetration is proportional to ceiling height\" into an equality. At the 49° hour, sun reaches 2.94 m into the 3.40 m deck, 2.16 m into the 2.50 m decks, 5.55 m into the 6.40 m deck and 9.11 m into the 10.50 m deck — depth divided by height is 0.864, 0.862, 0.867 and 0.868 against a cotangent of 0.869, i.e. the same number to within half a percent. At the 24° hour the ratios hold again (2.23–2.24 against 2.246) and the tall deck is lit 23.54 m into its 34 m; by the 11° hour every deck is running to the eastern column line, the 3.40 m level reaching 17.39 m and the 2.50 m levels 12.76 m while the two tall decks are cut off at 27.3 m by the columns rather than by their own ceilings. Patches computed, not drawn.",
+  "instrument_caption": "The plate turns “penetration is proportional to ceiling height” into an equality, now measured across the deck's real 52.5 m. At the 49° hour the sun reaches 2.95 m into the 3.40 m deck, 2.17 m into the 2.50 m decks, 5.56 m into the 6.40 m deck and 9.12 m into the 10.50 m deck — depth divided by height is 0.868, 0.868, 0.869 and 0.869 against a cotangent of 0.869, the same number to within two parts in a thousand. At the 24° hour the ratios hold again (2.242–2.245 against 2.246) and the tall deck is lit 23.57 m in. By the 11° hour the 3.40 m level runs 17.47 m and the 2.50 m levels 12.84 m, each still exactly 5.14 times its own height, while the 10.50 m deck is the one exception: its geometric 54 m is cut to 42.15 m by the eastern wedge column, the only thing in the section that is not a ceiling. Total lit section area rises 216.5 → 335.0 → 574.5 m². Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Miami Beach 25.79°N · section across the 34 m open deck, west at left, both long sides open (there is no facade to cut) · the published height rhythm 3.4 / 2.5 / 6.4 / 2.5 / 10.5 m read as five decks with 0.35 m slabs; the cut falls between column lines on the west half, so only the two eastern wedge columns stand in the section · DAILY story: three hours of one June afternoon, profile angles projected into the E–W section plane (15:00 alt 49° az 277° → 49°; 17:00 alt 23° az 286° → 24°; 18:00 alt 10° az 291° → 11°) · deck depth, slab thickness and column grid are unpublished — schematic (unverified)",
+   "note": "Miami Beach 25.79°N · E–W section across the open deck, west at left · the OpenStreetMap footprint of the garage (way 297682282, tagged Herzog & de Meuron, 2010) measures 52.5 m east–west by 46.4 m north–south on the Miami Beach grid, so the cut is taken across the 52.5 m dimension — not the 34 m assumed earlier · the deck is open on the west, south and north; the 1970 SunTrust building abuts its east flank, closing that end · the published height rhythm 3.4 / 2.5 / 6.4 / 2.5 / 10.5 m read as five decks with 0.35 m slabs; the cut falls between column lines on the west half, so only the two eastern wedge columns stand in the section · DAILY story: three hours of one June afternoon in solar time, profile angles projected into the E–W section plane (15:00 alt 49° az 277° → 49°; 17:00 alt 23° az 286° → 24°; 18:00 alt 10° az 291° → 11°) · slab thickness and column grid are unpublished — schematic (unverified)",
    "hours": [
     {
      "label": "Jun 21 15:00",
      "deg": 49,
      "color": "#EFCB8A",
-     "m2": 187.7
+     "m2": 216.5
     },
     {
      "label": "Jun 21 17:00",
      "deg": 24,
      "color": "#E3993E",
-     "m2": 306.9
+     "m2": 335.0
     },
     {
      "label": "Jun 21 18:00",
      "deg": 11,
      "color": "#B85331",
-     "m2": 488.3
+     "m2": 574.5
     }
    ]
   }
@@ -4707,7 +4712,7 @@ window.CATALOGUE = [
   "portrait": "images/accordia_portrait.jpg",
   "portrait_caption": "Synthetic photograph — a courtyard house, its south-facing terraced garden and the apartment terrace beyond, cut open on a late June evening around 18:00 with the sun low in the west-northwest; furnishing and figures illustrative. Raking light holds the garden wall, decking and balcony while the tall terrace at the north edge throws its shadow away along its own length, never across the garden.",
   "instrument": "images/accordia_instrument.svg",
-  "instrument_caption": "Recomputing the section with and without the five-storey terrace returns the same lit area south of it to the last square centimetre — 752.9 m² in June, 706.8 m² at the equinox, 561.6 m² in December, delta 0.00 m² at every hour: the block placed east–west at the north edge contributes literally nothing to its neighbours' shadow. Mirror the identical volume to the south end and the courtyard house's 9 m facade drops from 100% lit to 0.0% at all three hours, while the shared garden keeps 21.1 m of its 26 m in June and 14.6 m at the equinox but goes fully dark at December noon. Patches computed, not drawn.",
+  "instrument_caption": "Recomputing the section with and without the five-storey terrace returns the same lit area south of it to the last square centimetre — 752.9 m² in June, 706.8 m² at the equinox, 561.6 m² in December, delta 0.00 m² at every hour: the block placed east–west at the north edge contributes literally nothing to its neighbours' shadow. Mirror the identical volume to the south end of the section and the courtyard house's 9 m south facade — 100% lit in June, 100% at the equinox and still 68% at December noon as built — goes to 0.0% at all three hours, while the shared garden keeps 21.1 m of its 26 m in June and 14.6 m at the equinox but goes fully dark at December noon whichever end the terrace stands at. Patches computed, not drawn.",
   "instrument_meta": {
    "note": "Cambridge 52.2°N · N–S section, south at left · courtyard house (3 storeys) with its south-facing terraced garden, the shared garden, and the east–west-oriented apartment terrace (5 storeys) held to the north edge · noon profile angles per season · site strategy published, block dimensions schematic (unverified)",
    "hours": [
@@ -4797,16 +4802,17 @@ window.CATALOGUE = [
    "28 ft column grid; every floor plate uniquely contoured, with the per-floor plate studies held by the Art Institute of Chicago (ArchDaily; artic.edu/artworks/271673)",
    "Balconies extend furthest on the south facade, for summer shading and winter passive gain (studiogang.com; Wikipedia)",
    "Typical floor plate ~16,000 sq ft / ~1,500 m²; mixed hotel, rental and condominium (Wikipedia)",
-   "Floor-to-floor height is not published in the sources checked (unverified) — 3.2 m is assumed in the section below"
+   "The OpenStreetMap footprint (way 95486962, tagged Studio Gang) sits on the Chicago grid within a degree of true north, so the south facade is genuinely south-facing",
+   "Floor-to-floor height is not published in the sources checked (unverified) — 3.2 m is assumed in the section below, with the deep and shallow waves on alternate floors"
   ],
   "studio": "The lesson is not the wave, it is that shading depth is a per-floor variable and costs you almost nothing to vary. On the Höttinger Au housing, the December noon sun is 19° and the June noon 66° — a spread wide enough that a single fixed overhang is always wrong for one of them. Draw the two rays at your own storey height before you pick a balcony depth, and notice that on a stack you are shading two floors at once: a deep slab does not stop at its own room.",
   "img": "images/aqua-tower.jpg",
   "portrait": "images/aqua-tower_portrait.jpg",
   "portrait_caption": "Synthetic photograph — one south-facing Aqua unit and the two balconies above and below it cut open at about 14:00 in late June, the Chicago sun high in the south-west; furnishing and figures illustrative. The undulating slab lays a hard shadow band across the glass line so the room behind stays bright but beamless, while the balcony below stands in full sun with the lake and the grid glinting past its edge.",
   "instrument": "images/aqua-tower_instrument.svg",
-  "instrument_caption": "The computed patches show the wave doing more than shading its own room. Under the 3.7 m deep cantilever the interior receives no direct sun at all at the June noon (71°) *or* at the equinox (48°) — 0.00 m past the glass in both — and only the 25° December noon gets under it, reaching 2.65 m inside. Under the 0.6 m shallow edge three floors below, the same three hours give 0.00 m, 1.85 m and 5.75 m. The June zero on the shallow floor is the finding: at 71° the deep slab two levels above throws its shadow past the shallow balcony entirely, so a deep wave shades the room under it *and* the room two floors down, while at the equinox that same shadow clips the shallow floor's patch from a geometric 2.07 m back to 1.85 m. Patches computed, not drawn.",
+  "instrument_caption": "The computed patches show the wave doing more than shading its own room. Under the 3.7 m deep cantilever the interior receives no direct sun at all at the June noon (71°) *or* at the equinox (48°) — 0.00 m past the glass in both — and only the 25° December noon gets under it, reaching 2.66 m inside. Under the 0.6 m shallow edge one floor down, the same three hours give 0.00 m, 1.85 m and 5.76 m. The June zero on the shallow floor is the finding: at 71° the deep slab one level above throws its shadow clean past the shallow balcony, so a deep wave shades the room under it *and* the room a storey below, while at the equinox that same shadow clips the shallow floor's patch from a geometric 2.07 m back to 1.85 m. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Chicago 41.89°N · section perpendicular to the south facade, south at left · glass line at x=0, floor plate 12 m deep to the core · balcony slabs alternate between the published 3.7 m maximum cantilever (deep wave) and a 0.6 m edge (shallow wave), so each room can be read against the one below it · solar-noon profile angles per season · floor-to-floor 3.2 m and plate depth are unpublished — schematic (unverified)",
+   "note": "Chicago 41.89°N · section perpendicular to the south facade, south at left · glass line at x=0, floor plate 12 m deep to the core · balcony slabs alternate floor by floor between the published 3.7 m maximum cantilever (deep wave) and a 0.6 m edge (shallow wave), so each room can be read against its neighbour one storey away · the OSM footprint (way 95486962) puts the block on the Chicago grid within a degree of true north, so the south facade is genuinely south-facing · solar-noon profile angles per season · floor-to-floor 3.2 m and plate depth are unpublished — schematic (unverified)",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -5181,11 +5187,11 @@ window.CATALOGUE = [
   "studio": "The move that transfers is the breezeway: taking the corridor outside converts a single-aspect ward into a genuinely double-aspect one, and it costs floor area rather than money. On the Innsbruck block that is the choice between an internal access corridor and a deck or arcade — and the daylight difference is the whole difference between one openable wall and two. The second lesson is climatic and needs inverting for the Alps: at the equator the eaves must be deep because the sun is always steep, and the clerestory is a *sky* aperture. At 47.3°N the same clerestory would be a sun aperture for half the year, so if you borrow the section you must re-size the overhang against Innsbruck's own three noons, not Butaro's.",
   "img": "images/butaro-hospital.jpg",
   "portrait": "images/butaro-hospital_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — one ward and its open-air breezeway cut open at a December noon, the near-equatorial sun 65° high in the south; furnishing and figures illustrative. The overhanging eaves keep the clerestory band entirely out of the sun: a single blade of direct light about a third of a metre wide lies on the floor just inside the south window, and everything else is bright, even, sunless light off lava-stone walls.",
+  "portrait_caption": "Synthetic photograph — one ward and its open-air breezeway cut open at a December noon, the near-equatorial sun 68° high in the south; furnishing and figures illustrative. The overhanging eaves keep the clerestory band entirely out of the sun: a single blade of direct light about a quarter of a metre wide lies on the floor just inside the south window, and everything else is bright, even, sunless light off lava-stone walls.",
   "instrument": "images/butaro-hospital_instrument.svg",
-  "instrument_caption": "Three noons at 1.41°S, which at this latitude means the sun arrives from three different directions: 89° all but overhead at the equinoxes, 65° standing in the north in June, 65° in the south in December. The result adjusts the intuition that a clerestory is a sun-catcher. The ward interior computes at exactly 0.00 m² of direct sun at the equinox noon — the roof simply excludes a vertical ray — and also at 0.00 m² at the June noon, because the breezeway roof shades the north window while the 0.7 m eaves overhang shades the clerestory above it; with the clerestory head at 4.6 m the overhang's cutoff falls at a profile angle of about 30°, which the equatorial noon sun never goes below. Only in December, on the unscreened south side, does any beam get in: 0.45 m² of ward interior and a 0.35 m blade on the floor between 8.23 m and 8.58 m, hard against the window. Total lit section area 33.8, 30.5 and 34.8 m², almost all of it outdoors on the breezeway and the roof. The clerestory at Butaro is therefore a sky aperture and a chimney, not a sun aperture — and the breezeway roof is doing two jobs, corridor and sunshade, in one line. Patches computed, not drawn.",
+  "instrument_caption": "Three noons at 1.41°S, which at this latitude means the sun arrives from three different directions — and, because the site is south of the equator, at two unequal solstice altitudes: 89° all but overhead at the equinoxes, 65° standing in the north in June, 68° in the south in December. The result adjusts the intuition that a clerestory is a sun-catcher. The ward interior computes at exactly 0.00 m² of direct sun at the equinox noon — the roof simply excludes a vertical ray — and also at 0.00 m² at the June noon, because the breezeway roof shades the north window while the 0.7 m eaves overhang shades the clerestory above it; with the clerestory head at 4.6 m the overhang's cutoff falls at a profile angle of about 30°, which the equatorial noon sun never goes below. Only in December, on the unscreened south side, does any beam get in — and the 68° December sun is steeper than the 65° June one, so it gets in less far than a symmetrical reading of the tropics would suggest: 0.31 m² of ward interior and a 0.26 m blade on the floor between 8.38 m and 8.64 m, hard against the window. Total lit section area 33.8 m² at the equinox, 34.9 m² in December and 30.5 m² in June, almost all of it outdoors on the breezeway and the roof. The clerestory at Butaro is therefore a sky aperture and a chimney, not a sun aperture — and the breezeway roof is doing two jobs, corridor and sunshade, in one line. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Burera, Rwanda 1.41°S, roughly 2,100-2,600 m above sea level · N–S section across one ward, the open-air breezeway at left (north), the ward 9 m deep with a half-height service wall at the centre of the bed bay · operable windows 0.9-2.4 m and a clerestory band 3.6-4.6 m in both long walls, roof at 5.0 m, breezeway roof at 3.0 m · ward bay width, window heights, breezeway width and the true compass bearing are not published — the geometry is schematic (unverified) · noon profile angles: at 1.41°S the noon sun crosses the zenith twice a year, standing 65° in the NORTH at the June solstice (entering from the left), 89° all but overhead at the equinoxes and 65° in the SOUTH in December (entering from the right)",
+   "note": "Burera, Rwanda 1.41°S, roughly 2,100-2,600 m above sea level · N–S section across one ward, the open-air breezeway at left (north), the ward 9 m deep with a half-height service wall at the centre of the bed bay · operable windows 0.9-2.4 m and a clerestory band 3.6-4.6 m in both long walls, roof at 5.0 m, breezeway roof at 3.0 m · ward bay width, window heights, breezeway width and the true compass bearing are not published — the geometry is schematic (unverified) · noon profile angles: at 1.41°S the noon sun crosses the zenith twice a year, and the two solstices are NOT symmetrical because the site is south of the equator: 90° − |lat − decl| gives 65° standing in the NORTH at the June solstice (entering from the left), 89° all but overhead at the equinoxes (still just north of the zenith) and 68° in the SOUTH in December (entering from the right)",
    "hours": [
     {
      "label": "equinox noon",
@@ -5194,16 +5200,16 @@ window.CATALOGUE = [
      "m2": 33.8
     },
     {
-     "label": "Jun 21 noon",
-     "deg": 65,
+     "label": "Dec 21 noon",
+     "deg": 68,
      "color": "#E3993E",
-     "m2": 30.5
+     "m2": 34.9
     },
     {
-     "label": "Dec 21 noon",
+     "label": "Jun 21 noon",
      "deg": 65,
      "color": "#B85331",
-     "m2": 34.8
+     "m2": 30.5
     }
    ]
   }
@@ -5226,34 +5232,35 @@ window.CATALOGUE = [
    "The south elevation is clad in an aluminium sheath carrying photovoltaic panels that break the direct sun on that face and generate roughly 5 per cent of the building's energy",
    "A full-height 13-storey atrium cuts through the building, the perforated canopy continuing over it as a transition to Broad Plaza",
    "The larger of the two volumes is set back 155 ft (~47 m) from Main Street, so the screened west facade stands behind a plaza rather than a street wall",
-   "Atrium plan dimensions and floor-plate depth were not found in the sources checked (unverified)"
+   "The OpenStreetMap footprint puts the building on the downtown grid at a bearing of 37°, so the Main Street elevation faces about 307° — west-north-west, not due west (measured from OSM way 425993506)",
+   "Atrium plan dimensions, floor-plate depth and the scrim's perforation pattern were not found in the sources checked (unverified)"
   ],
-  "studio": "Read this one as a warning about fixed screens on west facades. Any perforated plate has an angular cutoff set by the ratio of hole size to plate depth, and that cutoff shuts the plate against *high* sun and opens it to *low* sun — precisely backwards for a west elevation, where the problem is at 18:00 and not at 14:00. On the Innsbruck block that means: if a facade must face west, either give it depth in the vertical dimension (fins, not perforations), or accept that the screen has to move, and then budget for forty years of actuators and maintenance. The corollary is cheaper and usually better: change the plan before you change the skin. Caltrans' own set-back and its atrium are doing more for the interior than the scrim is.",
+  "studio": "Read this one as a warning about what a perforated screen can and cannot do. A flat perforated sheet is not a louvre: its angular cutoff is set by hole diameter over sheet thickness, and for ordinary architectural sheet that ratio is three or four to one, so the plate only closes when the sun is more than about 72° off its normal. On a west elevation that is the wrong 72°: the plate shuts against the harmless early-afternoon sun and stands wide open at 18:00, when the beam is low, blinding and aimed straight down the plan. So a perforation dims the sun by its open fraction and leaves its direction untouched. On the Innsbruck block that means: if a facade must face west, buy depth in the vertical dimension (fins, not holes), or accept that the screen has to move and budget for forty years of actuators. The corollary is cheaper and usually better: change the plan before you change the skin. Caltrans' own set-back and its atrium are doing more for the interior than the scrim is.",
   "img": "images/caltrans-d7.jpg",
   "portrait": "images/caltrans-d7_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the west double skin and two office floors cut open at a June-solstice late afternoon around 18:00, the sun fourteen degrees above the horizon due west and hitting the Main Street facade dead on; furnishing and figures illustrative. Held open, the scrim is at its most transparent exactly now: the low sun pours through the perforations and drives more than twelve metres across the floor plates in a field of bright dots, while the ceiling above stays dark.",
+  "portrait_caption": "Synthetic photograph — the west double skin and two office floors cut open at a June-solstice late afternoon around 18:00, the sun thirteen degrees above the horizon in the west-north-west and striking the Main Street facade almost head-on; furnishing and figures illustrative. Held open, the scrim is at its most transparent exactly now: the low sun pours through the perforations and drives seventeen metres across the floor plates in a field of bright dots, while the ceiling above stays dark.",
   "instrument": "images/caltrans-d7_instrument.svg",
-  "instrument_caption": "Three hours of one June afternoon at 34.05°N, profile angles projected into the E–W section, with the scrim HELD AT ONE FIXED OPENING — a 0.15 m deep plate, 0.30 m open in every 1.00 m of height, identical at all three hours — in order to isolate what the geometry alone can do. It does the wrong thing. Direct sun on the office floor runs 0.01 m of 14 m at 14:00 (profile 63°, 0.1 per cent), 0.99 m at 16:00 (37°, 7.1 per cent) and 3.24 m at 18:00 (14°, 23.1 per cent), penetrating 1.69 m, 5.12 m and 12.38 m into the plan; the second floor behaves identically, at 0.01 m, 0.74 m and 3.26 m. Total lit section area rises with the afternoon, 34.4 → 38.2 → 49.4 m². A one-foot offset and a perforation pattern therefore give a screen that is nearly shut when the sun is high and harmless, and a quarter open when the sun is low and blinding — the exact inverse of what a west facade needs. The case's claim survives only in its kinetic form: at Caltrans the panels close because a fixed plate at this offset could not. Patches computed, not drawn.",
+  "instrument_caption": "Three hours of one June afternoon, profile angles projected into a section taken perpendicular to the real facade bearing (≈307°, west-north-west), with the scrim held at one fixed setting and modelled as what it is — a flat perforated sheet, its thickness-to-hole ratio and 33% open area carried into the section at ten times scale, giving a geometric cutoff of 71.6°. The plate is therefore angle-blind over almost the whole afternoon. At 14:00 the sun stands at a 71° profile angle, a whisker inside the cutoff, and 0.9 per cent of the aperture passes: 0.015 m of the 20 m floor. By 16:00 (42°) 22.3 per cent is open and the beam crosses 1.03 m of floor, 4.19 m in; by 18:00 (13°) 29.5 per cent of a 33 per cent maximum is open and the beam lays 5.43 m of light and reaches 17.31 m into the plate. Total lit section area rises with the afternoon, 35.1 → 38.9 → 54.7 m². The perforation cuts the intensity to a third and does nothing whatever to the direction — which is why the panels at Caltrans move, and why a fixed sheet at this offset could never have held the west facade. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Los Angeles 34.05°N · E–W section through the Main Street (west) facade, west at left, two office floors deep · the perforated aluminium scrim is drawn 0.30 m off the glass as a 0.15 m deep plate, 0.70 m solid and 0.30 m open in every 1.00 m of height — the real panels move, and are computed here HELD AT ONE FIXED OPENING, identical at all three hours, to isolate what the geometry alone can do · floor-to-floor 4.0 m, floor plate 20 m deep; plan dimensions are not published (unverified) · a daily story: three hours of one June afternoon, profile angles projected into the E–W section plane",
+   "note": "Los Angeles 34.05°N · section perpendicular to the Main Street facade, which the OSM footprint puts on the downtown grid at a bearing of 37°, i.e. facing ≈307° WNW rather than due west · facade at left, two office floors deep, floor-to-floor 4.0 m, plate 20 m · the scrim is a FLAT PERFORATED SHEET, not a louvre: ≈4 mm aluminium with ≈12 mm holes at ≈33% open area hung 0.30 m off the glass, drawn here with its ratios magnified ten times (0.04 m deep, 0.12 m open in every 0.36 m) so the dapple is visible — depth, open fraction and the resulting geometric cut-off of 71.6° are therefore right even though the grain is coarse · the real panels move; they are held at this one fixed setting at all three hours to isolate what the perforation alone can do · daily story: three hours of one June afternoon (solar time), profile angles projected into the section plane · perforation pattern, plate depth and plan dimensions are unpublished (unverified)",
    "hours": [
     {
      "label": "Jun 21 ~14:00",
-     "deg": 63,
+     "deg": 71,
      "color": "#EFCB8A",
-     "m2": 34.4
+     "m2": 35.1
     },
     {
      "label": "Jun 21 ~16:00",
-     "deg": 37,
+     "deg": 42,
      "color": "#E3993E",
-     "m2": 38.2
+     "m2": 38.9
     },
     {
      "label": "Jun 21 ~18:00",
-     "deg": 14,
+     "deg": 13,
      "color": "#B85331",
-     "m2": 49.4
+     "m2": 54.7
     }
    ]
   }
@@ -5275,34 +5282,35 @@ window.CATALOGUE = [
    "Seven storeys at the highest point, stepping down to four at the rear via a parapet above the fifth floor; the upper two levels recessed further as large Corten-clad dormers (p.154)",
    "Dual-aspect plan: living spaces on the perimeter, bedrooms onto the two internal courtyards; every home has a cantilevered or recessed private balcony (p.154)",
    "Seven separate entrances with lift/stair cores around the perimeter, eliminating long internal access corridors; two wheelchair-accessible rooftop terraces, separated by tenure (p.154)",
-   "Court plan dimensions not published, though the courts were explicitly sized against the neighbour-daylight constraint (unverified)"
+   "Court plan dimensions not published, though the courts were explicitly sized against the neighbour-daylight constraint (unverified)",
+   "The OpenStreetMap footprint (relation 11648951) puts the block on a grid rotated ≈35° from the cardinals — wings on a bearing of ≈125°, the mapped court ≈17 × 13 m — so no facade here faces due south and the cross-section runs NNE–SSW"
   ],
   "studio": "This is the case for computing the neighbour's section before your own. The step-down and the recessed attic cost real floor area — a DEBIT, unlike Accordia's free re-aiming — and the only way to know whether that cost bought anything is to run the same section twice, once with the erosion and once as a plain extrusion. Do exactly that on the Innsbruck block for the parcel you overshadow, and let the delta, not the massing model, decide how many storeys come off the rear.",
   "img": "images/camden-courtyards.jpg",
   "portrait": "images/camden-courtyards_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the S-plan block cut open through both internal courts at a December midday, the low southern sun about 15° above the horizon; furnishing and figures illustrative. The sun grazes the recessed Corten dormers and just reaches the neighbour's upper gable, while both court floors and every court-facing bedroom window stay in deep, even, shadowless shade.",
+  "portrait_caption": "Synthetic photograph — the S-plan block cut open through both internal courts at a December midday, the low southern sun about 15° above the horizon and a little to the side of the courts' axis; furnishing and figures illustrative. The sun grazes the recessed Corten dormers and just reaches the neighbour's upper gable, while both court floors and every court-facing bedroom window stay in deep, even, shadowless shade.",
   "instrument": "images/camden-courtyards_instrument.svg",
-  "instrument_caption": "Recomputing the section against a counterfactual — the same site filled as one uniform seven-storey mass with the courts closed — the neighbours' zone behind the block keeps 89.9 m² lit at June noon against 44.4 m², 42.8 m² against 7.0 m² at the equinox and 8.5 m² against 0.0 m² in December: the erosion roughly doubles the neighbours' summer sun and is the entire difference between some winter sun and none. Read on the neighbour's own south wall the step-down is starker still — 71.8% lit at the equinox versus 0.0%, and 7.3% versus 0.0% at December noon — while the price is paid inside, where the two court floors take 2.86 m and 2.05 m of width at June noon and 0.00 m at both the equinox and December — and their sunniest walls, the north sides, fall from 100% lit in June to 32.5% and 39.6% at the equinox and 0.0% in December. Patches computed, not drawn.",
+  "instrument_caption": "Cut perpendicular to the wings — which the footprint puts 35° off the cardinals, so the noon profile angles are 66°, 44° and 18°, not the bare altitudes — and recomputed against a counterfactual, the same site filled as one uniform seven-storey mass with the courts closed. The neighbours' garden behind the block keeps 111.9 m² lit at June noon against 95.9 m², 69.5 m² against 38.2 m² at the equinox and 23.4 m² against 1.2 m² in December: the erosion is worth little in midsummer, when the sun clears a seven-storey wall anyway, and is the entire difference between some winter sun and none. Read on the neighbour's own south wall the step-down is starker still at the equinox — 94.0 per cent lit against 51.1 per cent — though at December noon both readings are 0.0 per cent: the 12 m rear wing shades that wall whatever is done above it. The price is paid inside. The two court floors take 5.95 m and 6.62 m of their 13.30 m at June noon and 0.00 m at both the equinox and December, and their sunniest walls, the far sides, fall from 100 per cent lit in June to 58.4 and 82.0 per cent at the equinox and to 0.0 and 11.0 per cent in December. The courts were sized for somebody else's window, and the computation says they were sized well. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Camden, London 51.5°N · N–S section, south (Camden Road) at left · the S-plan block cut across both internal courts: 7-storey front wing with its two recessed upper storeys, south court, middle wing, north court, 4-storey rear wing, then the rear neighbour's garden and 2½-storey house · noon profile angles per season · court widths and storey heights schematic (unverified — the source states the courts were sized against a neighbour-daylight constraint but publishes no dimensions)",
+   "note": "Camden, London 51.54°N · cross-section through the S-plan block, taken perpendicular to its wings. The OSM footprint (relation 11648951) puts the block on a grid rotated ≈35° from the cardinals — wings running ≈125°, courts ≈17 × 13 m — so the cut runs NNE–SSW with the SSW end (the tall street front, toward Camden Road) at LEFT, not due south · 7-storey front wing with its two recessed upper storeys, first court, middle wing, second court, 4-storey rear wing, then the rear neighbour's garden and 2½-storey house · because the section plane is 35.5° off the meridian the noon profile angles are steeper than the altitudes: 66°, 44° and 18° against noon altitudes of 62°, 38° and 15° · court width taken as the 13.3 m the mapped court measures across the section; storey heights schematic (unverified — the source states the courts were sized against a neighbour-daylight constraint but publishes no dimensions)",
    "hours": [
     {
      "label": "Jun 21 noon",
-     "deg": 62,
+     "deg": 66,
      "color": "#EFCB8A",
-     "m2": 1113.9
+     "m2": 1286.3
     },
     {
      "label": "equinox noon",
-     "deg": 38,
+     "deg": 44,
      "color": "#E3993E",
-     "m2": 910.9
+     "m2": 1062.5
     },
     {
      "label": "Dec 21 noon",
-     "deg": 15,
+     "deg": 18,
      "color": "#B85331",
-     "m2": 780.1
+     "m2": 873.4
     }
    ]
   }
@@ -5469,34 +5477,35 @@ window.CATALOGUE = [
    "Ground and first floors given over to non-residential semi-public use, up to ~1,500 m² of cultural, social and neighbourhood-enterprise space, plus a public riverside walkway (the-berliner.com; buildingsocialecology.org)",
    "Energy concept combines geothermal piles, a wood-pellet boiler, ice-storage heating and photovoltaics with the Passive House envelope (buildingsocialecology.org)",
    "Site on the Spree bank between Berlin-Mitte and Kreuzberg, ≈52.509°N (address-derived, unverified precision); built 2011/12–2014",
-   "Building-to-building gaps, floor-plate depths and each building's compass bearing are not published in the sources checked (unverified) — the section below is schematic"
+   "Measured from the OpenStreetMap footprints (ways 256490088/89/90): each building is roughly 28 × 16 m; Haus 1 lies parallel to the river, Haus 2 and Haus 3 transverse to it; the clear gap between Haus 1 and Haus 2 is about 17 m and between Haus 2 and Haus 3 about 35 m, and the three are staggered rather than set in a row — Haus 2 stands some 30 m north-east of the Haus 1 / Haus 3 line",
+   "Floor-plate depths and storey heights are not published in the sources checked (unverified); OSM records six levels against the seven storeys the project sources report"
   ],
   "studio": "Höttinger Au will tempt you toward one long bar along Fürstenweg, and Spreefeld is the argument for cutting it. But cut it knowing what you are buying: at 47.26°N a 21 m volume still throws a 60 m shadow at the December noon, so gaps at this scale buy *facade*, not sunlit ground. If you split the housing into three, count the new flank walls as the return — they are where your dual-aspect flats come from — and put the open ground where the pool hall's low roof, not a seven-storey neighbour, is what stands to its south.",
   "img": "images/spreefeld.jpg",
   "portrait": "images/spreefeld_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the gap between two of the three Spreefeld buildings cut open at about 19:30 on a June evening, the Berlin solstice sun only 10° above the horizon in the west-north-west; furnishing and figures illustrative. The long light rakes the full height of the west flank walls and burns across the top-floor windows, while the riverside walkway and the whole depth of the gap below stand in cool shadow.",
+  "portrait_caption": "Synthetic photograph — the gap between two of the three Spreefeld buildings cut open at about 19:30 on a June evening, the Berlin solstice sun only 10° above the horizon in the west-north-west; furnishing and figures illustrative. The long light rakes the full height of the nearer west flank and burns across the top-floor windows of the one beyond, while the riverside walkway and the whole depth of the gap below stand in cool shadow.",
   "instrument": "images/spreefeld_instrument.svg",
-  "instrument_caption": "The computation supports half of the usual claim and corrects the other half. Splitting the block into three raises the sunlit west-facing facade in section from 21.00 m — all a continuous 74 m bar can ever offer — to 56.52 m at 15:00, 37.29 m at 17:00 and 27.22 m at 19:00: the flank walls the gaps create are lit for the whole afternoon and are the real return on the fragmentation. The ground inside the gaps is not: at every one of the three hours the two 16 m gaps receive 0.00 m of direct sun out of 32.00 m, because a 21 m volume at a 48° profile angle already casts 18.9 m of shadow. At 52.5°N the gaps between seven-storey buildings are for light on walls and for view, not for sun on the plot. Patches computed, not drawn.",
+  "instrument_caption": "The computation supports half of the usual claim and corrects the other half. The three buildings are not a row — the footprints put Haus 2 some 30 m north-east of the Haus 1 / Haus 3 line, so the honest section cuts two volumes, 19.8 m and 18.4 m wide, with the real 24.4 m gap between them. In that plane, splitting the block raises the sunlit west-facing wall from the 21.00 m a single continuous bar can ever offer to 42.00 m at 15:00, 33.43 m at 17:00 and 25.74 m at 19:00: the flank walls the gap creates are lit all afternoon and are the real return on the fragmentation. The ground is a different story, and not quite the flat negative the earlier 16 m schematic gave. At 15:00 the 21 m volume throws 18.9 m of shadow into a 24.4 m gap, so 5.50 m of the gap floor — the last fifth of it, against the far wall — is in direct sun; by 17:00 the shadow is 41 m long and the gap floor is at 0.00 m, and it stays there at 19:00. At 52.5°N a gap between seven-storey buildings buys an hour of afternoon sun on the ground, and after that it is for light on walls and for view. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Berlin 52.51°N · E–W section across the three freestanding buildings, west at left · three 7-storey volumes 14 m deep at 21 m tall (3.0 m floor-to-floor assumed) with 16 m gaps between them · DAILY story: three hours of one June-solstice afternoon, profile angles projected into the E–W section plane (15:00 alt 45° az 247° → 48°; 17:00 alt 27° az 274° → 27°; 19:00 alt 10° az 296° → 11°) · building depths, gaps and storey heights are unpublished — schematic (unverified)",
+   "note": "Berlin 52.51°N · E–W section, west at left. The three buildings are NOT a row: the OSM footprints (ways 256490088/89/90) put Haus 1 and Haus 3 roughly east–west of one another with Haus 2 offset some 30 m to the north-east, so no single plane cuts all three. The cut is taken at Haus 1 / Haus 3 latitude: the two volumes measure 19.8 m and 18.4 m as cut, with a clear gap of 24.4 m between them; Haus 2 stands off the plane to the north and the nearest seven-storey neighbour, 44 m further west, is out of the way of the west-north-west evening sun in plan and is omitted · heights taken as 21 m (seven storeys at 3.0 m per the project sources; OSM records six levels — unverified) · DAILY story: three hours of one June-solstice afternoon in solar time, profile angles projected into the E–W plane (15:00 alt 45° az 248° → 48°; 17:00 alt 27° az 274° → 27°; 19:00 alt 10° az 296° → 11°)",
    "hours": [
     {
      "label": "Jun 21 15:00",
      "deg": 48,
      "color": "#EFCB8A",
-     "m2": 655.2
+     "m2": 654.1
     },
     {
      "label": "Jun 21 17:00",
      "deg": 27,
      "color": "#E3993E",
-     "m2": 493.8
+     "m2": 483.1
     },
     {
      "label": "Jun 21 19:00",
      "deg": 11,
      "color": "#B85331",
-     "m2": 409.2
+     "m2": 384.7
     }
    ]
   }
@@ -5567,17 +5576,17 @@ window.CATALOGUE = [
    "Floor-to-ceiling glazing wraps the two lower storeys on all sides — no front and no back; harbour to the (approximate) east (bearing inferred, unverified) — SHL, fischergardiner.dk",
    "Six large roof skylights with ≈1,800 m² of motorised shading; interior blinds up to 4.5 × 6.5 m — fischergardiner.dk",
    "Central multi-storey void with the main stair, the \"Gongen\" bell hung in it — Wikipedia, Architizer",
-   "Latitude 56.15°N: noon sun 57° (Jun) / 34° (equinox) / 11° (Dec) — computed",
+   "Latitude 56.15°N: noon sun 57° (Jun) / 34° (equinox) / 10° (Dec) — computed",
    "Overall height, cantilever depth and atrium dimensions are not published (unverified); the instrument uses 4.5 m storeys, a ≈40 m plate, a 6 m roof oversail and an 8 m void"
   ],
   "studio": "Innsbruck's year is wider than Aarhus's, not narrower: 66° at June noon against 19° at December noon. That spread is what makes a horizontal lid a *seasonal* instrument rather than a permanent loss — run the arithmetic before you draw it. A roof plane 9 m above the Hötting court needs only about 4 m of oversail to put the June noon sun off the glass entirely, and the same 4 m costs the December sun nothing at all, because at 19° the shadow edge lands 22 m inside a plan that is not that deep. If your block wants shade in summer and depth in winter, the cheapest device is not a screen on the wall but a lip on the roof.",
   "img": "images/dokk1.jpg",
   "portrait": "images/dokk1_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the glazed lower hall of Dokk1 and its central void cut open on a December early afternoon, around 13:00, the sun 11° over the harbour to the south-east; furnishing and figures illustrative. Horizontal amber light runs the full depth of the children's library and throws reading tables into long shadows across the floor, while the roof slice above reads as a flat dark line and the skylight over the void stays grey.",
+  "portrait_caption": "Synthetic photograph — the glazed lower hall of Dokk1 and its central void cut open on a December early afternoon, around 13:00, the sun 10° up and just west of due south — the harbour lies off to the east; furnishing and figures illustrative. Horizontal amber light runs the full depth of the children's library and throws reading tables into long shadows across the floor, while the roof slice above reads as a flat dark line and the skylight over the void stays grey.",
   "instrument": "images/dokk1_instrument.svg",
-  "instrument_caption": "The parasol works on exactly one season. At June noon (57°) the 6 m roof oversail leaves the ground floor with 0.00 m of direct facade sun — remove the cantilever and 2.91 m come straight back — so the only beam on the plan is a 1.78 m band dropped through the roof slot 25.1 m in. At the equinox (34°) the facade beam runs 6.67 m and the cantilever changes nothing; at December noon (11°) it runs 23.15 m, more than half the 40 m plate, and the roof slot has closed entirely. Beam area on the ground floor: 8.0 m² in June, 15.0 m² at the equinox, 52.1 m² in December. Patches computed, not drawn.",
+  "instrument_caption": "The parasol works on exactly one season. At June noon (57°) the 6 m roof oversail leaves the ground floor with 0.00 m of direct facade sun — remove the cantilever and 2.91 m come straight back — so the only beam on the plan is a 1.78 m band dropped through the roof slot 25.1 m in. At the equinox (34°) the facade beam runs 6.67 m and the cantilever changes nothing; at December noon (10°) it runs 25.50 m, well over half the 40 m plate, and the roof slot has closed entirely. Beam area on the ground floor: 8.0 m² in June, 15.0 m² at the equinox, 62.1 m² in December — nearly eight times the midsummer figure. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Aarhus 56.2°N · N–S cross-section through the glazed two-storey public podium under the hovering roof slice, south at left · the heptagonal plan has no principal facade, so this is a representative cut · noon profile angles per season · roof cantilever ≈6 m, plate ≈40 m, storeys 4.5 m, central void 8 m with a 4 m slot in the roof — all schematic (unverified); the storeys above the roof plane are omitted, they do not govern the podium’s light",
+   "note": "Aarhus 56.2°N · N–S cross-section through the glazed two-storey public podium under the hovering roof slice, south at left · the heptagonal plan has no principal facade, so this is a representative cut · noon profile angles per season (57° / 34° / 10°, computed from the latitude) · roof cantilever ≈6 m, plate ≈40 m, storeys 4.5 m, central void 8 m with a 4 m slot in the roof — all schematic (unverified); the storeys above the roof plane are omitted, they do not govern the podium’s light",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -5593,9 +5602,9 @@ window.CATALOGUE = [
     },
     {
      "label": "Dec 21 noon",
-     "deg": 11,
+     "deg": 10,
      "color": "#B85331",
-     "m2": 366.3
+     "m2": 382.0
     }
    ]
   }
@@ -5957,7 +5966,8 @@ window.CATALOGUE = [
    "The canopy is punctuated by skylight and clerestory openings cut through the solar-tile roof to daylight the open plate below (archeyes.com)",
    "Column-light canopy structure explicitly optimised for interior daylight and views across the open floorplate, with clerestory glazing at the canopy perimeter (archeyes.com)",
    "Latitude 37.39°N: noon sun 76° (Jun) / 53° (equinox) / 29° (Dec) — computed",
-   "Roof span, eave height and skylight dimensions are not published (unverified); the instrument uses 6 m scale modules stepping up 1.2 m, a 0.9 m clerestory gap and a 0.2 m scale overlap"
+   "Roof span, eave height and skylight dimensions are not published (unverified); the instrument uses 6 m scale modules stepping up 1.2 m, a 0.9 m clerestory gap and a 0.2 m scale overlap",
+   "The sources say only that openings are cut through the canopy, not which way they face; the plate assumes sun-facing clerestories and should be read as what a gap of this proportion would do, not as a survey of Bay View's roof (unverified)"
   ],
   "studio": "This is the roof-light case for a deep Innsbruck plate — the second pool hall, or any floor you cannot reach from a facade. Two numbers decide it. The gap height divided by the tangent of the December sun (19°) fixes how wide each band of winter light will be, and the overlap depth divided by the gap height fixes the altitude above which the aperture shuts: a 0.2 m lip over a 0.9 m gap closes at about 77°, which at 47.26°N is above anything the year ever produces, so the same detail that shades Mountain View in June would never shade Hötting at all. Copy the geometry and you must re-cut it for the latitude; copy the *principle* — that the shading device and the aperture are one piece of the roof — and it transfers whole.",
   "img": "images/google-bay-view.jpg",
@@ -5966,7 +5976,7 @@ window.CATALOGUE = [
   "instrument": "images/google-bay-view_instrument.svg",
   "instrument_caption": "The scale overlap is the seasonal valve, and the ratio is severe. Across a 58 m interior bay the five clerestory gaps put 0.122 m of the floor in direct sun at June noon (76°), 2.391 m at the equinox (53°) and 7.118 m in December (29°); the beam under the canopy grows from 0.9 m² to 17.9 m² to 53.4 m², a factor of 59 between midsummer and midwinter. Measured at the aperture plane, the five 0.9 m gaps pass 0.269 m of their 4.50 m in June against 3.915 m in December — the 200 mm lip is doing all of it. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Mountain View 37.4°N · section through a representative interior bay of the tent canopy, away from the perimeter, south at left · roof scale modules 6 m, each stepping up 1.2 m toward the ridge and leaving a 0.9 m south-facing clerestory gap that the next scale overlaps by 0.2 m · noon profile angles per season · published: ~50,000 silver solar tiles generating close to 7 MW, clerestory openings cut through the canopy, column-light deep plate · module, rise, gap and overlap dimensions are schematic (unverified)",
+   "note": "Mountain View 37.4°N · section through a representative interior bay of the tent canopy, away from the perimeter, south at left · roof scale modules 6 m, each stepping up 1.2 m toward the ridge and leaving a 0.9 m south-facing clerestory gap that the next scale overlaps by 0.2 m · noon profile angles per season · published: ~50,000 silver solar tiles generating close to 7 MW, clerestory openings cut through the canopy, column-light deep plate · module, rise, gap and overlap dimensions are schematic, and so is the assumption that the clerestory gaps face the sun — the sources say only that openings are cut through the canopy, not which way they look (all unverified); read the plate as what a sun-facing scale-gap of this proportion would do",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -6066,7 +6076,7 @@ window.CATALOGUE = [
   "instrument": "images/harpa_instrument.svg",
   "instrument_caption": "Three noons at 64.15°N across a 14 m deep foyer behind a 34 m glass plane. The year's whole sun budget is 49°, 26° and 2.4°, and at all three the beam still reaches the back of the foyer: 1.20 m², 2.70 m² and 3.58 m² of direct sun stand on the face of the concert-hall box 14 m in from the glass. On the floor the fraction in direct sun runs the wrong way round for a shading device — 47.4 per cent in June, 64.9 per cent at the equinox and 100.0 per cent of all 14 m at the December noon, when the near-horizontal ray simply lies down along the slab. Total lit section area rises from 350.1 m² to 440.3 m² to 494.5 m² as the sun sinks. The quasi-brick depth is therefore not a brise-soleil at this latitude — no overhead sun exists for it to cut — but a horizontal comb: it stripes the beam into bars and holds the wall as an occupiable thickness. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Reykjavik 64.15°N · section perpendicular to the principal glazed facade, south at left, the concert-hall box at right · the faceted quasi-brick cells are drawn as a field of 0.95 m deep prisms standing off a 34 m glass plane, spaced 3 m; the foyer is 14 m deep with three stepped balconies · storey heights, foyer depth and the exact compass bearing of each elevation are not published — the geometry is schematic (unverified) · noon profile angles per season: the June maximum is 49°, the December noon 2.4°",
+   "note": "Reykjavik 64.15°N · section perpendicular to the principal glazed facade, south at left, the concert-hall box at right · the faceted quasi-brick cells are drawn as a field of 0.95 m deep prisms standing off a 34 m glass plane, spaced 3 m; the foyer is 14 m deep with three stepped balconies · the compass bearing is no longer inferred: the OpenStreetMap footprint (way 108335182, 'Harpa', height 43 m) has its long harbour-and-city edges running 67–86°, so the principal glazed facade looks between 157° and 176° — south to SSE, at most 23° east of due south, which adds 0–2° to the noon profile angles and is why they are rounded here to the bare altitudes · storey heights and foyer depth are not published — that part of the geometry is schematic (unverified) · noon profile angles per season: the June maximum is 49°, the December noon 2.4°",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -6108,6 +6118,7 @@ window.CATALOGUE = [
    "Dandaji is a Hausa village of ~3,000 people in the Tahoua Region of arid western Niger; complex completed 2018 (ArchDaily 920427)",
    "Holcim Foundation Awards Global Silver 2018 and Regional Gold (Africa Middle East) 2017–18 (Holcim Foundation)",
    "Latitude taken as 14.28°N from the neighbouring village of Dandadji, Illéla department — not a site GPS fix (unverified); the qibla wall would face roughly ENE from here (computed bearing, unverified)",
+   "The qibla bearing puts the hall's cross-axis at roughly NNW–SSE, within about 20° of the north–south cut drawn below; at 14°N that tolerance costs nothing at the two high hours, because the noon profile angle exceeds the altitude in every vertical plane, so the June and equinox zeros hold whatever the true bearing turns out to be",
    "Courtyard and prayer-hall dimensions, wall thickness and opening sizes are not published in the sources checked (unverified) — the section below is schematic"
   ],
   "studio": "Höttinger Au sits at 47.26°N, where the December noon sun stands at 19° and the problem is exactly inverted — but the accounting transfers. Hikma spends almost nothing on the enclosed room's daylight and everything on the court, and that only works because the court is a used room with a program, not a residual light-well. If you carve a court into the student-housing bar, ask whether it is programmed hard enough to be worth the facade you deleted; and if you thicken a wall on the south side of the new pool hall, thicken it far enough that the reveal itself, not a retrofitted blind, does the June shading.",
@@ -6117,7 +6128,7 @@ window.CATALOGUE = [
   "instrument": "images/hikma-dandaji_instrument.svg",
   "instrument_caption": "Computed at the three noons, the enclosed hall is almost entirely a shade machine: at the June noon — which at 14.3°N arrives from the *north*, 81° up — and at the 76° equinox noon, not one square metre of the hall receives a direct beam (0.00 m² in both cases), and only the 52° December noon gets through, laying a 0.54 m bar of sun on the floor that stops 2.73 m inside the wall face. The open forecourt, by contrast, is sunlit across 6.87, 7.50 and 6.23 m of its 8.10 m depth at the same three hours — the court is doing 100% of the complex's daylight work and the wall is doing none of it. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Dandaji 14.28°N · N–S section through the prayer hall and its open forecourt, south at left, north at right · CEB walls 0.55 m thick, hall 12.1 m clear, roof at 4.9 m, a 0.9 m punched opening at 1.7–2.6 m and a 1.2 m clerestory at 3.0–4.2 m in each wall, one internal earth pier · at 14.3°N the June noon sun stands NORTH of the zenith (81°, entering from the right), the equinox and December noons south of it (76° and 52°, from the left) · hall width, wall thickness, opening sizes and courtyard depth are unpublished — schematic (unverified)",
+   "note": "Dandaji 14.28°N · N–S section through the prayer hall and its open forecourt, south at left, north at right · CEB walls 0.55 m thick, hall 12.1 m clear, roof at 4.9 m, a 0.9 m punched opening at 1.7–2.6 m and a 1.2 m clerestory at 3.0–4.2 m in each wall, one internal earth pier · at 14.3°N the June noon sun stands NORTH of the zenith (81°, entering from the right), the equinox and December noons south of it (76° and 52°, from the left) · the qibla from Dandaji bears roughly ENE, so the hall's cross-axis runs about NNW–SSE and the N–S cut drawn here is within ≈20° of it · that tolerance costs nothing at the two high hours: at 14°N the noon profile angle exceeds the altitude in EVERY vertical plane, so the June and equinox zeros hold whatever the true bearing · hall width, wall thickness, opening sizes and courtyard depth are unpublished — schematic (unverified)",
    "hours": [
     {
      "label": "Jun 21 noon (N)",
@@ -6259,9 +6270,9 @@ window.CATALOGUE = [
   "portrait": "images/in-der-wiesen-ost_portrait.jpg",
   "portrait_caption": "Synthetic photograph — the court and the stepped northern block cut open at solar noon at the late-March equinox, the sun 42° from the south; furnishing and figures illustrative. The third-floor gardening terrace and every terrace above it stand in full sun over raised beds and watering cans, while the courtyard floor, its benches and the ground-floor community room's window band sit entirely inside the southern block's shadow, the glass reading as a dark band.",
   "instrument": "images/in-der-wiesen-ost_instrument.svg",
-  "instrument_caption": "Three noons (Vienna 48.1°N, south at left, a 16 m court under a 16 m block, terraces at 9.6 / 19.2 / 28.8 m). The migration is legible as a column of numbers. At the equinox the courtyard floor takes **0.00 m** of direct sun while the third-floor terrace takes **2.54 m**, the sixth **2.54 m** and the roof **4.54 m**. In December the court is again **0.00 m** and the ground-floor community room joins it at **0.00 m**, while the roof terrace still holds **2.50 m**. Only at June noon does the ground come back, at **8.57 m** of its 16. The second finding is the parapets: at an 18° December sun a 1.1 m guard rail throws 3.4 m of shadow, which is why the two upper terraces return **0.49 m and 0.50 m** — nearly identical, because at that hour it is the parapet, not the block, that is doing the shading, and the roof terrace only wins by being deeper. Patches computed, not drawn.",
+  "instrument_caption": "Three noons (Vienna 48.1°N, south at left, a 16 m court under a 16 m block, terraces at 9.6 / 19.2 / 28.8 m; the block grid here runs 92°/272°, so the court faces are within 2° of due south and the noon profile angles are simply the altitudes). The migration is legible as a column of numbers. At the equinox the courtyard floor takes **0.00 m** of direct sun while the third-floor terrace takes **2.48 m**, the sixth **2.48 m** and the roof **4.48 m**. In December the court is again **0.00 m** and the ground-floor community room joins it at **0.00 m**, while the roof terrace still holds **2.32 m**. Only at June noon does the ground come back, at **8.54 m** of its 16. The second finding is the parapets: at an 18° December sun a 1.1 m guard rail throws 3.4 m of shadow, which is why the two lower terraces return **0.31 m and 0.32 m** — all but identical, because at that hour it is the parapet, not the block, that is doing the shading, and the roof terrace only wins by being deeper. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Vienna 48.1°N · N–S section across the court, south at left · 5-storey southern block (16 m) against a northern block stepping 3 → 6 → 9 storeys, garden terraces at 9.6 m, 19.2 m and 28.8 m with 1.1 m parapets, ground-floor community room 7.7 m deep behind a 0.9–2.7 m window band · solar-noon profile angles per season · schematic geometry: no dimensioned section is published — storey count above the confirmed 8th floor, court width, block orientation and terrace depths are unverified",
+   "note": "Vienna 48.1°N · N–S section across the court, south at left · 5-storey southern block (16 m) against a northern block stepping 3 → 6 → 9 storeys, garden terraces at 9.6 m, 19.2 m and 28.8 m with 1.1 m parapets, ground-floor community room 7.7 m deep behind a 0.9–2.7 m window band · solar-noon profile angles per season · the orientation is measured, not assumed: OSM footprints of the bars around In der Wiesen run on ≈92°/272° axes, so court-facing facades look ≈182° and ≈2°, within 2° of the compass, and the projected noon angles are the bare altitudes to within a tenth of a degree · schematic geometry otherwise: no dimensioned section is published — storey count above the confirmed 8th floor, court width and terrace depths are unverified",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -6344,40 +6355,40 @@ window.CATALOGUE = [
   "family": "additive",
   "culture": "harvest",
   "style": "model",
-  "what": "Jian Wai SOHO makes its daylight argument in plan and cashes it in section. Twenty square towers stand on a shifted orthogonal grid tilted off the cardinal street lines and off the river, pulled apart far enough that — the claim in the source — \"each tower can receive sunlight on all four sides.\" The tilt is the whole operation: on a Beijing grid the tower to your south sits squarely in front of you, and rotating the field slides it laterally out of the noon shadow. At grade the same spacing is asked to do a second job, carrying light through pedestrian alleys and down through large openings into the sunken parking. A 2D section can only test the worst case — the moment two towers do line up — and that is what the instrument draws.",
+  "what": "Jian Wai SOHO makes its daylight argument in plan and cashes it in section. Twenty square towers stand on a shifted orthogonal grid tilted off the cardinal street lines and off the river, pulled apart far enough that — the claim in the source — \"each tower can receive sunlight on all four sides.\" The tilt is the whole operation — but it is the tower squares that are turned, not the lattice of their centres, which stays cardinal; rotating a square about its own centre changes which faces catch the low morning and evening sun without moving the body that blocks the noon sun. At grade the same spacing is asked to do a second job, carrying light through pedestrian alleys and down through large openings into the sunken parking. A 2D section can only test the worst case — the moment two towers do line up — and that is what the instrument draws.",
   "numbers": [
    "~700,000 m² gross floor area on a ~17 ha (169,000 m²) site; 20 high-rise towers plus 4 villas; ~2,000 dwellings",
    "Grid tilted to the surrounding streets and the Tonghui river rather than square to the site boundary",
    "Ground plane pedestrian-only, retail alleys between towers, ground-level openings admitting light to the sunken parking",
    "Facades a modular grid of reflective glass in white steel frames",
-   "Tower footprints, heights and inter-tower spacing not published (unverified); the instrument draws 33 m towers of 80 m and 100 m with a 30 m gap"
+   "Tower footprints, heights and spacing are not published by the architect, but they are measurable: the OpenStreetMap footprints of the East district give 27.4 m × 27.2 m squares, 31 storeys and 100 m tall, each turned 24.2° off the cardinals (edges bearing 155.8° and 66.1°), with centres on a cardinal grid 72–75 m apart north–south and 57–63 m east–west — clear gaps of roughly 45 m and 30 m respectively"
   ],
   "studio": "Rotation is the cheapest operation in the taxonomy — it costs no floor area at all — and on a loose Innsbruck block with freestanding volumes it can be worth more than a setback. But it only works as an *annual* argument: rotate your field and then check the one direction in which the volumes still line up, because that is the section a resident will actually live in. If the aligned case fails as badly as it does here, the spacing, not the angle, is the variable you have to buy.",
   "img": "images/jian-wai-soho.jpg",
   "portrait": "images/jian-wai-soho_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the gap between two of the tilted grid's glass towers, cut at December noon with the sun 27° above the southern horizon; furnishing and figures illustrative. The southern tower's reflective glass is lit to its base while the facing tower opposite is dark for its lower sixty-four metres, the shadow line cutting the glazing twenty floors up; the thirty-metre alley below receives nothing at all.",
+  "portrait_caption": "Synthetic photograph — the gap between two of the complex's turned glass towers, cut at December noon with the sun 27° above the southern horizon; furnishing and figures illustrative. The southern tower's reflective glass is lit to its base while the facing tower opposite is dark for its lower seventy-seven metres, the shadow line cutting the glazing twenty-four floors up; the forty-five-metre gap below receives nothing at all.",
   "instrument": "images/jian-wai-soho_instrument.svg",
-  "instrument_caption": "Three noons (Beijing 39.9°N, section on the grid axis — the worst case, when two towers do line up): the four-sides claim is real but seasonal. At June noon the facing face of the north tower is lit to the ground, shadow line 0.0 m. At the equinox its lower **43.0 m** — about thirteen floors — has no noon sun, and in December its lower **64.1 m**, about twenty floors. The pedestrian gap is worse still: 7.2 m of its 30 m width lit in June, 0.00 m at both the equinox and December. The tilt earns its keep by making this section rare, not by making it survivable. Patches computed, not drawn.",
+  "instrument_caption": "Three noons (Beijing 39.91°N) through the worst case, which the footprints themselves identify: each tower is a 27.4 m square turned 24.2° off the cardinals, but the tower *centres* are on a cardinal grid, 72–75 m apart north to south, so the noon-shadowing section is a plain N–S cut across a 45 m gap between two 100 m towers — and on a cardinal section the profile angle is simply the altitude, 73.5°, 49.9° and 26.7°. The four-sides claim is real but seasonal. At June noon the facing face of the north tower is lit to the ground, shadow line 0.0 m, and 16.33 m of the 45 m gap floor takes direct sun. At the equinox the north tower's lower **46.4 m** — about fifteen floors — has no noon sun, and in December its lower **77.1 m**, about twenty-four floors, with 0.00 m of the gap floor lit at either. Total lit section area 4,629.3, 2,725.6 and 2,021.7 m². The turn earns its keep in plan, by making a full face-to-face alignment rare; it buys nothing at all in this section, because turning a cube does not move its centre. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Beijing 39.9°N · section taken on the grid axis (the worst case, when two towers do line up), south at left · 33 m-wide towers, 80 m south and 100 m north, 30 m clear gap · profile angles are solar-noon altitudes projected onto a section plane rotated ~15° off cardinal by the grid's tilt · schematic geometry: tower footprints, heights and spacing unverified",
+   "note": "Beijing 39.91°N · N–S section through two towers of the East district, south at left · measured from the OpenStreetMap footprints: each tower is a 27.4 m × 27.2 m square 100 m tall (31 storeys), and each square is TURNED 24.2° off the cardinals (edges bear 155.8° and 66.1°) — but the tower CENTRES are not: they sit on a cardinal grid, spaced 72–75 m north–south and 57–63 m east–west, so the worst case for solar-noon overshadowing is a plain N–S cut with a 45 m clear gap · because that section IS cardinal, the profile angle at solar noon equals the sun's altitude, no projection required: 73.5° in June, 49.9° at the equinox, 26.7° in December · earlier versions of this plate assumed a 15° grid rotation and a 30 m gap; both are corrected here · tower heights and spacings from OSM, internal plan and podium geometry not modelled",
    "hours": [
     {
      "label": "Jun 21 noon",
      "deg": 74,
      "color": "#EFCB8A",
-     "m2": 4550.0
+     "m2": 4629.3
     },
     {
      "label": "equinox noon",
-     "deg": 51,
+     "deg": 50,
      "color": "#E3993E",
-     "m2": 3551.2
+     "m2": 2725.6
     },
     {
      "label": "Dec 21 noon",
-     "deg": 28,
+     "deg": 27,
      "color": "#B85331",
-     "m2": 3212.3
+     "m2": 2021.7
     }
    ]
   }
@@ -6453,7 +6464,7 @@ window.CATALOGUE = [
   "portrait": "images/kait-workshop_portrait.jpg",
   "portrait_caption": "Synthetic photograph — the single-room workshop cut open at equinox midday in late March, sun 55° in the south; furnishing and figures illustrative. The direct sun makes a bright band only a few metres inside the south glass, striped by the nearest columns; past it the room goes on for tens of metres in even, shadowless daylight and the columns read as a pale forest rather than as structure.",
   "instrument": "images/kait-workshop_instrument.svg",
-  "instrument_caption": "Three noons through the year measure the 5 m eave: direct sun reaches 1.06 m in from the glass line in June, 3.49 m at equinox, 8.30 m in December — and beyond 9 m the computed lit area is 0.00 m² at every hour of the year. Two columns of the field fall in the cut plane and both stand in the permanently beam-free zone. Patches computed, not drawn.",
+  "instrument_caption": "Three noons through the year measure the 5 m eave: direct sun reaches 1.06 m in from the glass line at the 78° June noon, 3.50 m at the 55° equinox, 8.32 m at the 31° December noon — and beyond 9 m the computed lit area is 0.00 m² at every hour of the year. Two columns of the field fall in the cut plane and both stand in the permanently beam-free zone. Patches computed, not drawn.",
   "instrument_meta": {
    "note": "Atsugi 35.4°N · N–S slice from the south glass line inward, south at left · 5 m eave over a single 2,000 m² room · the glazing is modelled as transmitting; two columns of the 305-column field fall in the cut plane (the field is irregular, so a section plane mostly passes between columns) · noon profile angles per season · schematic geometry",
    "hours": [
@@ -6725,10 +6736,10 @@ window.CATALOGUE = [
   "family": "additive",
   "culture": "fragment",
   "style": "model",
-  "what": "Tip a cube onto its corner and every surface changes job. The four upper faces lean back over the interior and become roof-lights; the four lower faces lean out and look at the pavement, so a \"window\" there sees the ground and almost no sky. Nothing is added and nothing is subtracted — the same 7.5 m cube, rotated 54.7°, redistributes its own daylight upward. Three tight levels are stacked inside the tilted volume on a hollow pylon, and each one meets the glazing at a different angle, so the section reads as three unequal rooms cut from one solid of light.",
+  "what": "Tip a cube onto its corner and every surface changes job. Standing on a vertex, the cube has three upper faces that lean back over the interior and become roof-lights, and three lower faces that lean out and look at the pavement, so a \"window\" there sees the ground and almost no sky. Nothing is added and nothing is subtracted — the same 7.5 m cube, rotated 54.7°, redistributes its own daylight upward. Three tight levels are stacked inside the tilted volume on a hollow pylon, and each one meets the glazing at a different angle, so the section reads as three unequal rooms cut from one solid of light.",
   "numbers": [
    "38 residential cubes (plus the Kijk-Kubus show cube) on hexagonal pylons over the Overblaak deck; the cluster forms an elevated pedestrian street",
-   "Cube edge 7.5 m; every face inclined 54.7° from horizontal (not 45°)",
+   "Cube edge 7.5 m; the cube rests on one vertex, so every face is inclined 54.7° from horizontal (not 45°), three facing up and three facing down, and the plan projection is a regular hexagon — the 60° geometry is visible in the Blaakse Bos footprint",
    "Roughly 22 m from the deck to the top of a cube",
    "Three stacked levels inside the tilted volume — living, bedrooms, top \"sky room\" (exact level programme unverified)",
    "Completed 1984 in the Blaak redevelopment; a 1975–77 prototype cluster exists in Helmond"
@@ -6738,9 +6749,9 @@ window.CATALOGUE = [
   "portrait": "images/kubuswoningen_portrait.jpg",
   "portrait_caption": "Synthetic photograph — one cube cut open on a late-April afternoon, the low sun raking almost edge-on across the diagonal glazing; furnishing and figures illustrative. The upper facets glow like roof lights and throw the beam down onto the top-level floor, while the lower, outward-leaning wall stands dark, looking at nothing but the deck below.",
   "instrument": "images/kubuswoningen_instrument.svg",
-  "instrument_caption": "Computed at 51.9°N, the sky room's floor stands in direct sun across 3.5 m of its 6.2 m width at the 62° June noon, 5.0 m at the equinox and 5.4 m at the 15° December noon — a top room that gets *more* floor sun as the year darkens, because the leaning-back glazing meets a low sun almost square. The lowest level, walled by the two outward-leaning facets, records 0.00 m² of direct sun at all three hours: those faces point at the ground, and the ground has no sun to give. Patches computed, not drawn.",
+  "instrument_caption": "Computed at 51.9°N, the sky room's floor stands in direct sun across 3.5 m of its 6.2 m width at the 62° June noon, 5.0 m at the equinox and 5.4 m at the 15° December noon — a top room that gets *more* floor sun as the year darkens, because the leaning-back glazing meets a low sun almost square. The lowest level, walled by the outward-leaning facets, records 0.00 m² of direct sun at all three hours: those faces point at the ground, and the ground has no sun to give. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Rotterdam 51.9°N · section through one tilted cube in the plane of steepest slope, sun side at left · cube face 7.5 m, faces inclined 54.7° from horizontal, so the four upper facets lean back over the interior (roof-lights) and the four lower facets lean out and face the ground · three stacked levels at z 9.4 / 12.2 / 15.0 on a 9 m pylon · upper sun-side facet drawn as glazing panes between frame bars; lower facets opaque · noon profile angles per season · schematic geometry, drawn at reduced scale",
+   "note": "Rotterdam 51.9°N · section through one tilted cube in a plane of steepest slope, sun side at left · cube face 7.5 m, standing on one vertex so every face is inclined 54.7° from horizontal and the plan is a regular hexagon (confirmed by the 60° footprint geometry of the Blaakse Bos in OSM): THREE upper facets lean back over the interior (roof-lights) and THREE lower facets lean out and face the ground · three stacked levels at z 9.4 / 12.2 / 15.0 on a 9 m pylon · upper sun-side facet drawn as glazing panes between frame bars; lower facets opaque · noon profile angles per season · schematic geometry, drawn at reduced scale",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -6874,34 +6885,36 @@ window.CATALOGUE = [
    "54 units ranging 72–135 m² (De Gruyter/Chey)",
    "Conventional perimeter block: outer face relatively closed with roof and wall in the same material; garden-facing side deliberately light and open (architect's project page)",
    "All dwellings two storeys, open plan, with double-height living spaces, direct access to the shared garden and a terrace along the facade bridging home and communal space (architect's page)",
-   "Storey heights, block depth and the orientation of the garden face relative to true south not published (unverified)"
+   "Storey heights and block depth not published (unverified)",
+   "Orientation measured off the OSM footprint rather than assumed: the block's wall runs sit on ≈5° and ≈95° axes, i.e. square to the compass, so the north wing's garden-facing wall looks ≈185° — within 5° of due south",
+   "Garden clear dimensions from the same footprint: about 100 m north–south × 64 m east–west (outer block ≈127 × 89 m)"
   ],
   "studio": "The transferable number is the ratio, not the type: a perimeter block only harvests if the court is wide enough that the opposite wing's shadow lands short of it in the worst week of the year. Compute that first for the Innsbruck block — shadow length equals ridge height divided by the tangent of the December profile angle — and if the court cannot be made that wide, stop calling it a light court and spend the void somewhere it pays. The second lesson is free: once the court works, the double-height room on its edge converts low winter sun into the deepest light in the building, so put the shared and long-occupied rooms there and the closed skin on the side facing nothing.",
   "img": "images/lange-eng.jpg",
   "portrait": "images/lange-eng_portrait.jpg",
   "portrait_caption": "Synthetic photograph — a garden-facing double-height living room cut open at a December midday at 55.7°N, the sun due south and 11° up; furnishing and figures illustrative. The low sun comes straight through the full height of the garden glazing and lies across the entire depth of the floor and up the back wall beneath the mezzanine, while the rooms behind the closed outward skin stay dark.",
   "instrument": "images/lange-eng_instrument.svg",
-  "instrument_caption": "The double-height garden room inverts the usual seasonal reading: its floor is lit across 4.03 m of its 10 m depth at June noon, 9.17 m at the equinox and the full 10.00 m at December noon, when the 11° sun reaches the back wall — winter penetration two and a half times summer's. The garden makes that possible by being wide: 43.97 m of its 48 m width is lit in June, 38.44 m at the equinox and still 9.53 m at December noon, so the opposite wing's winter shadow stops short of the far wall and the garden glazing computes 100% lit at all three hours — against a maximum of 1.8% on the closed outward skin. Patches computed, not drawn.",
+  "instrument_caption": "The double-height garden room inverts the usual seasonal reading: its floor is lit across 4.06 m of its 10 m depth at June noon, 9.24 m at the equinox and the full 10.00 m at December noon, when the 11° sun reaches the back wall — winter penetration two and a half times summer's. The garden makes that possible by being very wide: measured off the footprint it runs about 100 m north–south (64 m east–west), and 95.94 m of that 100 is lit in June, 90.37 m at the equinox and still 61.28 m at December noon, so the opposite wing's winter shadow — 43.7 m long at 11° — dies less than halfway across and the garden glazing computes 100% lit at all three hours, against a maximum of 0.2% on the closed outward skin. At this width the block is not spending the garden on winter sun; it has enough of both. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Albertslund 55.7°N · N–S section across the perimeter block, south at left · two-storey dwellings on both wings, the 48 m width of the 4,100 m² shared garden between them, and the north wing's garden-facing double-height living room with its rear mezzanine; the outward, forest-facing wall is drawn as the closed uniform skin the architects describe · noon profile angles per season · garden proportion, storey heights and the assumption that the garden-facing wall is SOUTH-facing are schematic (unverified — orientation not published)",
+   "note": "Albertslund 55.7°N · N–S section across the perimeter block, south at left · the orientation is now measured, not assumed: footprint bearings off the OSM block (ways 219041779/219041826) put the wall runs on ≈5° and ≈95° axes, so the block sits square to the compass and the north wing's garden-facing wall looks ≈185°, within 5° of due south · the same footprint gives the garden's clear dimensions — about 100 m north–south by 64 m east–west, not the 48 m earlier drawn — so the section runs the full 100 m between the two short wings · two-storey dwellings on both wings and the north wing's garden-facing double-height living room with its rear mezzanine; the outward, forest-facing wall is drawn as the closed uniform skin the architects describe · noon profile angles per season · storey heights and room depths schematic (unverified); the display crops to the northern third of the garden, the whole 100 m is in the computation",
    "hours": [
     {
      "label": "Jun 21 noon",
      "deg": 58,
      "color": "#EFCB8A",
-     "m2": 718.9
+     "m2": 638.8
     },
     {
      "label": "equinox noon",
      "deg": 34,
      "color": "#E3993E",
-     "m2": 711.6
+     "m2": 642.6
     },
     {
      "label": "Dec 21 noon",
      "deg": 11,
      "color": "#B85331",
-     "m2": 606.0
+     "m2": 647.7
     }
    ]
   }
@@ -7011,41 +7024,42 @@ window.CATALOGUE = [
   "family": "subtractive",
   "culture": "harvest",
   "style": "model",
-  "what": "A residential bar is bent 180° into an arch and wrapped over a full-height public market, and the two operations are kept daylight-independent. The apartments in the arch take their light from punched windows in the outer skin — living rooms outward toward the Maas or the Laurenskerk, kitchens and storage facing the hall — while the market below is lit almost entirely end-on, through the two taut cable-net glass walls that seal the short ends of the tunnel. That is the whole sectional argument: a covered market with 228 flats on top can still behave like a passage, provided you refuse to punch the roof and instead treat the ends as the aperture. The consequence is that the hall's light is directional and hourly rather than uniform — it swings from one end to the other with the sun and goes flat at midday.",
+  "what": "A residential bar is bent 180° into an arch and wrapped over a full-height public market, and the two operations are kept daylight-independent. The apartments in the arch take their light from punched windows in the outer skin — living rooms outward toward the Maas or the Laurenskerk, kitchens and storage facing the hall — while the market below is lit almost entirely end-on, through the two taut cable-net glass walls that seal the short ends of the tunnel. That is the whole sectional argument: a covered market with 228 flats on top can still behave like a passage, provided you refuse to punch the roof and instead treat the ends as the aperture. The consequence is that the hall's light is directional and hourly rather than uniform. The axis is not east–west but ENE–WSW, and because the sun's projection onto that axis climbs far faster than its altitude, the deep beam is a short morning event at one end and a short evening event at the other, with an instantaneous pivot between them near noon rather than a diffuse midday.",
   "numbers": [
    "Arch 40 m high; ground-floor plan roughly 120 m long by 70 m wide; opened 1 October 2014",
    "Each of the two glazed short ends is a cable-net facade about 34 m high by 42 m wide, roughly 2,800 m² of glass per end — the largest cable-net glass facades in Europe",
    "The cable net is a 26 × 22 grid of pre-stressed steel cables carrying laminated panes of about 1,485 × 1,485 mm, and can deflect up to 70 cm under wind load",
    "228 apartments in the arch: 102 rental and 126 freehold, including 24 penthouses of 80–300 m²",
    "The vault carries Arno Coenen's digitally printed fresco \"Horn of Plenty\", about 1,000 m² (some sources cite up to 8,000 m² including the ribs — unverified), lit only by the end glazing",
-   "The long axis is taken here as running approximately east–west, inferred from siting descriptions rather than a confirmed compass bearing (unverified)"
+   "The long axis bears 73.2°/253.2° — ENE–WSW, 16.8° north of due east — measured from the OpenStreetMap building footprint (way 437982193), whose minimum-rotated rectangle is 118.6 m × 69.9 m and so matches the published 120 × 70 m plan",
+   "Consequences of that bearing at Rotterdam's latitude: the ENE end takes direct sun from sunrise until 11:52 CET at the equinox, when the sun's azimuth reaches 163.2° and its projection on the long axis goes vertical while the sun itself is only 36.6° above the horizon; the WSW end opens at the same instant. True end-on alignment (azimuth 73.2°) occurs only in summer — 21 June around 07:30 CEST, sun 16.2° up"
   ],
-  "studio": "End-lighting is the operation that lets you keep a deep, tall, roofed public room in the middle of a block without sacrificing the housing above it — and it is under-used in Innsbruck-scale schemes precisely because it fails the intuition test (a 120 m room lit from one wall sounds absurd). It works when the aperture is the *full section* rather than a window, and it fails the moment you obstruct the axis. If you propose a covered passage or market through the block, the test is not average daylight factor: it is whether the low-sun axis is clear and which hour of which season the space is meant to be at its best. Everything else in the plan then has to keep out of that line.",
+  "studio": "End-lighting is the operation that lets you keep a deep, tall, roofed public room in the middle of a block without sacrificing the housing above it — and it is under-used in Innsbruck-scale schemes precisely because it fails the intuition test (a 120 m room lit from one wall sounds absurd). It works when the aperture is the *full section* rather than a window, and it fails the moment you obstruct the axis. If you propose a covered passage or market through the block, the test is not average daylight factor: it is whether the low-sun axis is clear and which hour of which season the space is meant to be at its best. Take the bearing off a survey, not off intuition, and compute the profile angle rather than the altitude — a passage 17° off the cardinal loses its deep beam by mid-morning while the sun still looks low in the sky. Everything else in the plan then has to keep out of that line.",
   "img": "images/markthal.jpg",
   "portrait": "images/markthal_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the 120 m market tunnel cut open lengthwise at a spring-equinox morning around 07:00, the sun nine degrees above the horizon and aligned with the long axis, entering through the eastern cable-net end wall; furnishing and figures illustrative. The low beam runs the full length of the hall, throws the shadow of every stall some seventeen metres down the floor in long dark bars, and grazes the printed fresco overhead while the crown of the vault stays dim.",
+  "portrait_caption": "Synthetic photograph — the 120 m market tunnel cut open lengthwise at a spring-equinox morning around 07:45 CET, the sun 8° above the horizon and entering the ENE cable-net end wall from 28° off the hall's axis; furnishing and figures illustrative. The low beam runs the full length of the hall and throws the shadow of every stall some seventeen metres down the floor in long dark bars, grazing the printed fresco overhead while the crown of the vault stays dim; in plan the same beam drifts far to one side as it travels, so the far end catches it as a diagonal, not as a symmetrical shaft.",
   "instrument": "images/markthal_instrument.svg",
-  "instrument_caption": "Three hours of one equinox morning at 51.92°N, longitudinal along the 120 m tunnel with the east end wall at left. The end-lit claim holds, but only in the first hour. At 07:00 (profile 9°) direct sun crosses the entire 120 m and still lights 7.61 m of the last ten metres of floor; total lit section area 3,667.1 m². By 08:00 (20°) the beam stops at 92.0 m — eight metres short of the far end — for 2,319.8 m² lit; by 10:00 (47°) it reaches only 31.6 m, a quarter of the hall, for 1,352.6 m². The stalls invert the intuition about floor area: at 07:00 each 2.8 m stall casts a seventeen-metre shadow, so although the beam runs the full length only 19.8 m of floor is actually in sun, against 48.6 m at 08:00. A tunnel is therefore brightest at its deepest exactly when it is patchiest — and by noon, when neither end wall faces the sun, the hall falls back on diffuse light altogether. Patches computed, not drawn.",
+  "instrument_caption": "Three hours of one equinox morning (CET) at 51.92°N, longitudinal along the 120 m tunnel on its true 73.2° bearing, ENE end wall at left. The angles are profile angles — the sun projected onto the long axis — and they climb far faster than the altitude: at 07:30 the sun is 6.1° up and the profile 7°, at 09:00 it is 19.3° up and the profile 26°, at 10:30 it is 30.3° up and the profile 54°. The end-lit claim holds, and it is a morning claim. At 07:30 the beam crosses all 120 m and still lights 1.78 m of the last ten metres of floor; total lit section area 3,923.2 m². By 09:00 it stops at 69.6 m, a little past halfway, for 1,948.1 m²; by 10:30 it reaches 24.6 m, a fifth of the hall, for 1,239.8 m². The stalls then invert the intuition about floor area, because depth and coverage peak at different hours: at 07:30 each 2.8 m stall casts a 22.8 m shadow, so although the beam runs the full length only 13.78 m of the 120 m floor — 11.5% — is actually in sun, against 41.88 m (34.9%) at 09:00 and 19.02 m at 10:30. And there is no diffuse midday: at 11:52 CET the projection on the axis goes vertical, the ENE end shuts and the WSW end opens in the same instant, with the sun still only 36.6° high. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Rotterdam 51.92°N · LONGITUDINAL section along the 120 m axis of the tunnel under the housing arch, the east cable-net end wall at left, the west one at right · hall 120 m long, ceiling soffit at 35 m, each glazed end 34 m high; market stalls 3.5 m x 2.8 m · the long axis is taken as running approximately east–west, inferred from siting descriptions rather than a confirmed compass bearing (unverified) · a daily story: three hours of one equinox morning, sun entering the east end · at noon neither end wall catches direct sun and the hall falls back on diffuse light",
+   "note": "Rotterdam 51.92°N, 4.49°E · LONGITUDINAL section along the 120 m axis of the tunnel under the housing arch, the ENE cable-net end wall at left, the WSW one at right · the long axis is NOT east–west: measured from the OpenStreetMap footprint (way 437982193, minimum-rotated-rectangle 118.6 m × 69.9 m, matching the published 120 × 70 m) it bears 73.2°/253.2°, i.e. ENE–WSW, 16.8° north of due east · hall 120 m long, ceiling soffit at 35 m, each glazed end 34 m high; market stalls 3.5 m × 2.8 m · a daily story: three hours of one equinox morning (CET), sun entering the ENE end · angles are PROFILE angles projected onto the longitudinal plane, profile = atan(tan(alt)/cos(az − 73.2°)), which exceeds the altitude and can reach 90° while the sun is still low: at 07:30 the sun is 6.1° up and the profile is 7°; at 09:00 it is 19.3° up and the profile is 26°; at 10:30 it is 30.3° up and the profile is 54° · the ENE end shuts at 11:52 CET, when the azimuth reaches 163.2° and the projection goes vertical with the sun only 36.6° high — and at that same instant the WSW end opens, so the hall pivots end to end rather than falling to diffuse light at midday · caveat the section cannot draw: the sun is 25–65° off the axis in plan on this morning, so a ray crossing the full 120 m also drifts 56–114 m sideways; the deep beam is a diagonal band across a 70 m wide hall, not the symmetrical tunnel this section implies · true end-on alignment (azimuth 73.2°) happens only in summer — 21 June at 07:30 CEST, sun 16.2° up, profile 16.2°, reach 117 m",
    "hours": [
     {
-     "label": "equinox ~10:00",
-     "deg": 47,
+     "label": "equinox ~10:30",
+     "deg": 54,
      "color": "#EFCB8A",
-     "m2": 1352.6
+     "m2": 1239.8
     },
     {
-     "label": "equinox ~08:00",
-     "deg": 20,
+     "label": "equinox ~09:00",
+     "deg": 26,
      "color": "#E3993E",
-     "m2": 2319.8
+     "m2": 1948.1
     },
     {
-     "label": "equinox ~07:00",
-     "deg": 9,
+     "label": "equinox ~07:30",
+     "deg": 7,
      "color": "#B85331",
-     "m2": 3667.1
+     "m2": 3923.2
     }
    ]
   }
@@ -7075,9 +7089,9 @@ window.CATALOGUE = [
   "portrait": "images/marmalade-lane_portrait.jpg",
   "portrait_caption": "Synthetic photograph — an east–west mews street cut open at a crisp December midday, the sun due south and only about 14° above the horizon; furnishing and figures illustrative. Low winter sun lights the upper part of the three-storey south wall and the larch cladding above the first-floor windows, while the street surface itself, the ground-floor windows and the communal garden beyond stay entirely in shadow.",
   "instrument": "images/marmalade-lane_instrument.svg",
-  "instrument_caption": "The orientation claim holds on the walls and fails on the ground, and the plate says so in one reading: the south-facing terrace wall computes 100% lit at both June and equinox noon and 40.1% at December's 14° sun, while the north-facing wall opposite never exceeds 2.4% at any hour. The shared surfaces run the other way — 5.92 m of the 9 m street floor lit at June noon, 1.90 m at the equinox, 0.00 m in December; 13.37 m of the 18 m communal garden in June, 7.31 m at the equinox, 0.00 m in December. Patches computed, not drawn.",
+  "instrument_caption": "The orientation is real — Marmalade Lane runs on an 82°/262° bearing, so the mews terraces face 8° east of south — and the claim it buys holds on the walls and fails on the ground, which the plate says in one reading: the south-facing terrace wall computes 100% lit at both June and equinox noon and 40.1% at December's 14° sun, while the north-facing walls opposite never exceed 0.32% at any hour — a sliver of ridge, nothing else. The shared surfaces run the other way — 5.92 m of the 9 m street floor lit at June noon, 1.90 m at the equinox, 0.00 m in December; 13.37 m of the 18 m communal garden in June, 7.31 m at the equinox, 0.00 m in December. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Cambridge 52.2°N · N–S section across one E–W mews street, south at left · two-storey terrace with rooms in the roof, 9 m mews street, three-storey terrace whose south face takes the street, the 18 m communal garden, and the three-storey apartment building at the north edge · noon profile angles per season · street width, storey heights and the E–W orientation are schematic readings of the published 'carefully considered solar orientation' (unverified — no dimensions published)",
+   "note": "Cambridge 52.2°N · N–S section across one E–W mews street, south at left · two-storey terrace with rooms in the roof, 9 m mews street, three-storey terrace whose south face takes the street, the 18 m communal garden, and the three-storey apartment building at the north edge · noon profile angles per season · the E–W orientation is verified, not assumed: the OSM trace of Marmalade Lane itself runs on an 82°/262° bearing, so the mews terraces face ≈172° (8° east of south) and ≈352°, and the projected noon angles sit within half a degree of the bare altitudes · street width and storey heights remain schematic readings of the published 'carefully considered solar orientation' (unverified — no dimensions published)",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -7165,16 +7179,16 @@ window.CATALOGUE = [
    "Approximately 2,600 m² of glass across the roof and skylight system, engineered to manage daylight while limiting solar gain for conservation-sensitive galleries",
    "The concrete beams were designed deep and closely spaced specifically to control how much light enters and at what angle",
    "The galleries are tube-like curving volumes with no orthogonal plan, so the roof grid — not any elevation — is the primary daylight-control device",
-   "Opened 2010 on Via Guido Reni, on a former military barracks site (precise orientation of individual gallery runs unverified)"
+   "Opened 2010 on Via Guido Reni, on a former military barracks site; the long straight gallery runs bear 73° in the OpenStreetMap footprint, so their roof fins lie within 17° of east–west and the noon profile angle on that run is within a degree of the bare solar altitude"
   ],
   "studio": "A TRANSFER: the structural depth of the roof is spent as a shading device, so no separate louvre system is needed and no floor area is lost. Note the design rule the computation exposes — a fin as deep as the gap is wide sets a hard cut-off at 45°, which for a Rome-latitude gallery means the winter sun is excluded entirely. On the Innsbruck block, choose the fin depth-to-gap ratio from the season you actually want to admit, and be explicit that you are choosing to exclude the rest.",
   "img": "images/maxxi.jpg",
   "portrait": "images/maxxi_portrait.jpg",
   "portrait_caption": "Synthetic photograph — one gallery tube cut open at a clear October midday; furnishing and figures illustrative. The fin shadows lie sharp and parallel across the curving concrete floor, a visitor standing in one of the bright bands while the ceiling above reads as a dense grid of concrete and sky.",
   "instrument": "images/maxxi_instrument.svg",
-  "instrument_caption": "Computed at 41.9°N across one representative straight run where the fins lie roughly east–west (0.30 m fins, 1.30 m deep, at 1.60 m centres), the comb sets a geometric cut-off at 45°. At the 72° June noon nine stripes cover 6.62 m of the 15 m gallery width — 44 per cent of the floor, 0.74 m per stripe. At the 48° equinox noon only five stripes survive and the total falls to 0.65 m, 4 per cent. At the 25° December noon the comb closes completely: 0.00 m, no stripe at all. The rhythm on the floor is not decoration; it is the fin ratio made visible. Patches computed, not drawn.",
+  "instrument_caption": "Computed at 41.9°N across the long straight run, whose fins the footprint puts within 17° of east–west (0.30 m fins, 1.30 m deep, at 1.60 m centres), the comb sets a geometric cut-off at 45°. At the 72° June noon nine stripes cover 6.62 m of the 15 m gallery width — 44 per cent of the floor, 0.74 m per stripe. At the 48° equinox noon only five stripes survive and the total falls to 0.65 m, 4 per cent. At the 25° December noon the comb closes completely: 0.00 m, no stripe at all. The rhythm on the floor is not decoration; it is the fin ratio made visible. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Rome 41.9°N · ONE REPRESENTATIVE GALLERY CROSS-SECTION: the long straight run of the upper gallery where the roof fins lie roughly east–west, cut perpendicular to them, south at left, so the noon profile angle equals the sun's altitude. MAXXI's galleries curve, so no single orientation governs the building — elsewhere the same comb meets the sun at other angles (fin run orientation unverified). Nine concrete fins 0.30 m wide × 1.30 m deep at 1.60 m centres over a 15 m wide, 8 m high gallery; the glass filling the 1.30 m gaps is treated as transparent · noon profile angles per season · schematic geometry",
+   "note": "Rome 41.9°N · ONE REPRESENTATIVE GALLERY CROSS-SECTION: the long straight run of the upper gallery, cut perpendicular to its roof fins, south at left. ORIENTATION VERIFIED from the OSM footprint (way 180707908, building=museum): the long straight gallery runs bear 73°, so the fins lie 17° off east–west and the section plane bears 163° — the projected noon profile angles (72.3° / 49.4° / 25.7°) sit within about a degree of the bare altitudes used here. MAXXI's galleries curve, so no single orientation governs the building — elsewhere the same comb meets the sun at other angles. Nine concrete fins 0.30 m wide × 1.30 m deep at 1.60 m centres over a 15 m wide, 8 m high gallery; the glass filling the 1.30 m gaps is treated as transparent · noon profile angles per season · schematic geometry",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -7443,23 +7457,25 @@ window.CATALOGUE = [
   "family": "additive",
   "culture": "filter",
   "style": "model",
-  "what": "The section inverts the expected order. The museum's light-fragile content — the history galleries — is pushed deep below grade, so that the chronology begins some 24 m down in a dark well, while the visible volume above ground is wrapped in a bronze-coloured cast-aluminium lattice, the Corona, standing proud of the actual glass curtain wall. The Corona's three tiers lean outward at 17°, the angle of the Washington Monument's capstone, and its pattern quotes the ironwork of enslaved and free Black craftsmen in the South. What matters sectionally is that a figure taken from a monument and a history turns out to be a workable climate geometry: a leaning perforated plate has an angular cutoff, and 17° puts that cutoff between the equinox and the winter sun on the Mall. Below it, the deep flat Porch canopy does the opposite job — it shades the plaza in summer and lets the whole winter afternoon in underneath.",
+  "what": "The section inverts the expected order. The museum's light-fragile content — the history galleries — is pushed deep below grade, so that the chronology begins some 24 m down in a dark well, while the visible volume above ground is wrapped in a bronze-coloured cast-aluminium lattice, the Corona, standing proud of the actual glass curtain wall. The Corona's three tiers lean outward at 17°, the angle of the Washington Monument's capstone, and its pattern quotes the ironwork of enslaved and free Black craftsmen in the South. What matters sectionally is that a figure taken from a monument and a history turns out to be a workable climate geometry — though not in the way a brise-soleil usually works. The Corona is a thin filigree, not a louvre: its porosity is in the plane of the plate, so light passes at any angle and what the screen does all day is *meter* the beam, cutting it to roughly a third and breaking it into dapple. The seasonal switch comes from the lean itself: 17° accumulated over the Corona's height carries the top edge four metres proud of the glass, and that self-made overhang shuts the concourse above a 62° profile angle — above the equinox noon, below the June noon. Below it, the deep flat Porch canopy does the opposite job — it shades the plaza in summer and lets the whole winter afternoon in underneath.",
   "numbers": [
    "The Corona comprises about 3,600 cast-aluminium panels weighing roughly 230 tons in total and covering some 250,000 sq ft (~23,000 m²) of facade, wrapping all four elevations",
    "Corona geometry matches the 17° angle of the Washington Monument's capstone; the panels act as a brise-soleil, cutting solar gain and glare while admitting filtered daylight",
-   "The south entrance Porch canopy spans about 53 m (175 ft); a depth of roughly 50 m is reported (unverified)",
+   "The panels are cast in four densities running from 65% to 95% solid — 35%, 25%, 15% and 10% open (Smithsonian's own collection records the Type A, C, E and F panels at 65, 75, 85 and 90% opacity) — varied across the elevations in response to views and solar orientation; each panel is about 4 ft × 5 ft and weighs roughly 200 lb, which for cast aluminium at ~70% solid implies a plate only about 26 mm thick",
+   "The footprint is a 60 m × 60 m square set square to the cardinal axes (OpenStreetMap way 398810868, long axis 89.0°), so the Porch faces due south; the mapped Porch roof outline is about 58 m × 12 m at 7 m above the plaza",
+   "The south entrance Porch canopy spans about 53 m (175 ft); a depth of roughly 50 m is reported (unverified — the mapped roof outline is nearer 12 m deep, which is what the instrument uses)",
    "Five storeys above grade; more than half the programme is below grade, the exhibition chronology beginning about 24 m (79 ft) down and the structure extending some 30 m underground",
    "1400 Constitution Ave NW, directly beside the Washington Monument; opened 24 September 2016",
-   "Individual storey heights, plan depth and the Corona's true panel geometry are not published (unverified)"
+   "Individual storey heights, plan depth, and the sizes of the individual openings within a Corona panel are not published (unverified); the panel densities, panel size and weight above are published, and the plate thickness is derived from them"
   ],
-  "studio": "Two lessons, and the second is the harder one. First: a secondary skin standing 1 m off the glass buys you a fully glazed facade in a position where you could not otherwise afford one — a CREDIT, and the cheapest way to make a deep Innsbruck floor plate daylit rather than merely transparent. Second: its performance is set by one number, the ratio of aperture to (plate depth + tier offset), and that number *is* the cutoff angle. Choose it deliberately, state it on the drawing, and check it against your own latitude's three noons; a screen tuned by eye will almost always be either permanently shut or decoratively useless. And if you borrow an angle from the city — a roof pitch, a street line, a neighbouring cornice — you still have to prove it works as physics.",
+  "studio": "Two lessons, and the second is the harder one. First: a secondary skin standing 1.25 m off the glass buys you a fully glazed facade in a position where you could not otherwise afford one — a CREDIT, and the cheapest way to make a deep Innsbruck floor plate daylit rather than merely transparent. Second, and this is where the Corona is usually mis-read: a thin perforated skin is a meter, not a valve. Its open fraction sets how much beam you get — here about a third — and it sets it at every sun angle, so the screen alone will never give you a season. If you want a seasonal cutoff you have to buy it with depth or with lean, and you should know which of the two is doing the work: at NMAAHC the plate contributes almost nothing and the 17° lean, accumulated over the Corona's 9.4 m of height, contributes everything. Choose the open fraction and the lean separately, state both on the drawing, and check the resulting cutoff against your own latitude's three noons. And if you borrow an angle from the city — a roof pitch, a street line, a neighbouring cornice — you still have to prove it works as physics.",
   "img": "images/nmaahc.jpg",
   "portrait": "images/nmaahc_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the south Porch, the Corona and the concourse behind cut open at summer-solstice noon, the sun 75° high due south over the Mall; furnishing and figures illustrative. The high sun is stopped dead by the 17° lattice — not one direct ray crosses the glass — so the concourse is lit only by the warm, dim bronze-filtered glow through the filigree, while outside the flat Porch canopy shades all but the outermost two metres of the plaza.",
+  "portrait_caption": "Synthetic photograph — the south Porch, the Corona and the concourse behind cut open at summer-solstice noon, the sun 75° high due south over the Mall; furnishing and figures illustrative. This is the one hour of the year the screen reads as opaque: a 75° sun is steeper than the 62° cutoff the Corona's own lean builds, so no direct ray crosses the glass and the concourse holds only the warm, dim bronze-filtered glow — while outside the flat Porch canopy shades all but the outermost two metres of the plaza, its filigree shadow laid over the paving in lace.",
   "instrument": "images/nmaahc_instrument.svg",
-  "instrument_caption": "Three noons at 38.89°N through the Porch and the Corona, the screen modelled as a 0.25 m deep plate with 0.55 m solid in every 1.00 m of height, each tier stepping 0.31 m further out at the Monument's 17°. The valve claim passes, and passes hard. At the 75° June noon and the 51° equinox noon alike, the interior computes at exactly 0.00 m of direct sun on both the upper concourse and the ground concourse floors: the lean plus the plate depth give an angular cutoff below the equinox, so the beam is excluded for more than half the year. At the 28° December noon the same geometry opens — 1.75 m of direct sun on the upper concourse floor and 1.86 m on the ground floor. The Porch runs the opposite way, as a flat 8 m canopy must: of its 13 m depth only 2.12 m of plaza is in sun at the June noon, 6.40 m at the equinox and all 13.00 m in December, when the low sun simply passes underneath. Total lit section area 220.1, 239.0 and 287.3 m². One angle, two devices, opposite seasons. Patches computed, not drawn.",
+  "instrument_caption": "Three noons at 38.89°N through the Porch and the Corona, the Corona modelled as it is built — a 0.03 m thin cast-aluminium filigree, not a louvre, leaning outward at the Monument's 17° and 35% open in its own plane (the most open of the four published panel densities, which run 65–95% solid). Read that way the screen turns out to be a meter, not a valve: measured against the same section with the screen deleted, it passes 31.2% of the beam at a 20° profile angle, 31.6% at 28°, 29.9% at 40° and 30.0% at 51° — a near-constant third at every angle it admits. What produces the season is the lean, not the perforation. Seventeen degrees accumulated over the Corona's 9.4 m carries its top edge 4.12 m proud of the glass, and that self-made overhang cuts the upper concourse off above a 62° profile angle. So at the 75° June noon the interior computes at exactly 0.00 m of direct sun on both concourse floors — the sun is also above the 73° at which it stops touching the leaning face at all, so the bronze itself is in shadow at noon. At the 51° equinox noon the screen is open: a 2.24 m band of the upper concourse floor, dappled down to 0.68 m of actual sun. At the 28° December noon the same dapple runs 10.33 m in, 3.35 m of it lit, with a further 1.98 m on the ground floor. Five times the reach, the same third of the light. The Porch runs the opposite way, as a flat 8 m canopy must: of its 13 m depth only 2.14 m of plaza is in sun at the June noon, 6.47 m at the equinox and all 13.00 m in December, when the low sun simply passes underneath. Total lit section area 220.1, 246.1 and 298.9 m². Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Washington DC 38.89°N · N–S section through the south Porch and the Corona, south at left, the concourse interior at right · the Corona is drawn as a perforated plate leaning outward at the Washington Monument's 17°, standing 1.0 m off the glass at its base: 0.25 m deep blades 0.55 m tall in every 1.0 m of height, each stepping 0.31 m further out, the top tier meeting the roof edge · the Porch canopy is a flat slab 8.0 m above the plaza projecting 13 m south · storey heights, plan depth and the Corona's true panel geometry are not published — the geometry is schematic (unverified) · noon profile angles per season",
+   "note": "Washington DC 38.89°N · N–S section through the south Porch and the Corona, south at left, the concourse interior at right · the Corona is drawn as it is built: a THIN cast-aluminium filigree plate, not a louvre — 0.03 m thick (derived from the published 4 ft × 5 ft, ~200 lb cast panels at ~70% solid), leaning outward at the Washington Monument's 17° and standing 1.25 m off the glass at its base · its in-plane porosity is modelled as 0.175 m slots in every 0.50 m of plane, i.e. 35% open — the most open of the four published panel densities, which run 65–95% solid · because the porosity is in-plane and the plate is thin, sun at any admitted angle passes the open fraction: the screen METERS the beam (measured transmission 30–32% of an unscreened facade at every angle tested from 20° to 51°) rather than switching it off · the seasonal cutoff is not the plate but the LEAN accumulated over height: 17° over the Corona's 9.4 m carries the top edge 4.12 m proud of the glass, and that overhang shuts the upper concourse above a 62° profile angle — above the equinox noon (51°), below the June noon (75°), which also passes outside the leaning face altogether (any profile above 90° − 17° = 73° never touches it) · the Porch canopy is a flat slab 8.0 m above the plaza projecting 13 m south · storey heights, plan depth and the filigree's true opening sizes are not published — the geometry is schematic (unverified) · noon profile angles per season",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -7471,13 +7487,13 @@ window.CATALOGUE = [
      "label": "equinox noon",
      "deg": 51,
      "color": "#E3993E",
-     "m2": 239.0
+     "m2": 246.1
     },
     {
      "label": "Dec 21 noon",
      "deg": 28,
      "color": "#B85331",
-     "m2": 287.3
+     "m2": 298.9
     }
    ]
   }
@@ -7644,17 +7660,17 @@ window.CATALOGUE = [
    "Approximately 30,000 m² of building area",
    "Facade walls rise to roughly 24 m, clad in wapan (瓦爿墙) using reclaimed brick, tile and stone of mixed sizes in thin lime mortar",
    "Over one million salvaged bricks and tiles, laid so that no two square metres of coursing repeat",
-   "A single sloped, canyon-like mass with a few narrow slots cut through the thick walls instead of a window grid (exact opening dimensions unverified)",
+   "A single sloped, canyon-like mass with a few narrow slots cut through the thick walls instead of a window grid (exact opening dimensions unverified); the footprint sits square on the cardinal grid (wall runs at 0.4° and 90.4° in OpenStreetMap), so its principal faces look due north, south, east and west",
    "Opened 2008; Wang Shu received the Pritzker Prize in 2012, with this among the cited works"
   ],
-  "studio": "A CREDIT: the thickness you build for mass, thermal inertia and reuse is also the shading device, at no extra cost and with no bolt-on. The transferable move for Innsbruck is to size the reveal, not the glass — the depth-to-height ratio of an opening sets a hard cut-off angle, and a 1.5 m reveal on a 2 m slot admits only sun below about 48°. In an alpine valley that is a serious decision either way; make it deliberately, and let the salvaged-material wall carry the rest of the argument.",
+  "studio": "A CREDIT: the thickness you build for mass, thermal inertia and reuse is also the shading device, at no extra cost and with no bolt-on. The transferable move for Innsbruck is to size the reveal, not the glass — the depth-to-height ratio of an opening sets a hard cut-off angle, and a 1.5 m reveal on a 2 m slot admits only sun below about 53° — deepen the reveal to 1.9 m and the same slot shuts at 46°. In an alpine valley that is a serious decision either way; make it deliberately, and let the salvaged-material wall carry the rest of the argument.",
   "img": "images/ningbo-museum.jpg",
   "portrait": "images/ningbo-museum_portrait.jpg",
   "portrait_caption": "Synthetic photograph — the wapan wall and the lower gallery cut open on a late afternoon in autumn, the low raking sun coming from the left; furnishing and figures illustrative. Outside, a million salvaged bricks and tiles throw their irregular coursing into deep relief and glow warm; inside, the single slot cut through the near-metre thickness holds a hard shadow at its reveal and lets one long, thin beam onto the gallery floor while everything else stays dim.",
   "instrument": "images/ningbo-museum_instrument.svg",
-  "instrument_caption": "Computed at 29.8°N with the wall 0.90 m thick at the base and battered outward 8° (reveals of 1.46 m at the lower slot, 1.94 m at the upper), the two 2.0 m slots admit nothing at the 84° June noon and nothing at the 60° equinox noon — 0.00 m of lit floor on both gallery levels. Only the 37° December noon threads them, laying 1.19 m of sun on the lower gallery floor (x 2.63–3.85) and 0.43 m on the upper (x 1.96–2.42). At this latitude the reveal, not the glazing, is the seasonal valve, and it is set to winter. Patches computed, not drawn.",
+  "instrument_caption": "Computed at 29.8°N with the wall 0.90 m thick at the base and battered outward 8° (reveals of 1.46 m at the lower slot, 1.94 m at the upper), the two 2.0 m slots admit nothing at the 84° June noon and nothing at the 60° equinox noon — 0.00 m of lit floor on both gallery levels. Only the 37° December noon threads them, laying 1.19 m of sun on the lower gallery floor (x 2.65–3.84) and 0.43 m on the upper (x 1.99–2.42). At this latitude the reveal, not the glazing, is the seasonal valve, and it is set to winter. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Ningbo 29.8°N · section through the wapan facade and two gallery levels, sun side at left · wall 0.90 m thick at the base and battered outward 8°, so the reveal deepens with height (1.46 m at the lower slot, 1.94 m at the upper); two 2.0 m slot openings at z 2.0–4.0 and z 7.4–9.4 · noon profile angles per season · schematic geometry; exact opening sizes and cardinal orientation of the slots unverified",
+   "note": "Ningbo 29.8°N · section through the wapan facade and two gallery levels, sun (south) side at left · the museum's OSM footprint sits square on the cardinal grid (wall runs at 0.4° and 90.4°), so a section perpendicular to a south-facing wall takes the noon altitude as its profile angle without correction; which particular slots face south is not documented (unverified) · wall 0.90 m thick at the base and battered outward 8°, so the reveal deepens with height (1.46 m at the lower slot, 1.94 m at the upper); two 2.0 m slot openings at z 2.0–4.0 and z 7.4–9.4 · noon profile angles per season · schematic geometry; exact opening sizes unverified",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -7787,18 +7803,18 @@ window.CATALOGUE = [
    "Height 89 m over 16 storeys: a 12-storey tower on a 5-storey podium; opened January 2013; 367 guest rooms",
    "15,000 m² of sky gardens, reflecting pools, waterfalls, planter terraces and green walls — more than double the site area",
    "Sky gardens sit on cantilevered landscaped shelves recurring roughly every 4 floors up the tower",
-   "Plan is an open-sided E-configuration: rooms face north toward the park and the internal sky gardens, cores and external corridors on the south",
+   "Plan is an open-sided E-configuration: rooms face north toward the park and the internal sky gardens, cores and external corridors on the south — more exactly, the guest-room bar's OpenStreetMap footprint (way 172271707, 158.9 m × 33.5 m) bears 118.6°, so the room facade looks NNE at 28.6° and the corridor spine SSW at 208.6°",
    "CTBUH Urban Habitat Award, 2015",
    "Plan depths, floor-to-floor and individual terrace dimensions are not published (unverified)"
   ],
   "studio": "The transferable move is not the planting, it is the *interval*. One deep shelf every fourth floor buys a shaded, single-loaded room band without adding a single louvre, and the shelf itself becomes an outdoor room that the building can count as area. On the Innsbruck block the arithmetic inverts — at 47.3°N a horizontal shelf cuts the high June sun you may want in a courtyard and does nothing against the low December sun you certainly want — so transfer the section, not the depth: keep the every-fourth-floor rhythm and the single-loaded plan, and let the shelf be shallow on the south and deep only where you are shading glass you cannot orient away. What travels intact is the CREDIT: the terrace is habitable, so the shading device pays rent.",
   "img": "images/parkroyal-pickering.jpg",
   "portrait": "images/parkroyal-pickering_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the guest-room bar and two sky gardens cut open at solar noon near the September equinox, the sun 89° and all but vertically overhead; furnishing and figures illustrative. The vertical light lands flat on the planted shelves and the reflecting pool while every room beneath a garden falls into an even, sunless green shade — no beam crosses a windowsill anywhere in the stack.",
+  "portrait_caption": "Synthetic photograph — the guest-room bar and two sky gardens cut open at solar noon near the September equinox, the sun 89° and all but vertically overhead, a degree or two south of the zenith and so entering from the corridor side; furnishing and figures illustrative. The vertical light lands flat on the planted shelves and the reflecting pool while every room beneath a garden falls into an even, sunless green shade — no beam crosses a windowsill anywhere in the stack.",
   "instrument": "images/parkroyal-pickering_instrument.svg",
-  "instrument_caption": "Three noons at 1.28°N, which at this latitude means three different *directions*: 89° all but overhead at the equinox, 68° standing in the north in June, 65° in the south in December. The claim holds without qualification. Every guest-room level under a sky garden computes at exactly 0.00 m² of direct sun at all three noons — the 4.5 m cantilever puts the entire three-storey stack beneath it, from 13.6 m down to 2.5 m at the facade line, inside the shelf's own shadow. What is lit is the shelf: 9.31 m², 11.00 m² and 6.25 m² on the garden top across the three hours, and 1.22 m² of the podium-level floor in June only, where the sun slips under the cantilever tip. Total lit section area 78.4, 99.1 and 50.4 m². The caveat the section cannot test: this is a noon result, and in June the Singapore sun rises and sets north of the wall, arriving at profile angles low enough to pass under any horizontal shelf. Patches computed, not drawn.",
+  "instrument_caption": "Three noons at 1.29°N, which at this latitude means three different *directions* — and, because the guest-room bar runs 118.6° rather than east–west, three profile angles two to three degrees steeper than the bare altitudes: 89° all but overhead at the equinox, entering from the corridor side; 67.9° standing in the north in June, projecting to 70° on the turned section; 65.3° in the south in December, projecting to 68°. The claim holds without qualification, and the correction makes it safer rather than weaker. The three guest-room storeys under a sky garden compute at exactly 0.00 m² of direct sun at all three noons — the 4.5 m cantilever puts the whole stack, from 13.6 m down to the podium roof, inside the shelf's own shadow. What is lit is the shelf itself: 2.59, 3.68 and 0.39 m² of the garden deck and its planting across the three hours. The only interior sun anywhere in the section is a June leak: 0.28 m² in the podium storey, a 0.45 m strip of floor where the steep northern sun slips under the cantilever tip, plus 0.41 m² in the one storey that sits *above* a garden rather than below it. Total lit section area 78.4, 95.4 and 51.6 m². The caveat the section cannot test: this is a noon result, and in June the Singapore sun rises and sets north of the wall, arriving at profile angles low enough to pass under any horizontal shelf. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Singapore 1.28°N · N–S section through the guest-room bar, north (park side) at left, the service/corridor spine at right · a cantilevered sky-garden shelf every fourth floor, projecting 4.5 m past the room facade and carrying 1.8 m of planting; floor-to-floor 3.4 m, room depth 8 m — plan depths and terrace dimensions are not published, the geometry is schematic (unverified) · noon profile angles: at 1.28°N the noon sun crosses the zenith twice a year, standing 68° in the NORTH at the June solstice (entering from the left), 89° all but overhead at the equinoxes and 65° in the SOUTH in December (both entering from the right) · noon only: near sunrise and sunset in June the sun swings north of the wall and enters at low profile angles this section does not test",
+   "note": "Singapore 1.29°N · section through the guest-room bar taken PERPENDICULAR TO THE BAR, park side at left, the service/corridor spine at right · the bar does not run east–west: its OpenStreetMap footprint (way 172271707, 158.9 m × 33.5 m) bears 118.6°, so the guest-room facade looks NNE at 28.6° and the corridor spine SSW at 208.6°, and the section plane is turned 28.6° off north with it · a cantilevered sky-garden shelf every fourth floor, projecting 4.5 m past the room facade and carrying 1.8 m of planting; floor-to-floor 3.4 m, room depth 8 m — plan depths and terrace dimensions are not published, the geometry is schematic (unverified) · profile angles are the solar-noon sun projected onto that turned plane, profile = atan(tan(alt)/cos(az − plane)), which is why every one of them is 2–3° steeper than the bare altitude: at 1.29°N the noon sun crosses the zenith twice a year, standing 67.9° in the NORTH at the June solstice for a 70° profile entering from the left, 88.6–89.0° all but overhead at the equinoxes and 65.3° in the SOUTH in December for a 68° profile, both entering from the right · noon only: near sunrise and sunset in June the sun swings north of the wall and enters at low profile angles this section does not test",
    "hours": [
     {
      "label": "equinox noon",
@@ -7808,15 +7824,15 @@ window.CATALOGUE = [
     },
     {
      "label": "Jun 21 noon",
-     "deg": 68,
+     "deg": 70,
      "color": "#E3993E",
-     "m2": 99.1
+     "m2": 95.4
     },
     {
      "label": "Dec 21 noon",
-     "deg": 65,
+     "deg": 68,
      "color": "#B85331",
-     "m2": 50.4
+     "m2": 51.6
     }
    ]
   }
@@ -8071,41 +8087,42 @@ window.CATALOGUE = [
   "family": "additive",
   "culture": "harvest",
   "style": "model",
-  "what": "Ryle Yard is the Handbook's dual-aspect exemplar because it makes dual aspect a plan discipline rather than a corner-unit accident: every one of the 73 flats runs front to back, with the living/dining/kitchen occupying the full depth of the plan and the bedroom, bathroom and study taken off it. Sprinklers let the lobbies and corridors go, which is what makes the through-plan affordable at 162 dwellings per hectare; the walk-up terrace is grouped in pairs around collegiate stairs and the taller blocks are served from open galleries rather than internal corridors. Living rooms address the street, bedrooms the courtyard, and there are deliberately no private balconies, so the shared landscaped court is the outdoor room. The daylight consequence is that a single room is exposed to two opposite skies — which, at 52°N, means the sun arrives at two quite different times and in two quite different shapes.",
+  "what": "Ryle Yard is the Handbook's dual-aspect exemplar because it makes dual aspect a plan discipline rather than a corner-unit accident: every one of the 73 flats runs front to back, with the living/dining/kitchen occupying the full depth of the plan and the bedroom, bathroom and study taken off it. Sprinklers let the lobbies and corridors go, which is what makes the through-plan affordable at 162 dwellings per hectare; the walk-up terrace is grouped in pairs around collegiate stairs and the taller blocks are served from open galleries rather than internal corridors. Living rooms address the street, bedrooms the courtyard, and there are deliberately no private balconies, so the shared landscaped court is the outdoor room. The daylight consequence is that a single room is exposed to two opposite skies — and here those skies are east and west, not north and south, so the sun arrives at the two ends of the room at the two ends of the day.",
   "numbers": [
    "Keyworker and graduate housing for the University of Cambridge at Eddington: 0.45 ha, 73 dwellings, 162 dph (Housing Design Handbook p.58)",
    "Mix of 20 × 1-bed and 53 × 2-bed, 100% affordable; brief required Code for Sustainable Homes Level 5 (pp.56, 58)",
    "Three connected blocks: a three-storey walk-up terrace fronting Ridgeway, grouped in pairs around shared collegiate stairs, bookended by five-storey lift-served blocks reached from open walkways serving up to six flats per floor (p.56)",
    "All apartments dual-aspect, living/dining/kitchen running the full depth of the plan, sprinklers permitting the removal of lobbies and corridors; no private balconies, deliberately (p.56)",
    "Ground- and first-floor windows framed by precast concrete ribs and stringcourses that are also structural (p.56)",
-   "Storey height, plan depth and courtyard width are not published (unverified); the instrument uses 3.0 m storeys, a 12.5 m plan depth and a 35 m court estimated from the 0.45 ha site"
+   "Measured from the OpenStreetMap footprint of the walk-up terrace (way 501347122, “Block 8B Ridgeway”, three levels): the block runs on a bearing of 154.4° and is 11.1 m deep, so its two faces look WSW (244°, to Ridgeway) and ENE (64°, to the court) — an east–west dual aspect, not a north–south one",
+   "Storey height and courtyard width are not published (unverified); the instrument uses 3.0 m storeys and a 30 m court to the block opposite"
   ],
-  "studio": "Take this as the test to run on every Hötting plan before the massing is fixed. Draw the section through one dwelling at midwinter noon and at the midsummer evening hour, and ask whether both apertures of a through-flat ever carry a beam — then draw the same section with a corridor in it and watch what the second dwelling loses. The result here is not the slogan: a north-facing court window at 52°N does get sun, in the midsummer weeks when the sun swings behind the building, but only above the height at which the opposite wing stops shading it. That height is a court-width decision, and it is worth making explicitly rather than discovering it in the ground-floor flats.",
+  "studio": "Take this as the test to run on every Hötting plan before the massing is fixed. Draw the section through one dwelling at the hours when each of its two faces is actually facing the sun — which means finding the real bearings first, because the answer changes completely between a north–south through-flat and an east–west one — then draw the same section with a corridor in it and watch what the second dwelling loses. The result here is not the slogan. An east–west through-flat is not lit twice as well as a single-aspect one; it is lit twice, at two ends of the day, and at midsummer noon it is barely lit at all, because the sun is then 77° to the section and every beam dies on the stringcourse. That is a good trade for a living room and a poor one for a room somebody works in all afternoon.",
   "img": "images/ryle-yard.jpg",
   "portrait": "images/ryle-yard_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — one full-depth living/dining/kitchen of a Ryle Yard walk-up flat, its precast-framed street window at the left and its courtyard window at the right, cut open on a June evening around 19:00 with the sun low in the north-west; furnishing and figures illustrative. The evening beam comes in over the five-storey wing and lands as a bright band across the middle of the long room, leaving both ends of it — the street reveal and the floor under the court window — in shadow.",
+  "portrait_caption": "Synthetic photograph — one full-depth living/dining/kitchen of a Ryle Yard walk-up flat, its precast-framed street window at the left and its courtyard window at the right, cut open on a June evening around 19:00 with the sun 10° up in the west-north-west, square on the Ridgeway front; furnishing and figures illustrative. The evening beam enters through the street window and lays one long band right across the room to the courtyard wall, while the court outside has already gone into shade.",
   "instrument": "images/ryle-yard_instrument.svg",
-  "instrument_caption": "Both faces of the through-flat carry sun, and on the ground floor they carry it to different parts of the same room. At December noon (14°) the street window is lit over 1.97 of its 2.1 m and the beam reaches 11.78 m into the 11.9 m plan, laying 7.87 m of floor (x 3.83–11.78; the near band is the 0.9 m sill's own shadow); at the midsummer evening hour — sun 10° in the north-west, 21° projected into this section — the court window is lit over 0.94 of its 2.1 m and drops a separate 2.44 m band at x 4.68–7.17. June noon contributes almost nothing: 0.61 m, stopped at 1.41 m by the precast stringcourse. The counterfactual is the point: insert a double-loaded corridor at 5.5–7.8 m and the north dwelling's floor takes 0.00 m of direct sun at all three hours — the evening beam it would have shared is intercepted on the corridor wall 0.26–1.20 m above the floor. On the first floor, though, the claim has to be softened: there the same twin's north room does get 2.08 m of floor at the evening hour, because the five-storey wing 35 m away only shades the court facade below 2.07 m. Patches computed, not drawn.",
+  "instrument_caption": "Both faces of the through-flat carry sun, and — because the block runs at 154° and its two faces look WSW and ENE — they carry it at opposite ends of the same midsummer day rather than in opposite seasons. At the June noon the sun stands 61° up in the south but 77° to this section: the street window is lit over 1.00 m of its 2.10 m and the ground floor takes 0.00 m of direct sun, every beam killed on the precast stringcourse. At 08:00 (42° projected, from the court side) the court window is lit over its full 2.10 m and drops a 2.03 m band on the floor at x 7.67–9.70. At 19:00 (15° projected, from the street) the street window is lit over 2.03 m and the beam runs 7.05 m across the plan, from x 3.64 out to 10.69 — within 30 cm of the court wall. The counterfactual is the point: insert a double-loaded corridor at 4.8–7.2 m and the two halves each lose the other's hour — the street-side room's morning goes from 2.03 m to 0.00 and the court-side room's evening from 7.05 m to 0.00, leaving the street room 1.15 m of evening floor and the court room 2.03 m of morning. Dual aspect here is not a bonus on top of one good facade; it is the difference between a room lit twice a day and a room lit once. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Cambridge 52.2°N · N–S section through one three-storey walk-up flat: street face south (left, with the published precast stringcourses), courtyard face north (right), across the shared court to the five-storey wing · three hours chosen to test the dual-aspect claim rather than one day or one season — midsummer noon on the street face (61° from the south), the midsummer evening hour when the sun swings north of west (sun 10° in the NW, 21° projected into this section, from the north), and midwinter noon (14° from the south) · published: 73 dwellings on 0.45 ha, 162 dph, 100% dual-aspect, full-depth living/dining/kitchen with no lobbies, precast ribs and stringcourses · storey height 3.0 m, plan depth 12.5 m and the 35 m court (estimated from the 0.45 ha site) are unverified; no opposing street frontage is modelled",
+   "note": "Cambridge 52.2°N · section perpendicular to the three-storey walk-up terrace. The OSM footprint of that block (way 501347122, tagged “Block 8B Ridgeway”, three levels) runs on a bearing of 154.4° and is 11.1 m deep, so the flat's two faces look WSW (244°, to Ridgeway) and ENE (64°, to the shared court) — not south and north · street face at LEFT with the published precast stringcourses, court face at RIGHT, across a 30 m court to the four-storey block opposite · three hours of one midsummer day, chosen to test the dual-aspect claim: the June noon (sun 61° in the south, 77° projected into this section, arriving over the street side), the morning hour when the sun is square on the court face (08:00 solar, sun 37° in the east, 42° projected, from the court side) and the evening hour on the street face (19:00 solar, sun 10° in the WNW, 15° projected) · published: 73 dwellings on 0.45 ha, 162 dph, 100% dual-aspect, full-depth living/dining/kitchen with no lobbies, precast ribs and stringcourses · storey height 3.0 m and the 30 m court are estimated (unverified)",
    "hours": [
     {
      "label": "Jun 21 noon",
-     "deg": 61,
+     "deg": 77,
      "color": "#EFCB8A",
-     "m2": 864.4
+     "m2": 818.3
+    },
+    {
+     "label": "Jun 21 ~08:00",
+     "deg": 42,
+     "color": "#E3993E",
+     "m2": 728.9
     },
     {
      "label": "Jun 21 ~19:00",
-     "deg": 21,
-     "color": "#E3993E",
-     "m2": 579.1
-    },
-    {
-     "label": "Dec 21 noon",
-     "deg": 14,
+     "deg": 15,
      "color": "#B85331",
-     "m2": 747.0
+     "m2": 696.7
     }
    ]
   }
@@ -8132,11 +8149,11 @@ window.CATALOGUE = [
   "studio": "The transferable move is the honesty, not the polycarbonate. Decide which rooms are allowed to be second-hand — here, the kitchen — and then buy them a real borrowing device: a door wide enough and a served room deep in light. On an Innsbruck block that means the buffer goes on the face with the worst raw condition (low western sun, or the noise side), and the borrowed room goes in the middle where the cores already are. Compute the borrowing before you commit: it only exists at hours when the beam is flat enough to cross the plan.",
   "img": "images/san-riemo.jpg",
   "portrait": "images/san-riemo_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — one room stack cut west to east at 17:00 on an equinox afternoon, sun 10° above the western horizon; furnishing and figures illustrative. Light passes the polycarbonate skin, crosses the 1.5 m winter garden, runs almost flat over the living room's timber floor and continues through an open double door into the windowless central kitchen, where the day's only direct light reaches the counter.",
+  "portrait_caption": "Synthetic photograph — one room stack cut west to east at 17:00 solar time (17:21 CET) on an equinox afternoon, the sun 9.9° up at azimuth 259° for a 10° profile in this section; furnishing and figures illustrative. Light passes the polycarbonate skin, crosses the 1.5 m winter garden, runs almost flat over the living room's timber floor and continues through an open double door into the windowless central kitchen, where the day's only direct light reaches the counter.",
   "instrument": "images/san-riemo_instrument.svg",
-  "instrument_caption": "Three hours of one equinox afternoon (Munich 48.1°N, west at left), and the buffer behaves exactly as a buffer should. At 13:00 (68° in section) the beam stops **0.93 m** in — entirely inside the 1.5 m winter garden, which holds 0.83 m² while every room behind it takes 0.00 m². At 15:00 (34°) it reaches 3.41 m: 2.34 m² in the winter garden, 1.23 m² in the living room, still 0.00 m² in the kitchen. Only at 17:00 (10°) does the beam run **13.04 m** across the plan and lend the windowless central kitchen **3.56 m²**, with 7.50 m² in the living room it passed through. The borrowed-light kitchen is real, and it is an hour long. Patches computed, not drawn.",
+  "instrument_caption": "Three hours of one equinox afternoon (Munich 48.1°N, west at left), the hours given in solar time — Munich's solar noon on 20 March falls at 12:21 CET, so read them as 13:21, 15:21 and 17:21 by the clock — and the buffer behaves exactly as a buffer should. At 13:00 (68° in section) the beam stops **0.93 m** in — entirely inside the 1.5 m winter garden, which holds 0.83 m² while every room behind it takes 0.00 m². At 15:00 (34°) it reaches 3.41 m: 2.34 m² in the winter garden, 1.23 m² in the living room, still 0.00 m² in the kitchen. Only at 17:00 (10°) does the beam run **13.04 m** across the plan and lend the windowless central kitchen **3.56 m²**, with 7.50 m² in the living room it passed through. The borrowed-light kitchen is real, and it is an hour long. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Munich 48.1°N · W–E section through one full-width room stack, west (street) at left · 1.5 m winter garden behind the polycarbonate skin (drawn as its base and head rails only — the panels transmit the beam), floor-to-ceiling openings in the thermal wall (section cut through an opening), west living room, central kitchen zone with double doors (head 2.1 m) both sides, east room, courtyard facade with a horizontal window strip (sill 0.9 m, head 2.4 m) · daily story: three hours of one equinox afternoon, profile angles projected onto the W–E section · schematic geometry, building depth unverified",
+   "note": "Munich 48.1°N · W–E section through one full-width room stack, west (street) at left · 1.5 m winter garden behind the polycarbonate skin (drawn as its base and head rails only — the panels transmit the beam), floor-to-ceiling openings in the thermal wall (section cut through an opening), west living room, central kitchen zone with double doors (head 2.1 m) both sides, east room, courtyard facade with a horizontal window strip (sill 0.9 m, head 2.4 m) · daily story: three hours of one equinox afternoon in SOLAR time (Munich solar noon on 20 March falls at 12:21 CET, so solar 13:00/15:00/17:00 are 13:21/15:21/17:21 by the clock), profile angles projected onto the W–E section as profile = atan(tan(alt)/|sin(az)|): sun 40.1° up at azimuth 200° gives 68°, 28.1° up at 233° gives 34°, 9.9° up at 259° gives 10° · schematic geometry, building depth unverified",
    "hours": [
     {
      "label": "equinox ~13:00",
@@ -8176,13 +8193,13 @@ window.CATALOGUE = [
    "The timber structure is wrapped in a double layer of glass, so the panels stay visible through the outer skin (ArchDaily 967019)",
    "≈28,000 m² gross: 17,000 m² cultural centre (theatre, museum, art gallery, library) plus 11,000 m² hotel above, on a 30,000 m² site (Dezeen)",
    "Ground level is a flexible glazed foyer — a \"public living room\" that can merge with the institutions inside (ArchDaily)",
-   "Latitude 64.75°N: noon sun 49° (Jun) / 25° (equinox) / 2° (Dec) — computed; the sun clears the horizon for roughly three hours at midwinter",
+   "Latitude 64.75°N: noon sun 49° (Jun) / 25° (equinox) / 2° (Dec) — computed; at the December solstice the sun rises about 10:03 and sets about 13:05 local time, three hours of daylight in all",
    "Cavity depth, foyer height and plate depth are not published (unverified); the instrument uses a 1.2 m cavity, a 12 m foyer, a 30 m plate and a 4 m oversail"
   ],
   "studio": "The lesson is that a buffer and a deep plan are the same argument made twice. Innsbruck's December noon sun is 19°, not 2°, so a 3 m tall opening throws its beam 8.6 m into the room and no further — if you want the winter sun to reach the back of a Hötting flat you must either raise the head or accept that the back wall is a daylight, not a sunlight, condition. Sara answers the harder version of that question by making the buffer itself the room worth being in: an unheated glazed layer is cheap floor area that is *always* on the sunny side of the wall, which is why it stays 90–99% in direct beam here while the heated rooms behind it take what depth allows.",
   "img": "images/sara-kulturhus.jpg",
   "portrait": "images/sara-kulturhus_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the glazed ground-floor foyer of Sara Kulturhus and the base of the timber tower cut open on a December afternoon around 14:00, near sunset at this latitude, the sun very low and orange in the south-south-west; furnishing and figures illustrative. The beam runs horizontally the whole depth of the public living room and ignites the CLT and glulam seen through the double glass, while the Arctic street outside is already blue with dusk.",
+  "portrait_caption": "Synthetic photograph — the glazed ground-floor foyer of Sara Kulturhus and the base of the timber tower cut open on a December afternoon around 12:30, barely half an hour before the 13:05 sunset at this latitude, the sun a single degree above the horizon and orange in the south-south-west; furnishing and figures illustrative. The beam runs horizontally the whole depth of the public living room and ignites the CLT and glulam seen through the double glass, while the Arctic street outside is already blue with dusk.",
   "instrument": "images/sara-kulturhus_instrument.svg",
   "instrument_caption": "The foyer's depth is the seasonal valve. Direct noon sun crosses 6.42 m of the 30 m public living room in June (49°), 21.71 m at the equinox (25°) and the entire 30.00 m in December (2°) — beam area 23.8, 110.1 and 340.1 m², a fourteen-fold inversion of the year against the Mediterranean expectation. The double-skin cavity behaves the opposite way, as a near-constant collector: 89.8% of its 61.2 m² is in direct beam at June noon, 95.2% at the equinox and 98.5% in December, because at 64.75°N a south-facing buffer never falls into its own shadow at noon and only its access decks take anything away. Patches computed, not drawn.",
   "instrument_meta": {
@@ -8228,16 +8245,17 @@ window.CATALOGUE = [
    "~2,000 m² of shared facilities organised around the courtyards — kindergarten, event hall, seminar room, public bathhouse, restaurant, roof garden, library — opening onto the courts rather than the street (housingcoop.eu; de.wikipedia)",
    "Sister project Miss Sargfabrik (2000, same architects): 39 units on an 850 m² footprint, 8 storeys, ~2,920 m² floor area (bkk-3.com)",
    "Opened autumn 1996; Adolf Loos Prize 1996 per secondary project pages (unverified against a primary award record)",
-   "Courtyard plan dimensions, storey heights and exact facade bearings are not published in the sources checked (unverified)"
+   "The OpenStreetMap footprint (way 210286574) gives a 101 m × 85 m block whose principal wings run on a bearing of ≈83° — east–west, so a north–south section does cut across the courts — and records two-storey parts within the block",
+   "Courtyard plan dimensions, storey heights and the individual facade bearings are not published in the sources checked (unverified)"
   ],
   "studio": "This is the case for spending your storeys unevenly. Innsbruck is one degree further south than Vienna, so the December noon sun is 19° instead of 18° — near enough that the arithmetic here is your arithmetic. Before you set a uniform height for the housing bar east of the pool, work out which piece of your own block is standing in the December sun of which other piece, and buy the difference: a single-storey communal volume on the south edge of a court is worth roughly three metres of winter light to the rooms on the north edge of it, and the pool hall with a sauna world on its roof is exactly the kind of low, deep, publicly used volume that can absorb being short.",
   "img": "images/sargfabrik.jpg",
   "portrait": "images/sargfabrik_portrait.jpg",
   "portrait_caption": "Synthetic photograph — a Sargfabrik courtyard and one double-height living room cut open at about 14:00 on a clear day near the December solstice, the low Viennese sun 18° above the southern horizon; furnishing and figures illustrative. The beam slides over the single-storey bathhouse wing opposite and fills the 4.6 m room to its back wall and its full ceiling height, while the courtyard paving below and the low service block beside it stay in blue shadow all afternoon.",
   "instrument": "images/sargfabrik_instrument.svg",
-  "instrument_caption": "The plate reads as a straight seasonal inversion: the double-height living room takes the 18° December noon sun across the whole 4.30 m of its open depth, against 4.20 m at the equinox and only 1.24 m in June — the room is fullest of sun in the month it is emptiest of it outdoors. The courtyard ground runs the other way, 10.42 m of 12.00 lit in June down to 1.57 m in December. Recomputing the same section with the south wing raised from 3.4 m to a four-storey 12.0 m kills it outright: the December figure drops from 4.30 m to 0.00 and the equinox from 4.20 to 2.88. The 4.6 m ceiling is not the instrument; the low building opposite is. Patches computed, not drawn.",
+  "instrument_caption": "The plate reads as a straight seasonal inversion: the double-height living room takes the 18° December noon sun across the whole 4.30 m of its open depth, against 4.20 m at the equinox and only 1.24 m in June — the room is fullest of sun in the month it is emptiest of it outdoors. The courtyard ground runs the other way, 9.51 m of its 11.09 lit in June, 7.32 m at the equinox and 0.64 m in December. Recomputing the same section with the south wing raised from 3.4 m to a four-storey 12.0 m kills it outright: the December figure drops from 4.30 m to 0.00 and the equinox from 4.20 to 2.88. The 4.6 m ceiling is not the instrument; the low building opposite is. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Vienna 48.19°N · section across one internal courtyard, south at left, north at right · low communal wing (bathhouse/kindergarten) 3.4 m high on the south side, courtyard 12.0 m, residential wing opposite with a 4.6 m double-height courtyard-facing living room, a 2.26 m service mezzanine at the back of it, and 2.9 m storeys above behind 0.9 m balconies · noon profile angles per season · courtyard width, storey heights and facade bearings are unpublished; 4.60 m and 2.26 m are the published ceiling heights, the rest is schematic (unverified)",
+   "note": "Vienna 48.19°N · section across one internal courtyard, south at left, north at right · low communal wing (bathhouse/kindergarten) 3.4 m high on the south side, courtyard 11.1 m clear to the balcony line, residential wing opposite with a 4.6 m double-height courtyard-facing living room, a 2.26 m service mezzanine at the back of it, and 2.9 m storeys above behind 0.9 m balconies · noon profile angles per season · the OSM footprint (way 210286574) gives a 101 m × 85 m block whose principal wings run on a bearing of ≈83°, i.e. east–west, so a N–S cut does cross the courts, and records two-storey parts inside the block; courtyard width, storey heights and the individual facade bearings are unpublished; 4.60 m and 2.26 m are the published ceiling heights, the rest is schematic (unverified)",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -8278,7 +8296,8 @@ window.CATALOGUE = [
    "The volumes are shaped as a cluster of \"mountains\" with valley-shaped gaps between them where pedestrians and shop displays spill out (ArchDaily)",
    "Long lengthwise windows run across floors and penetrate between volumes, connecting the separate mountains visually and physically (ArchDaily)",
    "Latitude 35.65°N: noon sun 78° (Jun) / 54° (equinox) / 31° (Dec) — computed",
-   "Volume count, heights and materials are not confirmed in the available sources (unverified); the instrument schematises three volumes of 8–13.5 m with valleys of 3 m and 6 m"
+   "Volume count, heights and materials are not confirmed in the available sources (unverified); the instrument schematises three volumes of 8–13.5 m with valleys of 3 m and 6 m",
+   "No dominant orientation is reported for the cluster and the valleys run in several directions, so the north–south cut and its noon angles are a choice rather than a survey (unverified); the width-versus-height finding below is what survives that choice, the absolute figures are not"
   ],
   "studio": "Fragmentation is usually sold as a way of getting light to the ground, and the computation says that is the one thing it does least well. Split a Hötting block into separate volumes and the gaps will hand you dual-aspect *facade* — real, measurable, worth having — but at 47.26°N a 3 m slot between four-storey pieces has its floor in shadow from the equinox onwards, exactly as Sarugaku's does. So price the move on the surface it actually buys: how many more metres of window get sun, and for how long, rather than how much of the passage does. And if the ground matters, widen the gap before you raise the pieces — here the width is worth more than the height.",
   "img": "images/sarugaku.jpg",
@@ -8287,7 +8306,7 @@ window.CATALOGUE = [
   "instrument": "images/sarugaku_instrument.svg",
   "instrument_caption": "Valley width buys facade, not ground. The flank opposite the 3 m valley takes 100% of its 7.5 m at June noon (78°), 75.5% at the equinox (54°) and 29.2% in December (31°); widen the valley to 6 m and the same three hours give 100%, 93.0% and 34.9% of a 10 m flank — seventeen points of equinox facade for three metres of gap. The floors go the other way: 64.6% and 73.5% of the two valley widths are in direct noon sun in June, and 0.00 m in both of them at the equinox and in December. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Tokyo (Daikanyama) 35.7°N · section across three of the cluster’s stepped ‘mountain’ volumes and the two valleys between them — 3 m and 6 m wide — south at left · noon profile angles per season · published: 538 m² site, zoning forcing the programme into several small separate volumes, valley-shaped gaps between them, lengthwise windows crossing from volume to volume · every dimension here (volume heights 8–13.5 m, gap widths, step depths) is schematic (unverified)",
+   "note": "Tokyo (Daikanyama) 35.7°N · section across three of the cluster’s stepped ‘mountain’ volumes and the two valleys between them — 3 m and 6 m wide — south at left · the sources report no dominant orientation and the valleys run in several directions, so the N–S cut and the noon angles are a choice, not a survey (unverified); a valley turned 30° off this plane would take its noon sun at a steeper projected angle and hold it longer · noon profile angles per season · published: 538 m² site, zoning forcing the programme into several small separate volumes, valley-shaped gaps between them, lengthwise windows crossing from volume to volume · every dimension here (volume heights 8–13.5 m, gap widths, step depths) is schematic (unverified)",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -8805,14 +8824,14 @@ window.CATALOGUE = [
    "The configuration was adopted because conventional double-loaded-corridor or single-court layouts could not fit enough units plus generous outdoor space under the six-storey height limit",
    "Courtyard plan dimensions, storey heights and orientation are not published in the sources reviewed (unverified)"
   ],
-  "studio": "This is a TRANSFER inside a fixed cap: the permitted six storeys are not reduced, only re-shaped, and the return is measured on the courtyard floor. Two rules travel to Innsbruck. First, exterior access is a daylight move, not just a circulation one — deleting the internal corridor gives every unit two aspects and turns the corridor itself into a lit outdoor room. Second, if you step a court back, step it enough: a 1.2 m setback per storey over four storeys roughly triples the equinox sun on the deck, but no amount of stepping over four storeys rescues a mid-latitude December noon. Design the shared ground for spring and autumn, and put the winter programme where the sun still is — on the top terraces.",
+  "studio": "This is a TRANSFER inside a fixed cap: the permitted six storeys are not reduced, only re-shaped, and the return is measured on the courtyard floor. Two rules travel to Innsbruck. First, exterior access is a daylight move, not just a circulation one — deleting the internal corridor gives every unit two aspects and turns the corridor itself into a lit outdoor room. Second, if you step a court back, step it enough: three 1.2 m setbacks across four storeys, opening the court from 10 m to 17.2 m, roughly triple the equinox sun on the deck, but no amount of stepping over four storeys rescues a mid-latitude December noon. Design the shared ground for spring and autumn, and put the winter programme where the sun still is — on the top terraces.",
   "img": "images/star-apartments.jpg",
   "portrait": "images/star-apartments_portrait.jpg",
   "portrait_caption": "Synthetic photograph — the shared courtyard and the four terraced storeys above it cut open at December noon, the Los Angeles sun at 33° in the south; furnishing and figures illustrative. The stepping shows its limit at this angle: sun rakes the topmost terraces and the open walkway rails four floors up while the court deck itself lies wholly in shadow, lit only by what the walls give back.",
   "instrument": "images/star-apartments_instrument.svg",
-  "instrument_caption": "Three noons at 34.04°N, run twice — once with the four storeys stepping back 1.2 m each from the court, once as a straight 10 m shaft of the same height. Terraced, the courtyard deck takes 9.4 m of its 10 m in direct sun in June, 5.0 m at equinox and 0.00 m in December. As a straight shaft the same deck gets 7.5 m, 1.4 m and 0.00 m. The stepping is worth 1.25× in June and 3.56× at equinox — a real, measurable return — and worth nothing at all in December, when a 12.8 m wall against a 33° sun closes a 10 m court whatever its profile. Geometry schematic; the built courtyard's dimensions are unpublished. Patches computed, not drawn.",
+  "instrument_caption": "Three noons at 34.04°N, run twice — once with the four storeys stepping back 1.2 m each from the court, so the shaft opens from 10 m at deck level to 17.2 m at the top, once as a straight 10 m shaft of the same height. Terraced, the courtyard deck takes 9.4 m of its 10 m in direct sun in June, 5.0 m at equinox and 0.00 m in December. As a straight shaft the same deck gets 7.5 m, 1.4 m and 0.00 m. The stepping is worth 1.25× in June and 3.56× at equinox — a real, measurable return — and worth nothing at all in December, when a 12.8 m wall against a 33° sun closes a 10 m court whatever its profile. Geometry schematic; the built courtyard's dimensions are unpublished. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Los Angeles 34.04°N · N–S section, south at left, north at right · two-storey podium of retail and social service (0–9.5 m) carrying the shared courtyard deck; four storeys of modular units above, each stepping back 1.2 m from the court on both sides so the 10 m deck-level court opens to 19.6 m at the top · the open-air walkways are read as the terrace edges themselves · courtyard dimensions, storey heights and orientation are unpublished — geometry schematic and unverified · noon profile angles per season",
+   "note": "Los Angeles 34.04°N · N–S section, south at left, north at right · two-storey podium of retail and social service (0–9.5 m) carrying the shared courtyard deck; four storeys of modular units above, each stepping back 1.2 m from the court on both sides, so the 10 m deck-level court opens through 12.4 m and 14.8 m to 17.2 m at the topmost storey · the open-air walkways are read as the terrace edges themselves · courtyard dimensions, storey heights and orientation are unpublished — geometry schematic and unverified · noon profile angles per season",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -9004,7 +9023,7 @@ window.CATALOGUE = [
   "portrait": "images/tianjin-binhai-library_portrait.jpg",
   "portrait_caption": "Synthetic photograph — the terraced bookshelf landscape and the atrium cut open at a December noon, the north-China winter sun low at 28° in the south; furnishing and figures illustrative. The low sun slides under every shelf-louvre and drives about four metres in across each white terrace, combing the light into a stack of parallel bright bands, one to a level, while the depth of each terrace and the atrium behind stay in soft shade.",
   "instrument": "images/tianjin-binhai-library_instrument.svg",
-  "instrument_caption": "Three noons at 39.01°N on a representative perimeter section, each shelf projecting 1.4 m past the glass at a 3.4 m floor-to-floor. The louvre claim passes cleanly and seasonally. At the June noon of 74° every terrace computes at exactly 0.00 m of direct sun inside the glass line — the shelf above puts its shadow 0.6 m *outside* the facade, so the summer beam never crosses the line at all. At the 51° equinox the sun reaches 0.99 m in on the upper terraces and 1.27 m on the ground floor; at the 28° December noon it reaches 4.15 m and 4.81 m. Total lit section area 141.3, 123.1 and 129.8 m². Read as a valve, then, the shelf is fully shut in summer and about four metres open in winter — the correct behaviour for a reading room in a cold-winter climate, and an accident of a device designed as furniture. Patches computed, not drawn.",
+  "instrument_caption": "Three noons at 39.01°N on a representative perimeter section, each shelf projecting 1.4 m past the glass at a 3.4 m floor-to-floor. The louvre claim passes cleanly and seasonally. At the June noon of 74° every terrace computes at exactly 0.00 m of direct sun inside the glass line — the shelf above puts its shadow 0.6 m *outside* the facade, so the summer beam never crosses the line at all. At the 51° equinox the sun reaches 0.99 m in on the upper terraces and 1.27 m on the ground floor; at the 28° December noon it reaches 4.15 m and 4.81 m. Total lit section area 141.3, 123.1 and 129.8 m². Read as a valve, then, the shelf is fully shut in summer and about four metres open in winter — the correct behaviour for a reading room in a cold-winter climate, and an accident of a device designed as furniture. One measured caveat: the Binhai district grid runs ≈26° off the cardinals, so no elevation faces due south; on the likeliest SSW face the noon profiles rise by ~2°, which does not change the valve's behaviour. Patches computed, not drawn.",
   "instrument_meta": {
    "note": "Tianjin 39.01°N · representative perimeter section, facade at left (taken as the south elevation at noon; the building is a freestanding pavilion glazed on several sides and no dominant orientation is published — unverified), atrium and the spherical 'Eye' at right · each of the five shelf-terrace levels continues 1.4 m out through the glass plane as a horizontal louvre; floor-to-floor 3.4 m, atrium edge stepping back 1 m per level so the well widens upward · storey heights, plan depths and sphere diameter are not published for this building — the geometry is schematic (unverified) · noon profile angles per season",
    "hours": [
@@ -9276,41 +9295,42 @@ window.CATALOGUE = [
   "family": "subtractive",
   "culture": "harvest",
   "style": "model",
-  "what": "The library slides under a lawn. A single tilted grass plane, about 5,500 m², is lifted off the ground and the whole building goes beneath it, which means the section has almost no perimeter left to take light from — so Mecanoo calibrated two apertures and accepted darkness everywhere else. The first is a glass wall facing due north: a climate facade that collects only diffuse sky, never a direct beam, which is exactly what a reading room wants and exactly what makes it glare-free. The second is a 40 m steel cone driven through the roof like a pushpin, perimeter-supported so the ground floor is column-free and four floors hang from its apex, with a 1,500 mm glazed ring where it emerges from the lawn and a glazed top. One aperture harvests sky; the other admits the sun the north wall refuses.",
+  "what": "The library slides under a lawn. A single tilted grass plane, about 5,500 m², is lifted off the ground and the whole building goes beneath it, which means the section has almost no perimeter left to take light from — so Mecanoo calibrated two apertures and accepted darkness everywhere else. The first is a glass wall facing north — 327° measured off the footprint, north-north-west: a climate facade that collects sky rather than sun, never a beam at any noon of the year, which is exactly what a reading room wants and exactly what makes it glare-free. The second is a 40 m steel cone driven through the roof like a pushpin, perimeter-supported so the ground floor is column-free and four floors hang from its apex, with a 1,500 mm glazed ring where it emerges from the lawn and a glazed top. One aperture harvests sky; the other admits the sun the north wall refuses.",
   "numbers": [
    "Tilted grass roof plane over ~5,500 m², quoted as ~15% slope by Wikipedia and 13° by ZinCo — figures conflict, both reported (Wikipedia, *TU Delft Library*; zinco-greenroof.com)",
    "Steel cone 40–42 m tall with a ~30 m base diameter, piercing roof and floors; a 1,500 mm glazing ring at roof level plus a glazed apex light its interior (Wikipedia; mecanoo.nl)",
    "Cone perimeter-supported, giving a column-free ground floor; four floors suspended from the apex by six steel rods (robbievanleeuwen.github.io)",
    "The main glass wall faces north for diffuse light, as a double-skin climate facade with a 140 mm ventilated cavity and internal shading (Wikipedia; scodpub)",
+   "Measured off the OpenStreetMap footprint (way 60302729) that wall runs on a bearing of ≈57°, i.e. it faces about 327° — north-north-west rather than due north. It carries no beam at any noon, and none at all between about 21 November and 21 January; from spring to autumn it does take low sun for the last hours of the afternoon, when the sun's azimuth passes 237°",
    "15,000 m² floor area; opened 15 May 1998 (mecanoo.nl; Wikipedia)",
    "Floor-to-floor heights, plan depth and cone apex diameter are not published in the sources checked (unverified) — the section below is schematic"
   ],
-  "studio": "Every scheme on Höttinger Au will have a north face, and most students will treat it as the leftover one. This is the case for treating it as an instrument: a north wall never carries a direct beam at 47.26°N either, which makes it the cheapest glare-free light in the block — put the study desks, the studios and the pool hall's viewing glass there and stop shading them. Then pay for the depth you have left with one calibrated hole: a cone, a monitor, a single glazed shaft is worth more to a deep plan than another metre of window on a face that is already working.",
+  "studio": "Every scheme on Höttinger Au will have a north face, and most students will treat it as the leftover one. This is the case for treating it as an instrument: a north wall never carries a noon beam at 47.26°N either — but check the bearing before you promise glare-free, because thirty degrees off north is enough to let the June evening sun onto the glass, as it does here — which makes it the cheapest glare-free light in the block — put the study desks, the studios and the pool hall's viewing glass there and stop shading them. Then pay for the depth you have left with one calibrated hole: a cone, a monitor, a single glazed shaft is worth more to a deep plan than another metre of window on a face that is already working.",
   "img": "images/tu-delft-library.jpg",
   "portrait": "images/tu-delft-library_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the TU Delft reading floor and the base of the great cone cut open at about 13:00 at the equinox, the sun 38° up in the south, over the grass roof; furnishing and figures illustrative. The reading room sits in flat even north light with no glare on the laptop screens, while inside the cone a single bright ellipse of sun slides down the white funnel wall above the students reading at its foot.",
+  "portrait_caption": "Synthetic photograph — the TU Delft reading floor and the base of the great cone cut open at about 13:00 at the equinox, the sun 38° up in the south, over the grass roof and behind the glass wall; furnishing and figures illustrative. The reading room sits in flat even north light with no glare on the laptop screens, while inside the cone a single bright ellipse of sun slides down the white funnel wall above the students reading at its foot.",
   "instrument": "images/tu-delft-library_instrument.svg",
-  "instrument_caption": "The north wall is a verified negative and the cone is the moving part. At the three noons — 61°, 38° and 15°, all arriving from the south, over the lawn — the north glass plane receives 0.00 m² of direct sun and the reading floor immediately behind it 0.00 m²: not one beam crosses that facade at noon in any season, which is precisely why it can be all glass. Meanwhile the patch thrown down the cone's inner north funnel wall walks 31.6 m over the year, reaching down to z = 5.08 m in June (20.40 m² of wall), z = 29.10 m at the equinox (6.37 m²) and only z = 36.72 m in December (1.92 m²), just under the apex — while the low December sun instead slips through the glazed ring at the cone's south base and lays 4.94 m of sun on the cone floor, against 1.26 m at the equinox and 0.17 m in June. Two apertures, opposite behaviours, one section. Patches computed, not drawn.",
+  "instrument_caption": "The glass wall is a verified negative at noon and the cone is the moving part. Because the wall faces 327° the section is cut 33° off the meridian, which makes the noon profile angles steeper than the altitudes: 65°, 43° and 17°. At all three the glass plane receives 0.00 m of direct sun and the reading floor immediately behind it 0.00 m — not one beam crosses that facade at noon in any season, which is precisely why it can be all glass. (It is not a wall the sun never reaches: from spring to autumn it takes low sun after about 15:00. The noon negative is the one the reading room is designed on.) Meanwhile the patch thrown down the cone's inner north funnel wall walks 24.7 m over the year, reaching down to the glazed ring itself at z = 11.59 m in June (29.12 m of wall lit), z = 26.55 m at the equinox (13.79 m) and only z = 36.26 m in December (3.84 m), just under the apex — while the low December sun instead slips through the glazed ring at the cone's south base and lays 4.24 m of sun on the cone floor, against 0.95 m at the equinox and 0.04 m in June. Two apertures, opposite behaviours, one section. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Delft 52.0°N · long section under the tilted lawn, NORTH at left, south at right · 12 m north glass wall at x=0 (drawn as the opening it is), grass roof falling south at 13° to grade, steel cone 30 m at the base and 40 m tall piercing the roof, its 1.5 m glazed ring appearing at 10.1–11.6 m on the north side and 3.9–5.4 m on the south because the roof plane is tilted, apex left open · solar-noon profile angles per season, all from the SOUTH — i.e. from the right, over the lawn · glass-wall height, plan depth, cone apex diameter and floor levels are unpublished — schematic (unverified)",
+   "note": "Delft 52.0°N · long section perpendicular to the great glass wall. The OSM footprint (way 60302729) puts that wall on a bearing of ≈57°, so it faces about 327° — north-north-west, not due north; the section plane therefore runs 147°/327°, glass wall at LEFT, lawn falling away to the south-south-east at right · 12 m glass wall at x=0 (drawn as the opening it is), grass roof falling at 13° to grade, steel cone 30 m at the base and 40 m tall piercing the roof, its 1.5 m glazed ring appearing at 10.1–11.6 m on the wall side and 3.9–5.4 m on the lawn side because the roof plane is tilted, apex left open · noon profile angles per season, all from the SOUTH — i.e. from the right, over the lawn; because the section plane is 33° off the meridian they are steeper than the altitudes: 65°, 43° and 17° against noon altitudes of 61°, 38° and 15° · glass-wall height, plan depth, cone apex diameter and floor levels are unpublished — schematic (unverified)",
    "hours": [
     {
      "label": "Jun 21 noon",
-     "deg": 61,
+     "deg": 65,
      "color": "#EFCB8A",
-     "m2": 1639.7
+     "m2": 1746.3
     },
     {
      "label": "equinox noon",
-     "deg": 38,
+     "deg": 43,
      "color": "#E3993E",
-     "m2": 1321.4
+     "m2": 1362.7
     },
     {
      "label": "Dec 21 noon",
-     "deg": 15,
+     "deg": 17,
      "color": "#B85331",
-     "m2": 1201.9
+     "m2": 1208.4
     }
    ]
   }
@@ -9326,11 +9346,12 @@ window.CATALOGUE = [
   "family": "subtractive",
   "culture": "buffer",
   "style": "model",
-  "what": "Grafton called it a cliff, and the section behaves like one. Toward the north — the noisy highway ravine, and at 12.1°S the side the sun actually comes from — the building presents a near-solid concrete wall 43 m high with cantilevers reaching more than 6 m out of it, so the face shades itself. Behind that wall runs an open circulation canyon, bridged and stairs-crossed, lit only by the sky slot above it. South of the canyon the teaching plates step down toward Barranco as planted terraces, an explicit nod to pre-Columbian terrace farming, and it is those terraces — facing away from the year's dominant sun — that take the direct light. The whole building is a demonstration that in the southern hemisphere the shaded facade and the sunny facade swap places, and that shade in a mild coastal desert is a material worth building 43 m of concrete for.",
+  "what": "Grafton called it a cliff, and the section behaves like one. Toward the ravine that carries the coast highway — north-west, which at 12.1°S is the side the sun actually comes from for nine months of the year — the building presents a near-solid concrete wall 43 m high with cantilevers reaching more than 6 m out of it, so the face shades itself. Behind that wall runs an open circulation canyon, bridged and stairs-crossed, lit only by the sky slot above it. South of the canyon the teaching plates step down toward Barranco as planted terraces, an explicit nod to pre-Columbian terrace farming, and it is those terraces — facing away from the year's dominant sun — that take the direct light. The whole building is a demonstration that in the southern hemisphere the shaded facade and the sunny facade swap places, and that shade in a mild coastal desert is a material worth building 43 m of concrete for.",
   "numbers": [
    "10 storeys, ~43 m (Shell Arquitectos); a structural account gives 12 storeys plus 2 basements and ~49 m — sources diverge, both reported (shellarquitectos.com; Architizer)",
    "Concrete structural plates set perpendicular to the Malecón on a 20 m bay with 10 m subdivision; cantilevers over 6 m; 21 m post-tensioned spans; 145 seismic isolators (Divisare; Architizer)",
-   "The north face, toward the highway ravine, is a near-solid concrete wall with deep overhangs; circulation lives in a large shaded open canyon behind it (Architectural Record)",
+   "The face toward the highway ravine is a near-solid concrete wall with deep overhangs; circulation lives in a large shaded open canyon behind it (Architectural Record)",
+   "The OpenStreetMap footprint puts the campus's long walls on a bearing of ≈55°, so that face looks to about 325° — north-west rather than due north, and the terraces step down to the south-east (measured from OSM way 437212067)",
    "The south side cascades as planted terraces down toward Barranco, referencing pre-Columbian terrace agriculture (ArchDaily 792814; Dezeen)",
    "Phase 1 ~34,000 m² on a ~15,000 m² site; RIBA International Prize 2016 (shellarquitectos.com; Wikipedia)",
    "Floor-to-floor heights, canyon width and cantilever spacing are not published in the sources checked (unverified) — the section below is schematic"
@@ -9338,29 +9359,29 @@ window.CATALOGUE = [
   "studio": "Read this one as a mirror before you read it as a precedent: everything you know about which face is the sun face is a fact about your latitude, not about architecture. Then take the transferable part — UTEC buys a 43 m wall of shade by turning the whole building's back on the sun and putting its circulation in the resulting canyon. On Höttinger Au that inverts to a north edge worth building solid along Fürstenweg, with stairs, decks and shared rooms banked against it, so that the entire south-facing section is left free to step down toward the open ground and the pool roof.",
   "img": "images/utec-lima.jpg",
   "portrait": "images/utec-lima_portrait.jpg",
-  "portrait_caption": "Synthetic photograph — the UTEC concrete cliff, its circulation canyon and the first south terrace cut open at about 10:30 on a June morning in the southern-hemisphere winter, the low sun in the *north*; furnishing and figures illustrative. Raking light catches the board-marked face and the underside of the cantilevers while the canyon behind falls to a cool grey-blue, students crossing a bridge in shadow, one bright patch landing on a terrace planter beyond.",
+  "portrait_caption": "Synthetic photograph — the UTEC concrete cliff, its circulation canyon and the first south terrace cut open at about 10:30 on a June morning in the southern-hemisphere winter, the winter sun 48° up in the *north*-north-east and striking the north-west cliff at a grazing angle; furnishing and figures illustrative. Raking light catches the board-marked face and the underside of the cantilevers while the canyon behind falls to a cool grey-blue, students crossing a bridge in shadow, one bright patch landing on a terrace planter beyond.",
   "instrument": "images/utec-lima_instrument.svg",
-  "instrument_caption": "Three noons, and the canyon is a verified negative at all of them: with 43 m walls to both sides of an 8 m slot, the canyon floor receives 0.00 m of direct sun at the 79° December noon (from the south), the 78° equinox noon (from the north) and the 54° June noon (from the north) — everything reaching it is sky bounce. The north cliff face is lit across 0.00 m of its 43 m in December, 0.33 m at the equinox and 10.70 m in June, and above 15.5 m the figure is 0.00 m at every hour: the 6 m cantilevers over-shade their 7.2 m spacing, so the upper two-thirds of the wall never sees a noon beam. The seven terraces run the opposite way — 24.50 m of 24.50 m lit in December, 19.16 m at the equinox, 6.24 m in June — which is the whole argument of the section in three numbers. Patches computed, not drawn.",
+  "instrument_caption": "Three noons, computed in a section taken perpendicular to the real cliff bearing — the wall faces ≈325°, so the section plane runs 35° off the meridian and the noon profile angles are steeper than the altitudes: 81° in December (from the south-east, over the terraces), 80° at the equinox and 60° at the June noon (both from the north-west, over the cliff). The canyon is a verified negative at all three: with 43 m walls to both sides of an 8 m slot, its floor receives 0.00 m of direct sun at every hour — everything reaching it is sky bounce. The cliff face itself is lit across 0.00 m of its 43 m in December (the sun is behind it) and 0.00 m at the equinox, and only at the low June noon does a beam get in at all, and then only over the bottom 9.22 m — above 15.5 m the figure is 0.00 m at every hour, because the 3–6 m cantilevers over-shade their 7.2 m spacing. The seven terraces run the opposite way: 24.50 m of 24.50 m lit in December, 20.06 m at the equinox, 9.97 m in June. That is the whole argument of the section in three numbers — and note that the correction from a due-north to a north-west wall makes the cliff *more* self-shading, not less. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Lima 12.13°S · cross-section through the campus, NORTH at left, south at right · 43 m concrete north wall with cantilevered overhangs of 3.0–6.0 m, an 8 m open circulation canyon behind it with two bridges, then the teaching plates stepping down southward as 3.6 m terraces set back 3.5 m each · southern hemisphere: at 12.1°S the December noon sun (79°) comes from the SOUTH — from the right — while the equinox (78°) and the low June noon (54°) come from the NORTH, from the left; hours are ordered high sun to low sun, so the palette runs Dec / equinox / Jun · storey heights, canyon width and cantilever spacing are unpublished — schematic (unverified)",
+   "note": "Lima 12.13°S · cross-section perpendicular to the concrete cliff. The OSM footprint (way 437212067) puts the campus's long walls on a bearing of ≈55°, so the cliff faces the highway ravine at ≈325° — NORTH-WEST, not due north; the section plane runs 145°/325° with the cliff at LEFT and the terraces stepping down to the south-east at right · 43 m concrete wall with cantilevered overhangs of 3.0–6.0 m, an 8 m open circulation canyon behind it with two bridges, then the teaching plates stepping down as 3.6 m terraces set back 3.5 m each · southern hemisphere: at 12.1°S the December noon sun (alt 79°) comes from the SOUTH — from the right — while the equinox (78°) and the low June noon (54°) come from the NORTH, from the left; because the section plane is 35° off the meridian the profile angles are steeper than the altitudes: 81°, 80° and 60° · hours ordered high sun to low sun, so the palette runs Dec / equinox / Jun · storey heights, canyon width and cantilever spacing are unpublished — schematic (unverified)",
    "hours": [
     {
      "label": "Dec 21 noon (S)",
-     "deg": 79,
+     "deg": 81,
      "color": "#EFCB8A",
-     "m2": 777.5
+     "m2": 795.6
     },
     {
      "label": "equinox noon (N)",
-     "deg": 78,
+     "deg": 80,
      "color": "#E3993E",
-     "m2": 903.3
+     "m2": 902.5
     },
     {
      "label": "Jun 21 noon (N)",
-     "deg": 54,
+     "deg": 60,
      "color": "#B85331",
-     "m2": 874.7
+     "m2": 880.4
     }
    ]
   }
@@ -9628,9 +9649,9 @@ window.CATALOGUE = [
   "portrait": "images/vindmoellebakken_portrait.jpg",
   "portrait_caption": "Synthetic photograph — the covered communal courtyard cut open at a December midday at 59°N, the sun barely 8° above the horizon; furnishing and figures illustrative. The thin winter sun clears the southern roofline and lays a warm band across only the upper part of the court's far timber wall, while the amphitheatre steps, the court floor and the whole depth of the shared room sit in soft, even, sunless daylight.",
   "instrument": "images/vindmoellebakken_instrument.svg",
-  "instrument_caption": "The buffer's own claim — daylight pulled into the depth of the plan — computes true for two seasons and fails for the third, and the failure is the useful part: the double-height shared room takes 10.40 m² of direct sun at June noon with the beam landing 0–3.89 m inside, 13.08 m² at the equinox with the beam landing 5.81–8.90 m inside, and 0.00 m² at December noon. At the year's low point the 8° sun leaves the court floor completely dark (0.00 m² against June's 7.63 m²) and lights only the top 30.8% of the court's far wall — so at this latitude a covered court is a device for capturing sky and holding warmth, and the direct beam is a March-to-September dividend. Patches computed, not drawn.",
+  "instrument_caption": "The buffer's own claim — daylight pulled into the depth of the plan — computes true for two seasons and fails for the third, and the failure is the useful part: the double-height shared room takes 10.40 m² of direct sun at June noon with the beam landing 0–3.89 m inside, 13.08 m² at the equinox with the beam landing 5.98–8.90 m inside, and 0.00 m² at December noon. At the year's low point the 8° sun leaves the court floor completely dark (0.00 m² against June's 7.63 m²) and lights only the top 30.8% of the court's far wall — so at this latitude a covered court is a device for capturing sky and holding warmth, and the direct beam is a March-to-September dividend. One caution the plate cannot compute away: the 2019 building is not yet in the OSM footprint layer, so the east–west court and its south wing are an assumption here, not a measurement — at 59°N a rotated court would move the December column first. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Stavanger 59.0°N · N–S section, south at left · three-storey wing to the south, the 9 m covered courtyard with its spruce amphitheatre steps, and the four-storey wing to the north whose ground level is a 5.6 m double-height shared room open to the court · the insulated glazed court roof is modelled as OPEN: the instrument computes the direct beam the glazing transmits, not its losses · noon profile angles per season · court width, storey heights and glazing extent schematic (unverified)",
+   "note": "Stavanger 59.0°N · N–S section, south at left · three-storey wing to the south, the 9 m covered courtyard with its spruce amphitheatre steps, and the four-storey wing to the north whose ground level is a 5.6 m double-height shared room open to the court · the insulated glazed court roof is modelled as OPEN: the instrument computes the direct beam the glazing transmits, not its losses · noon profile angles per season · court width, storey heights and glazing extent schematic (unverified) · the orientation is an assumption, not a measurement: the 2019 housing is not yet in the OSM building layer, so nothing here verifies that the court runs east–west with the south wing on the sun side (unverified) — at 59°N the December result in particular would change with a rotated court",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -9726,9 +9747,9 @@ window.CATALOGUE = [
   "portrait": "images/wagnisart_portrait.jpg",
   "portrait_caption": "Synthetic photograph — a courtyard and a ground-floor cluster apartment cut open at solar noon in late December, the low sun 18° from the south coming straight through the gap between two of the five volumes; furnishing and figures illustrative. The whole courtyard is in sun with thin snow on the paving, and the beam drives five metres deep across the floor of the shared kitchen and living room, over the long table, while the small private units behind stay dark.",
   "instrument": "images/wagnisart_instrument.svg",
-  "instrument_caption": "Three noons (Munich 48.2°N, south at left, an 18 m court), run twice — once as built with the gap open, once with a fifth 16 m volume closing the perimeter. At December noon the open court takes **18.00 m of direct sun, its full width, against 0.00 m closed**, and the ground-floor cluster common room takes **5.11 m of lit floor against 0.00 m** — the winter sun enters through the gap and crosses two-thirds of a 7.7 m-deep shared room. At the equinox the court reads **18.00 m against 0.30 m**. But at June noon the closed block already manages 10.57 m of its own, and at both June and the equinox the common room is **identical in the two cases (0.54 m and 1.70 m)**, because at those altitudes the facade is lit either way. The gap buys nothing in summer and everything in winter, which is the honest account of fragmentation at this latitude. Patches computed, not drawn.",
+  "instrument_caption": "Three noons (Munich 48.2°N, south at left, an 18 m court), run twice — once as built with the gap open, once with a fifth 16 m volume closing the perimeter. The south-facing gap is verified rather than assumed: the five volumes' centroids sit at bearings of 90°, 159°, 220°, 296° and 358° from the court centre, so the gaps between them open at about 44°, 125°, **190°**, 258° and 327°, and this section takes the 190° one. At December noon the open court takes **18.00 m of direct sun, its full width, against 0.00 m closed**, and the ground-floor cluster common room takes **5.11 m of lit floor against 0.00 m** — the winter sun enters through the gap and crosses two-thirds of a 7.7 m-deep shared room. At the equinox the court reads **18.00 m against 0.30 m**. But at June noon the closed block already manages 10.57 m of its own, and at both June and the equinox the common room is **identical in the two cases (0.54 m and 1.70 m)**, because at those altitudes the facade is lit either way. The gap buys nothing in summer and everything in winter, which is the honest account of fragmentation at this latitude. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Munich 48.2°N · section along the courtyard and out through one gap between two of the five volumes, south at left · the gap drawn as it is: no building, only a 1.2 m court wall, against a 5-storey (16 m) volume 18 m to the north whose ground floor holds a cluster common room 7.7 m deep behind a 0.9–2.7 m window band · solar-noon profile angles per season · schematic geometry: no dimensioned site section is published — gap width, court width, storey height and room depth are unverified",
+   "note": "Munich 48.2°N · section along the courtyard and out through one gap between two of the five volumes, south at left · the gap drawn as it is: no building, only a 1.2 m court wall, against a 5-storey (16 m) volume 18 m to the north whose ground floor holds a cluster common room 7.7 m deep behind a 0.9–2.7 m window band · solar-noon profile angles per season · the south-facing gap is verified: the five volumes are mapped individually in OSM (Europa, Afrika, Asien, Amerika, Australien&Ozeanien) and their centroids lie at bearings of ≈90°, 159°, 220°, 296° and 358° from the court centre, so the five gaps between them open at roughly 44°, 125°, 190°, 258° and 327° — the ≈190° gap is the one this section takes · schematic geometry otherwise: no dimensioned site section is published — gap width, court width, storey height and room depth are unverified",
    "hours": [
     {
      "label": "Jun 21 noon",
@@ -9768,34 +9789,35 @@ window.CATALOGUE = [
    "Krischanitz section: two parallel linear bodies forming a stretched central courtyard, planted and communal, threaded by a public path; the outward street side divided into small private gardens",
    "A vertically faceted perforated metal skin faces the rapid-transit line, described as regulating daylight and views and forming a long, narrow, tall internal hall whose light quality varies along its length",
    "Unit mix of three standard sizes (L, M, S) plus small fully serviced XS studios concentrated on the top floor",
-   "Storey count, courtyard width, hall dimensions and the perforation module are not published (unverified); the instrument draws a 4.48 m × 13.2 m hall behind a 0.9 m module screen at 33% open, and the skin's bearing is likewise unverified"
+   "Storey count, courtyard width, hall dimensions and the perforation module are not published (unverified); the instrument draws a 4.58 m × 13.2 m hall behind a 0.9 m module screen at 33% open in a 0.02 m plate — a flat filigree, which passes its open fraction at any sun angle, not a deep louvre, which would cut off above a fixed altitude",
+   "Footprint bearings measured off OSM put the complex's long bars on a ≈168°/348° axis, so the screened, transit-facing wall looks ≈258° — west-south-west, 12° south of due west (the reading the afternoon hours assume)"
   ],
   "studio": "A screen is not a shading device with a texture; it is a light budget you can set to a number. Draw yours as an actual module — solid and open, in millimetres — and compute what reaches the floor, not what reaches the facade, because those are very different numbers and only one of them is a room. The transfer to Innsbruck is the double-face logic: if one side of your block faces something you must defend against (a road, a rail line, an overlooked neighbour), let that face be the filtered one and make its filtered light do a job — a hall, a gallery, a shared stair — rather than treating it as the loss column. Then give the units the unfiltered courtyard face, and be explicit that you have two daylight standards in one building on purpose.",
   "img": "images/wohnen-am-muehlgrund.jpg",
   "portrait": "images/wohnen-am-muehlgrund_portrait.jpg",
   "portrait_caption": "Synthetic photograph — the tall internal hall behind the perforated metal skin cut open at 17:00 on a late-June afternoon, the low sun 27° in the west raking straight into the screen; furnishing and figures illustrative. The perforations print a dense field of small bright blades up the opposite apartment wall and across the access galleries, while the hall floor thirteen metres below takes only two short slots of sun and the undersides of the galleries stay dark.",
   "instrument": "images/wohnen-am-muehlgrund_instrument.svg",
-  "instrument_caption": "Three hours of one late-June afternoon (Vienna 48.2°N, west at left), run twice — once with the screen, once with the same opening left bare. Remove the skin and the full **4.48 m** of hall floor is lit at every one of the three hours. Put it back and the floor takes **0.75 m at 15:00 (48°), 0.94 m at 17:00 (27°) and 1.07 m at 19:00 (9°)** — that is **17%, 21% and 24%** of the open case, well under the 33% the perforation is open, because most of what passes the screen lands on the galleries and the far wall rather than on the floor. A screen is therefore a stricter instrument than its open ratio suggests. The second number is the pattern: the same beam arrives as **five separate blades at 48°, three at 27° and a single long one at 9°** — as the sun drops, the dapple resolves into one blade and drives deeper. Patches computed, not drawn.",
+  "instrument_caption": "Three hours of one late-June afternoon (Vienna 48.2°N, west at left), run twice — once with the screen, once with the same opening left bare. The skin is modelled as what it is, a flat perforated plate 0.02 m thick and 33% open, not a set of deep blades: at these angles it passes 31–33% of the beam every time, where a 0.12 m louvre depth would have cut that to 18% at 48° and shut the hall completely above 68°. Remove it and the full **4.58 m** of hall floor is lit at all three hours. Put it back and the floor takes **1.25 m at 15:00 (48°), 1.14 m at 17:00 (27°) and 0.80 m at 19:00 (9°)** — **27%, 25% and 17%** of the open case, tracking the open ratio at high sun and falling below it only at 9°, where the far wall clips the blade before it can lie down on the floor. What the screen really changes is the pattern: the same beam arrives as **five separate blades at 48°, two at 27° and a single long one at 9°**, and as the sun drops the dapple resolves into one blade, drives deeper, and ends up on the wall — far-wall coverage climbing 1.39 → 2.55 → 3.60 m of the hall's 13.2 m height. Patches computed, not drawn.",
   "instrument_meta": {
-   "note": "Vienna 48.2°N · E–W section across the Krischanitz block's transit-facing hall, west at left · perforated metal skin drawn as a 0.9 m module, 0.6 m solid / 0.3 m open (33% open), full height 13.2 m; hall 4.48 m clear and 13.2 m tall, access galleries at three levels off the apartment wall · three hours of one late-June afternoon, profile angles projected onto the section plane · schematic geometry: no dimensioned section is published — hall width, storey heights, perforation module and the skin's true bearing are all unverified",
+   "note": "Vienna 48.2°N · E–W section across the Krischanitz block's transit-facing hall, west at left · the skin is a FLAT perforated panel, not a louvre: drawn as a 0.9 m module, 0.6 m solid / 0.3 m open (33% open) in a 0.02 m thick plate, so it passes 31–33% of the beam at every one of these angles instead of shuttering the hall at high sun (a 0.12 m depth would cut transmission to 18% at 48° and close entirely above 68°) · hall 4.58 m clear behind the skin and 13.2 m tall, access galleries at three levels off the apartment wall · three hours of one late-June afternoon in solar time, altitudes projected onto the section plane · footprint bearings measured off OSM put the complex's long bars on a ≈168°/348° axis, so the screened facade looks ≈258° (WSW, 12° south of west) — close enough to west that the projected angles move by about 1° · schematic geometry: no dimensioned section is published — hall width, storey heights and the perforation module are unverified",
    "hours": [
     {
      "label": "late Jun 15:00",
      "deg": 48,
      "color": "#EFCB8A",
-     "m2": 43.3
+     "m2": 48.6
     },
     {
      "label": "late Jun 17:00",
      "deg": 27,
      "color": "#E3993E",
-     "m2": 48.5
+     "m2": 51.3
     },
     {
      "label": "late Jun 19:00",
      "deg": 9,
      "color": "#B85331",
-     "m2": 52.4
+     "m2": 53.4
     }
    ]
   }
