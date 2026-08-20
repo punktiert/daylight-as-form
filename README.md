@@ -1,7 +1,7 @@
 # Daylight as Form — the slide library
 
 The catalogue website of the Design V studio "Let There Be Light"
-(ARC 523F, UT Austin, Fall 2026): 120 case studies of light-shaping
+(ARC 523F, UT Austin, Fall 2026): 205 case studies of light-shaping
 strategies for the dense urban block, browsable as a slide-library light
 table — filter by the two formal families (subtractive / additive) and the
 four cultures of light (harvest / filter / fragment / buffer); click any
