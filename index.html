@@ -30,7 +30,7 @@ the enlarge-and-read gesture natively.
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Fragment+Mono:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261110c">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23FBFAF7'/><circle cx='50' cy='50' r='30' fill='%23E9A21B'/></svg>">
 </head>
 <body>
@@ -38,7 +38,7 @@ the enlarge-and-read gesture natively.
 <header class="table-edge">
   <div class="masthead">
     <h1>Daylight <span class="amp">as</span> Form</h1>
-    <p class="standfirst">The slide library of the Design V studio: <strong id="total-count">117</strong> ways
+    <p class="standfirst">The slide library of the Design V studio: <strong id="total-count">281</strong> ways
     architecture has shaped light in the dense city, from the Roman atrium to the winter
     garden. Every slide is classified twice — by its <em>formal family</em> and by its
     <em>culture of light</em>. Sort the table; pull a slide to project it.</p>
@@ -65,7 +65,7 @@ the enlarge-and-read gesture natively.
       <button class="cul" data-culture="buffer" aria-pressed="false"><span class="dot dot-buffer"></span>buffer</button>
     </div>
     <div class="clsreadout">
-      <output id="count" aria-live="polite">117 slides</output>
+      <output id="count" aria-live="polite">281 slides</output>
       <button id="clear" hidden>file all back</button>
     </div>
   </nav>
@@ -85,13 +85,24 @@ the enlarge-and-read gesture natively.
 </footer>
 
 <div class="projector" id="projector" role="dialog" aria-modal="true" aria-label="Projected slide" hidden>
-  <button class="proj-close" id="proj-close" aria-label="Close projection (Esc)">✕</button>
-  <button class="proj-nav proj-prev" id="proj-prev" aria-label="Previous slide (←)">←</button>
+  <header class="proj-bar">
+    <span class="proj-no" id="proj-no"></span>
+    <nav class="proj-controls" aria-label="Slide navigation">
+      <button class="proj-btn" id="proj-prev" aria-label="Previous slide (left arrow)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="proj-btn" id="proj-next" aria-label="Next slide (right arrow)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+      <button class="proj-btn proj-btn--close" id="proj-close" aria-label="Close projection (Esc)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </nav>
+  </header>
   <figure class="proj-stage">
     <div class="proj-imgwrap"><img id="proj-img" src="" alt=""></div>
     <figcaption class="proj-caption">
       <div class="proj-head">
-        <span class="proj-no" id="proj-no"></span>
         <h2 id="proj-title"></h2>
         <p class="proj-meta" id="proj-meta"></p>
         <p class="proj-tags" id="proj-tags"></p>
@@ -101,13 +112,12 @@ the enlarge-and-read gesture natively.
         <ul id="proj-numbers"></ul>
         <p class="proj-studio" id="proj-studio"></p>
       </div>
-      <div class="proj-study" id="proj-study"></div>
     </figcaption>
+    <div class="proj-study" id="proj-study"></div>
   </figure>
-  <button class="proj-nav proj-next" id="proj-next" aria-label="Next slide (→)">→</button>
 </div>
 
-<script src="data.js"></script>
-<script src="app.js"></script>
+<script src="data.js?v=20261110c"></script>
+<script src="app.js?v=20261110c"></script>
 </body>
 </html>

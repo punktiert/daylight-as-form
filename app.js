@@ -179,10 +179,10 @@
       '<span class="study-sub"> — the same light in two registers</span></h3>' +
       '<div class="study-grid">';
     if (c.portrait) {
-      h += '<figure class="study-fig">' +
-        '<img src="' + c.portrait + '" alt="' + esc(c.title) +
-        ' — portrait: synthetic section photograph" loading="lazy">' +
-        '<figcaption><span class="study-kicker">portrait</span>' +
+      h += '<figure class="study-fig study-fig--portrait">' +
+        '<div class="study-frame"><img src="' + c.portrait + '" alt="' + esc(c.title) +
+        ' — portrait: synthetic section photograph" loading="lazy"></div>' +
+        '<figcaption><span class="study-kicker">Portrait</span>' +
         '<p>' + esc(c.portrait_caption || "") + '</p></figcaption></figure>';
     }
     if (c.instrument) {
@@ -193,12 +193,12 @@
           esc(k.label) + " · " + k.deg + "°" +
           (k.m2 != null ? " · " + k.m2 + " m²" : "") + "</span>").join("") +
         "</span>" : "";
-      h += '<figure class="study-fig">' +
-        '<img src="' + c.instrument + '" alt="' + esc(c.title) +
-        ' — instrument: computed sun patches in section" loading="lazy">' +
-        '<figcaption><span class="study-kicker">instrument</span>' +
+      h += '<figure class="study-fig study-fig--instrument">' +
+        '<div class="study-frame"><img src="' + c.instrument + '" alt="' + esc(c.title) +
+        ' — instrument: computed sun patches in section" loading="lazy"></div>' +
+        '<figcaption><span class="study-kicker">Instrument</span>' +
         legend +
-        (m && m.note ? '<span class="instr-note">' + esc(m.note) + '</span>' : "") +
+        (m && m.note ? '<details class="instr-note"><summary>Method and assumptions</summary><p>' + esc(m.note) + '</p></details>' : "") +
         '<p>' + esc(c.instrument_caption || "") + '</p></figcaption></figure>';
     }
     return h + "</div>";
